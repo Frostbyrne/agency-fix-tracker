@@ -1,0 +1,4961 @@
+{
+ "title": "Agency Accountability Tracker",
+ "url": "https://frostbyrne.github.io/agency-fix-tracker/",
+ "repo": "https://github.com/Frostbyrne/agency-fix-tracker",
+ "run": {
+  "date": "2026-12-09",
+  "started_utc": "2026-12-09T12:07:36Z",
+  "finished_utc": "2026-12-09T12:09:07Z",
+  "n_requests": 167,
+  "elapsed_s": 91.4,
+  "issues_file_version": "1.0.0"
+ },
+ "counts": {
+  "FIXED": 0,
+  "PARTIALLY_FIXED": 0,
+  "STILL_WRONG": 34,
+  "REGRESSED": 0,
+  "WITHDRAWN": 0,
+  "UNKNOWN": 0
+ },
+ "issues": [
+  {
+   "id": "GHO-RC01",
+   "kind": "probes",
+   "audit": "WHO GHO integrity audit",
+   "audit_repo": "https://github.com/Frostbyrne/gho-integrity-audit",
+   "evidence": "https://github.com/Frostbyrne/gho-integrity-audit/blob/main/verify/CONFIRMED.md",
+   "agency": "WHO (Global Health Observatory)",
+   "title": "GHE_YLDRATE (YLDs per 100,000) mostly contains DALY rates",
+   "severity": "HIGH",
+   "reported_on": "2026-12-07",
+   "reported_via": "Email to the GHO team (gho_info@who.int), all 12 root causes with evidence and corrections links",
+   "status": "STILL_WRONG",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 5,
+    "n_fixed": 0,
+    "n_wrong": 5,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "status_since": "2026-12-09",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "days_since_report": 2,
+   "probes": [
+    {
+     "id": "GHO-RC01-P1",
+     "desc": "GHE_YLDRATE vs GHE_DALYRATE − GHE_YLLRATE, GLOBAL, 2000, SEX_BTSX, AGEGROUP_AGEAll, GHECAUSES_GHE001",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "abs(yld - (daly - yll)) <= 0.05*yll + 0.1",
+     "fixed_means": "YLD rate = DALY rate − YLL rate (within 5% of the YLL rate)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://ghoapi.azureedge.net/api/GHE_YLDRATE?$filter=SpatialDim%20eq%20'GLOBAL'%20and%20TimeDim%20eq%202000%20and%20Dim1%20eq%20'SEX_BTSX'%20and%20Dim2%20eq%20'AGEGROUP_AGEAll'%20and%20Dim3%20eq%20'GHECAUSES_GHE001'",
+      "https://ghoapi.azureedge.net/api/GHE_DALYRATE?$filter=SpatialDim%20eq%20'GLOBAL'%20and%20TimeDim%20eq%202000%20and%20Dim1%20eq%20'SEX_BTSX'%20and%20Dim2%20eq%20'AGEGROUP_AGEAll'%20and%20Dim3%20eq%20'GHECAUSES_GHE001'",
+      "https://ghoapi.azureedge.net/api/GHE_YLLRATE?$filter=SpatialDim%20eq%20'GLOBAL'%20and%20TimeDim%20eq%202000%20and%20Dim1%20eq%20'SEX_BTSX'%20and%20Dim2%20eq%20'AGEGROUP_AGEAll'%20and%20Dim3%20eq%20'GHECAUSES_GHE001'"
+     ],
+     "published": {
+      "yld": 20304.57031,
+      "daly": 20304.59961,
+      "yll": 18376.57031
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "yld": 20304.57031,
+      "daly": 20304.59961,
+      "yll": 18376.57031
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC01-P2",
+     "desc": "GHE_YLDRATE vs GHE_DALYRATE − GHE_YLLRATE, MDG_EAS, 2012, SEX_FMLE, AGEGROUP_YEARS30-49, GHECAUSES_GHE097",
+     "source": "random corrections row (seed 20261209), corrected 69.5817",
+     "fixed_if": "abs(yld - (daly - yll)) <= 0.05*yll + 0.1",
+     "fixed_means": "YLD rate = DALY rate − YLL rate (within 5% of the YLL rate)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://ghoapi.azureedge.net/api/GHE_YLDRATE?$filter=SpatialDim%20eq%20'MDG_EAS'%20and%20TimeDim%20eq%202012%20and%20Dim1%20eq%20'SEX_FMLE'%20and%20Dim2%20eq%20'AGEGROUP_YEARS30-49'%20and%20Dim3%20eq%20'GHECAUSES_GHE097'",
+      "https://ghoapi.azureedge.net/api/GHE_DALYRATE?$filter=SpatialDim%20eq%20'MDG_EAS'%20and%20TimeDim%20eq%202012%20and%20Dim1%20eq%20'SEX_FMLE'%20and%20Dim2%20eq%20'AGEGROUP_YEARS30-49'%20and%20Dim3%20eq%20'GHECAUSES_GHE097'",
+      "https://ghoapi.azureedge.net/api/GHE_YLLRATE?$filter=SpatialDim%20eq%20'MDG_EAS'%20and%20TimeDim%20eq%202012%20and%20Dim1%20eq%20'SEX_FMLE'%20and%20Dim2%20eq%20'AGEGROUP_YEARS30-49'%20and%20Dim3%20eq%20'GHECAUSES_GHE097'"
+     ],
+     "published": {
+      "yld": 111.24,
+      "daly": 111.2,
+      "yll": 41.61829
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "yld": 111.24,
+      "daly": 111.2,
+      "yll": 41.61829
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC01-P3",
+     "desc": "GHE_YLDRATE vs GHE_DALYRATE − GHE_YLLRATE, MDG_SSA, 2012, SEX_MLE, AGEGROUP_YEARS15-29, GHECAUSES_GHE022",
+     "source": "random corrections row (seed 20261209), corrected 126.8633",
+     "fixed_if": "abs(yld - (daly - yll)) <= 0.05*yll + 0.1",
+     "fixed_means": "YLD rate = DALY rate − YLL rate (within 5% of the YLL rate)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://ghoapi.azureedge.net/api/GHE_YLDRATE?$filter=SpatialDim%20eq%20'MDG_SSA'%20and%20TimeDim%20eq%202012%20and%20Dim1%20eq%20'SEX_MLE'%20and%20Dim2%20eq%20'AGEGROUP_YEARS15-29'%20and%20Dim3%20eq%20'GHECAUSES_GHE022'",
+      "https://ghoapi.azureedge.net/api/GHE_DALYRATE?$filter=SpatialDim%20eq%20'MDG_SSA'%20and%20TimeDim%20eq%202012%20and%20Dim1%20eq%20'SEX_MLE'%20and%20Dim2%20eq%20'AGEGROUP_YEARS15-29'%20and%20Dim3%20eq%20'GHECAUSES_GHE022'",
+      "https://ghoapi.azureedge.net/api/GHE_YLLRATE?$filter=SpatialDim%20eq%20'MDG_SSA'%20and%20TimeDim%20eq%202012%20and%20Dim1%20eq%20'SEX_MLE'%20and%20Dim2%20eq%20'AGEGROUP_YEARS15-29'%20and%20Dim3%20eq%20'GHECAUSES_GHE022'"
+     ],
+     "published": {
+      "yld": 825.03003,
+      "daly": 825.0,
+      "yll": 698.13672
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "yld": 825.03003,
+      "daly": 825.0,
+      "yll": 698.13672
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC01-P4",
+     "desc": "GHE_YLDRATE vs GHE_DALYRATE − GHE_YLLRATE, MDG_LAC, 2012, SEX_MLE, AGEGROUP_YEARS05-14, GHECAUSES_GHE078",
+     "source": "random corrections row (seed 20261209), corrected 1.6102",
+     "fixed_if": "abs(yld - (daly - yll)) <= 0.05*yll + 0.1",
+     "fixed_means": "YLD rate = DALY rate − YLL rate (within 5% of the YLL rate)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://ghoapi.azureedge.net/api/GHE_YLDRATE?$filter=SpatialDim%20eq%20'MDG_LAC'%20and%20TimeDim%20eq%202012%20and%20Dim1%20eq%20'SEX_MLE'%20and%20Dim2%20eq%20'AGEGROUP_YEARS05-14'%20and%20Dim3%20eq%20'GHECAUSES_GHE078'",
+      "https://ghoapi.azureedge.net/api/GHE_DALYRATE?$filter=SpatialDim%20eq%20'MDG_LAC'%20and%20TimeDim%20eq%202012%20and%20Dim1%20eq%20'SEX_MLE'%20and%20Dim2%20eq%20'AGEGROUP_YEARS05-14'%20and%20Dim3%20eq%20'GHECAUSES_GHE078'",
+      "https://ghoapi.azureedge.net/api/GHE_YLLRATE?$filter=SpatialDim%20eq%20'MDG_LAC'%20and%20TimeDim%20eq%202012%20and%20Dim1%20eq%20'SEX_MLE'%20and%20Dim2%20eq%20'AGEGROUP_YEARS05-14'%20and%20Dim3%20eq%20'GHECAUSES_GHE078'"
+     ],
+     "published": {
+      "yld": 144.71001,
+      "daly": 144.7,
+      "yll": 143.0898
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "yld": 144.71001,
+      "daly": 144.7,
+      "yll": 143.0898
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC01-P5",
+     "desc": "GHE_YLDRATE vs GHE_DALYRATE − GHE_YLLRATE, WBDCP_LAC, 2000, SEX_FMLE, AGEGROUP_YEARS15-29, GHECAUSES_GHE006",
+     "source": "random corrections row (seed 20261209), corrected 26.0712",
+     "fixed_if": "abs(yld - (daly - yll)) <= 0.05*yll + 0.1",
+     "fixed_means": "YLD rate = DALY rate − YLL rate (within 5% of the YLL rate)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://ghoapi.azureedge.net/api/GHE_YLDRATE?$filter=SpatialDim%20eq%20'WBDCP_LAC'%20and%20TimeDim%20eq%202000%20and%20Dim1%20eq%20'SEX_FMLE'%20and%20Dim2%20eq%20'AGEGROUP_YEARS15-29'%20and%20Dim3%20eq%20'GHECAUSES_GHE006'",
+      "https://ghoapi.azureedge.net/api/GHE_DALYRATE?$filter=SpatialDim%20eq%20'WBDCP_LAC'%20and%20TimeDim%20eq%202000%20and%20Dim1%20eq%20'SEX_FMLE'%20and%20Dim2%20eq%20'AGEGROUP_YEARS15-29'%20and%20Dim3%20eq%20'GHECAUSES_GHE006'",
+      "https://ghoapi.azureedge.net/api/GHE_YLLRATE?$filter=SpatialDim%20eq%20'WBDCP_LAC'%20and%20TimeDim%20eq%202000%20and%20Dim1%20eq%20'SEX_FMLE'%20and%20Dim2%20eq%20'AGEGROUP_YEARS15-29'%20and%20Dim3%20eq%20'GHECAUSES_GHE006'"
+     ],
+     "published": {
+      "yld": 27.34,
+      "daly": 27.3,
+      "yll": 1.22875
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "yld": 27.34,
+      "daly": 27.3,
+      "yll": 1.22875
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "GHO-RC02",
+   "kind": "probes",
+   "audit": "WHO GHO integrity audit",
+   "audit_repo": "https://github.com/Frostbyrne/gho-integrity-audit",
+   "evidence": "https://github.com/Frostbyrne/gho-integrity-audit/blob/main/verify/CONFIRMED.md",
+   "agency": "WHO (Global Health Observatory)",
+   "title": "NCD_DTH_TOT: displayed upper bound replaced by the point estimate",
+   "severity": "MEDIUM",
+   "reported_on": "2026-12-07",
+   "reported_via": "Email to the GHO team (gho_info@who.int), all 12 root causes with evidence and corrections links",
+   "status": "STILL_WRONG",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 5,
+    "n_fixed": 0,
+    "n_wrong": 5,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "status_since": "2026-12-09",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "days_since_report": 2,
+   "probes": [
+    {
+     "id": "GHO-RC02-P1",
+     "desc": "NCD_DTH_TOT display upper bound vs High, FRA, 2001, SEX_BTSX, GHECAUSES_GHE060",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "abs(upper_bound(v) - high) <= max(1, 0.001*high)",
+     "fixed_means": "upper bound shown in Value equals the High field",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://ghoapi.azureedge.net/api/NCD_DTH_TOT?$filter=SpatialDim%20eq%20'FRA'%20and%20TimeDim%20eq%202001%20and%20Dim1%20eq%20'SEX_BTSX'%20and%20Dim2%20eq%20'GHECAUSES_GHE060'"
+     ],
+     "published": {
+      "v": "458 779 [376 020-458 779]",
+      "high": 559969.4
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "v": "458 779 [376 020-458 779]",
+      "high": 559969.4
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC02-P2",
+     "desc": "NCD_DTH_TOT display upper bound vs High, CMR, 2017, SEX_BTSX, GHECAUSES_GHE060",
+     "source": "random corrections row (seed 20261209)",
+     "fixed_if": "abs(upper_bound(v) - high) <= max(1, 0.001*high)",
+     "fixed_means": "upper bound shown in Value equals the High field",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://ghoapi.azureedge.net/api/NCD_DTH_TOT?$filter=SpatialDim%20eq%20'CMR'%20and%20TimeDim%20eq%202017%20and%20Dim1%20eq%20'SEX_BTSX'%20and%20Dim2%20eq%20'GHECAUSES_GHE060'"
+     ],
+     "published": {
+      "v": "65 422 [32 480-65 422]",
+      "high": 116680.3
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "v": "65 422 [32 480-65 422]",
+      "high": 116680.3
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC02-P3",
+     "desc": "NCD_DTH_TOT display upper bound vs High, NLD, 2015, SEX_BTSX, GHECAUSES_GHE060",
+     "source": "random corrections row (seed 20261209)",
+     "fixed_if": "abs(upper_bound(v) - high) <= max(1, 0.001*high)",
+     "fixed_means": "upper bound shown in Value equals the High field",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://ghoapi.azureedge.net/api/NCD_DTH_TOT?$filter=SpatialDim%20eq%20'NLD'%20and%20TimeDim%20eq%202015%20and%20Dim1%20eq%20'SEX_BTSX'%20and%20Dim2%20eq%20'GHECAUSES_GHE060'"
+     ],
+     "published": {
+      "v": "131 439 [104 760-131 439]",
+      "high": 164210.6
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "v": "131 439 [104 760-131 439]",
+      "high": 164210.6
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC02-P4",
+     "desc": "NCD_DTH_TOT display upper bound vs High, DZA, 2011, SEX_BTSX, GHECAUSES_GHE060",
+     "source": "random corrections row (seed 20261209)",
+     "fixed_if": "abs(upper_bound(v) - high) <= max(1, 0.001*high)",
+     "fixed_means": "upper bound shown in Value equals the High field",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://ghoapi.azureedge.net/api/NCD_DTH_TOT?$filter=SpatialDim%20eq%20'DZA'%20and%20TimeDim%20eq%202011%20and%20Dim1%20eq%20'SEX_BTSX'%20and%20Dim2%20eq%20'GHECAUSES_GHE060'"
+     ],
+     "published": {
+      "v": "115 405 [65 908-115 405]",
+      "high": 187310.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "v": "115 405 [65 908-115 405]",
+      "high": 187310.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC02-P5",
+     "desc": "NCD_DTH_TOT display upper bound vs High, UZB, 2008, SEX_FMLE, GHECAUSES_GHE060",
+     "source": "random corrections row (seed 20261209)",
+     "fixed_if": "abs(upper_bound(v) - high) <= max(1, 0.001*high)",
+     "fixed_means": "upper bound shown in Value equals the High field",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://ghoapi.azureedge.net/api/NCD_DTH_TOT?$filter=SpatialDim%20eq%20'UZB'%20and%20TimeDim%20eq%202008%20and%20Dim1%20eq%20'SEX_FMLE'%20and%20Dim2%20eq%20'GHECAUSES_GHE060'"
+     ],
+     "published": {
+      "v": "74 676 [61 278-74 676]",
+      "high": 91422.3
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "v": "74 676 [61 278-74 676]",
+      "high": 91422.3
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "GHO-RC03",
+   "kind": "probes",
+   "audit": "WHO GHO integrity audit",
+   "audit_repo": "https://github.com/Frostbyrne/gho-integrity-audit",
+   "evidence": "https://github.com/Frostbyrne/gho-integrity-audit/blob/main/verify/CONFIRMED.md",
+   "agency": "WHO (Global Health Observatory)",
+   "title": "Alcohol production & trade (8 indicators): NumericValue 1000× too small",
+   "severity": "HIGH",
+   "reported_on": "2026-12-07",
+   "reported_via": "Email to the GHO team (gho_info@who.int), all 12 root causes with evidence and corrections links",
+   "status": "STILL_WRONG",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 5,
+    "n_fixed": 0,
+    "n_wrong": 5,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "status_since": "2026-12-09",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "days_since_report": 2,
+   "probes": [
+    {
+     "id": "GHO-RC03-P1",
+     "desc": "SA_0000001678 NumericValue vs Value, USA, 2005",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "n >= 1000 and abs(n - lead_number(v)) <= 0.001*n",
+     "fixed_means": "NumericValue equals the thousands-separated Value (≥ 1,000 thousand hl)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://ghoapi.azureedge.net/api/SA_0000001678?$filter=SpatialDim%20eq%20'USA'%20and%20TimeDim%20eq%202005"
+     ],
+     "published": {
+      "n": 210.831,
+      "v": 210831.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "n": 210.831,
+      "v": 210831.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC03-P2",
+     "desc": "SA_0000001678 NumericValue vs Value, BDI, 2005",
+     "source": "random corrections row (seed 20261209), corrected 1012.0",
+     "fixed_if": "n >= 1000 and abs(n - lead_number(v)) <= 0.001*n",
+     "fixed_means": "NumericValue equals the thousands-separated Value (≥ 1,000 thousand hl)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://ghoapi.azureedge.net/api/SA_0000001678?$filter=SpatialDim%20eq%20'BDI'%20and%20TimeDim%20eq%202005"
+     ],
+     "published": {
+      "n": 1.012,
+      "v": 1012.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "n": 1.012,
+      "v": 1012.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC03-P3",
+     "desc": "SA_0000001678 NumericValue vs Value, KAZ, 2004",
+     "source": "random corrections row (seed 20261209), corrected 3404.0",
+     "fixed_if": "n >= 1000 and abs(n - lead_number(v)) <= 0.001*n",
+     "fixed_means": "NumericValue equals the thousands-separated Value (≥ 1,000 thousand hl)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://ghoapi.azureedge.net/api/SA_0000001678?$filter=SpatialDim%20eq%20'KAZ'%20and%20TimeDim%20eq%202004"
+     ],
+     "published": {
+      "n": 3.404,
+      "v": 3404.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "n": 3.404,
+      "v": 3404.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC03-P4",
+     "desc": "SA_0000001678 NumericValue vs Value, TUR, 2003",
+     "source": "random corrections row (seed 20261209), corrected 7939.0",
+     "fixed_if": "n >= 1000 and abs(n - lead_number(v)) <= 0.001*n",
+     "fixed_means": "NumericValue equals the thousands-separated Value (≥ 1,000 thousand hl)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://ghoapi.azureedge.net/api/SA_0000001678?$filter=SpatialDim%20eq%20'TUR'%20and%20TimeDim%20eq%202003"
+     ],
+     "published": {
+      "n": 7.939,
+      "v": 7939.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "n": 7.939,
+      "v": 7939.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC03-P5",
+     "desc": "SA_0000001676 NumericValue vs Value, ROU, 2002",
+     "source": "random corrections row (seed 20261209), corrected 11627.0",
+     "fixed_if": "n >= 1000 and abs(n - lead_number(v)) <= 0.001*n",
+     "fixed_means": "NumericValue equals the thousands-separated Value (≥ 1,000 thousand hl)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://ghoapi.azureedge.net/api/SA_0000001676?$filter=SpatialDim%20eq%20'ROU'%20and%20TimeDim%20eq%202002"
+     ],
+     "published": {
+      "n": 11.627,
+      "v": 11627.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "n": 11.627,
+      "v": 11627.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "GHO-RC04",
+   "kind": "probes",
+   "audit": "WHO GHO integrity audit",
+   "audit_repo": "https://github.com/Frostbyrne/gho-integrity-audit",
+   "evidence": "https://github.com/Frostbyrne/gho-integrity-audit/blob/main/verify/CONFIRMED.md",
+   "agency": "WHO (Global Health Observatory)",
+   "title": "GHE burden counts don't add up (DALY ≠ YLL + YLD)",
+   "severity": "HIGH",
+   "reported_on": "2026-12-07",
+   "reported_via": "Email to the GHO team (gho_info@who.int), all 12 root causes with evidence and corrections links",
+   "status": "STILL_WRONG",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 5,
+    "n_fixed": 0,
+    "n_wrong": 5,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "status_since": "2026-12-09",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "days_since_report": 2,
+   "probes": [
+    {
+     "id": "GHO-RC04-P1",
+     "desc": "GHE_DALYNUM vs GHE_YLLNUM + GHE_YLDNUM, REG7_AHIGH, 2012, SEX_MLE, AGEGROUP_AGEAll, GHECAUSES_GHE001",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "abs(daly - yll - yld) <= 0.01*daly + 2",
+     "fixed_means": "DALY = YLL + YLD (within 1%)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://ghoapi.azureedge.net/api/GHE_DALYNUM?$filter=SpatialDim%20eq%20'REG7_AHIGH'%20and%20TimeDim%20eq%202012%20and%20Dim1%20eq%20'SEX_MLE'%20and%20Dim2%20eq%20'AGEGROUP_AGEAll'%20and%20Dim3%20eq%20'GHECAUSES_GHE001'",
+      "https://ghoapi.azureedge.net/api/GHE_YLLNUM?$filter=SpatialDim%20eq%20'REG7_AHIGH'%20and%20TimeDim%20eq%202012%20and%20Dim1%20eq%20'SEX_MLE'%20and%20Dim2%20eq%20'AGEGROUP_AGEAll'%20and%20Dim3%20eq%20'GHECAUSES_GHE001'",
+      "https://ghoapi.azureedge.net/api/GHE_YLDNUM?$filter=SpatialDim%20eq%20'REG7_AHIGH'%20and%20TimeDim%20eq%202012%20and%20Dim1%20eq%20'SEX_MLE'%20and%20Dim2%20eq%20'AGEGROUP_AGEAll'%20and%20Dim3%20eq%20'GHECAUSES_GHE001'"
+     ],
+     "published": {
+      "daly": 15455173.0,
+      "yll": 11395719.0,
+      "yld": 3423835.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "daly": 15455173.0,
+      "yll": 11395719.0,
+      "yld": 3423835.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC04-P2",
+     "desc": "GHE_DALYNUM vs GHE_YLLNUM + GHE_YLDNUM, GLOBAL, 2000, SEX_BTSX, AGEGROUP_AGEAll, GHECAUSES_GHE001",
+     "source": "CONFIRMED.md example (YLL > DALY)",
+     "fixed_if": "abs(daly - yll - yld) <= 0.01*daly + 2",
+     "fixed_means": "DALY = YLL + YLD (within 1%)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://ghoapi.azureedge.net/api/GHE_DALYNUM?$filter=SpatialDim%20eq%20'GLOBAL'%20and%20TimeDim%20eq%202000%20and%20Dim1%20eq%20'SEX_BTSX'%20and%20Dim2%20eq%20'AGEGROUP_AGEAll'%20and%20Dim3%20eq%20'GHECAUSES_GHE001'",
+      "https://ghoapi.azureedge.net/api/GHE_YLLNUM?$filter=SpatialDim%20eq%20'GLOBAL'%20and%20TimeDim%20eq%202000%20and%20Dim1%20eq%20'SEX_BTSX'%20and%20Dim2%20eq%20'AGEGROUP_AGEAll'%20and%20Dim3%20eq%20'GHECAUSES_GHE001'",
+      "https://ghoapi.azureedge.net/api/GHE_YLDNUM?$filter=SpatialDim%20eq%20'GLOBAL'%20and%20TimeDim%20eq%202000%20and%20Dim1%20eq%20'SEX_BTSX'%20and%20Dim2%20eq%20'AGEGROUP_AGEAll'%20and%20Dim3%20eq%20'GHECAUSES_GHE001'"
+     ],
+     "published": {
+      "daly": 925727936.0,
+      "yll": 1125353216.0,
+      "yld": 118068360.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "daly": 925727936.0,
+      "yll": 1125353216.0,
+      "yld": 118068360.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC04-P3",
+     "desc": "GHE_DALYNUM vs GHE_YLLNUM + GHE_YLDNUM, MDG_LAC, 2000, SEX_MLE, AGEGROUP_AGEAll, GHECAUSES_GHE129",
+     "source": "random corrections row (seed 20261209)",
+     "fixed_if": "abs(daly - yll - yld) <= 0.01*daly + 2",
+     "fixed_means": "DALY = YLL + YLD (within 1%)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://ghoapi.azureedge.net/api/GHE_DALYNUM?$filter=SpatialDim%20eq%20'MDG_LAC'%20and%20TimeDim%20eq%202000%20and%20Dim1%20eq%20'SEX_MLE'%20and%20Dim2%20eq%20'AGEGROUP_AGEAll'%20and%20Dim3%20eq%20'GHECAUSES_GHE129'",
+      "https://ghoapi.azureedge.net/api/GHE_YLLNUM?$filter=SpatialDim%20eq%20'MDG_LAC'%20and%20TimeDim%20eq%202000%20and%20Dim1%20eq%20'SEX_MLE'%20and%20Dim2%20eq%20'AGEGROUP_AGEAll'%20and%20Dim3%20eq%20'GHECAUSES_GHE129'",
+      "https://ghoapi.azureedge.net/api/GHE_YLDNUM?$filter=SpatialDim%20eq%20'MDG_LAC'%20and%20TimeDim%20eq%202000%20and%20Dim1%20eq%20'SEX_MLE'%20and%20Dim2%20eq%20'AGEGROUP_AGEAll'%20and%20Dim3%20eq%20'GHECAUSES_GHE129'"
+     ],
+     "published": {
+      "daly": 45859.0,
+      "yll": 9671.0,
+      "yld": 24537.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "daly": 45859.0,
+      "yll": 9671.0,
+      "yld": 24537.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC04-P4",
+     "desc": "GHE_DALYNUM vs GHE_YLLNUM + GHE_YLDNUM, MDG_LAC, 2012, SEX_FMLE, AGEGROUP_YEARS70+, GHECAUSES_GHE069",
+     "source": "random corrections row (seed 20261209)",
+     "fixed_if": "abs(daly - yll - yld) <= 0.01*daly + 2",
+     "fixed_means": "DALY = YLL + YLD (within 1%)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://ghoapi.azureedge.net/api/GHE_DALYNUM?$filter=SpatialDim%20eq%20'MDG_LAC'%20and%20TimeDim%20eq%202012%20and%20Dim1%20eq%20'SEX_FMLE'%20and%20Dim2%20eq%20'AGEGROUP_YEARS70%2B'%20and%20Dim3%20eq%20'GHECAUSES_GHE069'",
+      "https://ghoapi.azureedge.net/api/GHE_YLLNUM?$filter=SpatialDim%20eq%20'MDG_LAC'%20and%20TimeDim%20eq%202012%20and%20Dim1%20eq%20'SEX_FMLE'%20and%20Dim2%20eq%20'AGEGROUP_YEARS70%2B'%20and%20Dim3%20eq%20'GHECAUSES_GHE069'",
+      "https://ghoapi.azureedge.net/api/GHE_YLDNUM?$filter=SpatialDim%20eq%20'MDG_LAC'%20and%20TimeDim%20eq%202012%20and%20Dim1%20eq%20'SEX_FMLE'%20and%20Dim2%20eq%20'AGEGROUP_YEARS70%2B'%20and%20Dim3%20eq%20'GHECAUSES_GHE069'"
+     ],
+     "published": {
+      "daly": 35024.0,
+      "yll": 34107.0,
+      "yld": 1395.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "daly": 35024.0,
+      "yll": 34107.0,
+      "yld": 1395.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC04-P5",
+     "desc": "GHE_DALYNUM vs GHE_YLLNUM + GHE_YLDNUM, GLOBAL, 2000, SEX_MLE, AGEGROUP_YEARS70+, GHECAUSES_GHE062",
+     "source": "random corrections row (seed 20261209)",
+     "fixed_if": "abs(daly - yll - yld) <= 0.01*daly + 2",
+     "fixed_means": "DALY = YLL + YLD (within 1%)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://ghoapi.azureedge.net/api/GHE_DALYNUM?$filter=SpatialDim%20eq%20'GLOBAL'%20and%20TimeDim%20eq%202000%20and%20Dim1%20eq%20'SEX_MLE'%20and%20Dim2%20eq%20'AGEGROUP_YEARS70%2B'%20and%20Dim3%20eq%20'GHECAUSES_GHE062'",
+      "https://ghoapi.azureedge.net/api/GHE_YLLNUM?$filter=SpatialDim%20eq%20'GLOBAL'%20and%20TimeDim%20eq%202000%20and%20Dim1%20eq%20'SEX_MLE'%20and%20Dim2%20eq%20'AGEGROUP_YEARS70%2B'%20and%20Dim3%20eq%20'GHECAUSES_GHE062'",
+      "https://ghoapi.azureedge.net/api/GHE_YLDNUM?$filter=SpatialDim%20eq%20'GLOBAL'%20and%20TimeDim%20eq%202000%20and%20Dim1%20eq%20'SEX_MLE'%20and%20Dim2%20eq%20'AGEGROUP_YEARS70%2B'%20and%20Dim3%20eq%20'GHECAUSES_GHE062'"
+     ],
+     "published": {
+      "daly": 955340.0,
+      "yll": 663364.0,
+      "yld": 20276.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "daly": 955340.0,
+      "yll": 663364.0,
+      "yld": 20276.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "GHO-RC05",
+   "kind": "probes",
+   "audit": "WHO GHO integrity audit",
+   "audit_repo": "https://github.com/Frostbyrne/gho-integrity-audit",
+   "evidence": "https://github.com/Frostbyrne/gho-integrity-audit/blob/main/verify/CONFIRMED.md",
+   "agency": "WHO (Global Health Observatory)",
+   "title": "Foodborne disease burden (14 indicators): duplicate keys, hazard identity dropped",
+   "severity": "DATA LOSS",
+   "reported_on": "2026-12-07",
+   "reported_via": "Email to the GHO team (gho_info@who.int), all 12 root causes with evidence and corrections links",
+   "status": "STILL_WRONG",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 4,
+    "n_fixed": 0,
+    "n_wrong": 4,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "status_since": "2026-12-09",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "days_since_report": 2,
+   "probes": [
+    {
+     "id": "GHO-RC05-P1",
+     "desc": "FOODBORNE_YLD records sharing one key with different values, GLOBAL, 2013, AGEGROUP_YEARSALL, FOODBORNE_HAZARD1_FOODBORNE_HAZARD1_INF, FOODBORNE_HAZARD2_FOODBORNE_HAZARD2_IBA",
+     "source": "random corrections row (seed 20261209)",
+     "fixed_if": "maxdup <= 1",
+     "fixed_means": "no two records with the same key carry different values (or records withdrawn)",
+     "withdrawn_is_fix": true,
+     "links": [
+      "https://ghoapi.azureedge.net/api/FOODBORNE_YLD?$filter=SpatialDim%20eq%20'GLOBAL'%20and%20TimeDim%20eq%202013%20and%20Dim1%20eq%20'AGEGROUP_YEARSALL'%20and%20Dim2%20eq%20'FOODBORNE_HAZARD1_FOODBORNE_HAZARD1_INF'%20and%20Dim3%20eq%20'FOODBORNE_HAZARD2_FOODBORNE_HAZARD2_IBA'"
+     ],
+     "published": {
+      "maxdup": 7.0,
+      "n": 7.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "maxdup": 7.0,
+      "n": 7.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC05-P2",
+     "desc": "FOODBORNE_DALY_CASE records sharing one key with different values, GLOBAL, 2016, AGEGROUP_YEARS05PLUS, FOODBORNE_HAZARD1_FOODBORNE_HAZARD1_INF, FOODBORNE_HAZARD2_FOODBORNE_HAZARD2_IPA",
+     "source": "random corrections row (seed 20261209)",
+     "fixed_if": "maxdup <= 1",
+     "fixed_means": "no two records with the same key carry different values (or records withdrawn)",
+     "withdrawn_is_fix": true,
+     "links": [
+      "https://ghoapi.azureedge.net/api/FOODBORNE_DALY_CASE?$filter=SpatialDim%20eq%20'GLOBAL'%20and%20TimeDim%20eq%202016%20and%20Dim1%20eq%20'AGEGROUP_YEARS05PLUS'%20and%20Dim2%20eq%20'FOODBORNE_HAZARD1_FOODBORNE_HAZARD1_INF'%20and%20Dim3%20eq%20'FOODBORNE_HAZARD2_FOODBORNE_HAZARD2_IPA'"
+     ],
+     "published": {
+      "maxdup": 12.0,
+      "n": 15.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "maxdup": 12.0,
+      "n": 15.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC05-P3",
+     "desc": "FOODBORNE_YLL_100K records sharing one key with different values, GLOBAL, 2008, AGEGROUP_YEARS05PLUS, FOODBORNE_HAZARD1_FOODBORNE_HAZARD1_INF, FOODBORNE_HAZARD2_FOODBORNE_HAZARD2_IBA",
+     "source": "random corrections row (seed 20261209)",
+     "fixed_if": "maxdup <= 1",
+     "fixed_means": "no two records with the same key carry different values (or records withdrawn)",
+     "withdrawn_is_fix": true,
+     "links": [
+      "https://ghoapi.azureedge.net/api/FOODBORNE_YLL_100K?$filter=SpatialDim%20eq%20'GLOBAL'%20and%20TimeDim%20eq%202008%20and%20Dim1%20eq%20'AGEGROUP_YEARS05PLUS'%20and%20Dim2%20eq%20'FOODBORNE_HAZARD1_FOODBORNE_HAZARD1_INF'%20and%20Dim3%20eq%20'FOODBORNE_HAZARD2_FOODBORNE_HAZARD2_IBA'"
+     ],
+     "published": {
+      "maxdup": 7.0,
+      "n": 7.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "maxdup": 7.0,
+      "n": 7.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC05-P4",
+     "desc": "FOODBORNE_YLL records sharing one key with different values, GLOBAL, 2000, AGEGROUP_YEARS05PLUS, FOODBORNE_HAZARD1_FOODBORNE_HAZARD1_INF, FOODBORNE_HAZARD2_FOODBORNE_HAZARD2_IPA",
+     "source": "random corrections row (seed 20261209)",
+     "fixed_if": "maxdup <= 1",
+     "fixed_means": "no two records with the same key carry different values (or records withdrawn)",
+     "withdrawn_is_fix": true,
+     "links": [
+      "https://ghoapi.azureedge.net/api/FOODBORNE_YLL?$filter=SpatialDim%20eq%20'GLOBAL'%20and%20TimeDim%20eq%202000%20and%20Dim1%20eq%20'AGEGROUP_YEARS05PLUS'%20and%20Dim2%20eq%20'FOODBORNE_HAZARD1_FOODBORNE_HAZARD1_INF'%20and%20Dim3%20eq%20'FOODBORNE_HAZARD2_FOODBORNE_HAZARD2_IPA'"
+     ],
+     "published": {
+      "maxdup": 11.0,
+      "n": 15.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "maxdup": 11.0,
+      "n": 15.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "GHO-RC06",
+   "kind": "probes",
+   "audit": "WHO GHO integrity audit",
+   "audit_repo": "https://github.com/Frostbyrne/gho-integrity-audit",
+   "evidence": "https://github.com/Frostbyrne/gho-integrity-audit/blob/main/verify/CONFIRMED.md",
+   "agency": "WHO (Global Health Observatory)",
+   "title": "Percentages stored as fractions (TOTENV, LEAD, SHS indicators)",
+   "severity": "HIGH",
+   "reported_on": "2026-12-07",
+   "reported_via": "Email to the GHO team (gho_info@who.int), all 12 root causes with evidence and corrections links",
+   "status": "STILL_WRONG",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 5,
+    "n_fixed": 0,
+    "n_wrong": 5,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "status_since": "2026-12-09",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "days_since_report": 2,
+   "probes": [
+    {
+     "id": "GHO-RC06-P1",
+     "desc": "TOTENV_5 NumericValue vs percentage Value, BHR, 2012, ENVCAUSE_ENVCAUSE000",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "n >= 1 and abs(n - lead_number(v)) <= 0.01*n",
+     "fixed_means": "NumericValue equals the percentage shown in Value",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://ghoapi.azureedge.net/api/TOTENV_5?$filter=SpatialDim%20eq%20'BHR'%20and%20TimeDim%20eq%202012%20and%20Dim1%20eq%20'ENVCAUSE_ENVCAUSE000'"
+     ],
+     "published": {
+      "n": 0.16,
+      "v": 16.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "n": 0.16,
+      "v": 16.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC06-P2",
+     "desc": "TOTENV_6 NumericValue vs percentage Value, CMR, 2012, ENVCAUSE_ENVCAUSE000",
+     "source": "random corrections row (seed 20261209)",
+     "fixed_if": "n >= 1 and abs(n - lead_number(v)) <= 0.01*n",
+     "fixed_means": "NumericValue equals the percentage shown in Value",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://ghoapi.azureedge.net/api/TOTENV_6?$filter=SpatialDim%20eq%20'CMR'%20and%20TimeDim%20eq%202012%20and%20Dim1%20eq%20'ENVCAUSE_ENVCAUSE000'"
+     ],
+     "published": {
+      "n": 0.23,
+      "v": 23.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "n": 0.23,
+      "v": 23.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC06-P3",
+     "desc": "LEAD_4 NumericValue vs percentage Value, WHO_LMI_AFR, 2004",
+     "source": "random corrections row (seed 20261209)",
+     "fixed_if": "n >= 1 and abs(n - lead_number(v)) <= 0.01*n",
+     "fixed_means": "NumericValue equals the percentage shown in Value",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://ghoapi.azureedge.net/api/LEAD_4?$filter=SpatialDim%20eq%20'WHO_LMI_AFR'%20and%20TimeDim%20eq%202004"
+     ],
+     "published": {
+      "n": 0.12,
+      "v": 12.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "n": 0.12,
+      "v": 12.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC06-P4",
+     "desc": "SHS_1 NumericValue vs percentage Value, WHO_LMI_EMR, 2004",
+     "source": "random corrections row (seed 20261209)",
+     "fixed_if": "n >= 1 and abs(n - lead_number(v)) <= 0.01*n",
+     "fixed_means": "NumericValue equals the percentage shown in Value",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://ghoapi.azureedge.net/api/SHS_1?$filter=SpatialDim%20eq%20'WHO_LMI_EMR'%20and%20TimeDim%20eq%202004"
+     ],
+     "published": {
+      "n": 0.35,
+      "v": 35.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "n": 0.35,
+      "v": 35.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC06-P5",
+     "desc": "LEAD_2 NumericValue vs percentage Value, WHO_LMI_WPR, 2004",
+     "source": "random corrections row (seed 20261209)",
+     "fixed_if": "n >= 1 and abs(n - lead_number(v)) <= 0.01*n",
+     "fixed_means": "NumericValue equals the percentage shown in Value",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://ghoapi.azureedge.net/api/LEAD_2?$filter=SpatialDim%20eq%20'WHO_LMI_WPR'%20and%20TimeDim%20eq%202004"
+     ],
+     "published": {
+      "n": 0.11,
+      "v": 11.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "n": 0.11,
+      "v": 11.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "GHO-RC07",
+   "kind": "probes",
+   "audit": "WHO GHO integrity audit",
+   "audit_repo": "https://github.com/Frostbyrne/gho-integrity-audit",
+   "evidence": "https://github.com/Frostbyrne/gho-integrity-audit/blob/main/verify/CONFIRMED.md",
+   "agency": "WHO (Global Health Observatory)",
+   "title": "Anaemia counts: UN-region uncertainty bounds lost a digit",
+   "severity": "MEDIUM",
+   "reported_on": "2026-12-07",
+   "reported_via": "Email to the GHO team (gho_info@who.int), all 12 root causes with evidence and corrections links",
+   "status": "STILL_WRONG",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 4,
+    "n_fixed": 0,
+    "n_wrong": 4,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "status_since": "2026-12-09",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "days_since_report": 2,
+   "probes": [
+    {
+     "id": "GHO-RC07-P1",
+     "desc": "NUTRITION_ANAEMIA_CHILDREN_NUM point vs 95% interval, 2, 2019, SEX_BTSX",
+     "source": "CONFIRMED.md (UN region 2, Africa)",
+     "fixed_if": "lo <= n <= hi",
+     "fixed_means": "Low ≤ estimate ≤ High (or the bounds withdrawn)",
+     "withdrawn_is_fix": true,
+     "links": [
+      "https://ghoapi.azureedge.net/api/NUTRITION_ANAEMIA_CHILDREN_NUM?$filter=SpatialDim%20eq%20'2'%20and%20TimeDim%20eq%202019%20and%20Dim1%20eq%20'SEX_BTSX'"
+     ],
+     "published": {
+      "n": 112786.669,
+      "lo": 10597.0,
+      "hi": 11943.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "n": 112786.669,
+      "lo": 10597.0,
+      "hi": 11943.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC07-P2",
+     "desc": "NUTRITION_ANAEMIA_CHILDREN_NUM point vs 95% interval, 142, 2019, SEX_BTSX",
+     "source": "CONFIRMED.md (UN region 142, Asia)",
+     "fixed_if": "lo <= n <= hi",
+     "fixed_means": "Low ≤ estimate ≤ High (or the bounds withdrawn)",
+     "withdrawn_is_fix": true,
+     "links": [
+      "https://ghoapi.azureedge.net/api/NUTRITION_ANAEMIA_CHILDREN_NUM?$filter=SpatialDim%20eq%20'142'%20and%20TimeDim%20eq%202019%20and%20Dim1%20eq%20'SEX_BTSX'"
+     ],
+     "published": {
+      "n": 136450.372,
+      "lo": 11385.0,
+      "hi": 15971.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "n": 136450.372,
+      "lo": 11385.0,
+      "hi": 15971.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC07-P3",
+     "desc": "NUTRITION_ANAEMIA_CHILDREN_NUM point vs 95% interval, 2, 2005, SEX_BTSX",
+     "source": "CONFIRMED.md (every year)",
+     "fixed_if": "lo <= n <= hi",
+     "fixed_means": "Low ≤ estimate ≤ High (or the bounds withdrawn)",
+     "withdrawn_is_fix": true,
+     "links": [
+      "https://ghoapi.azureedge.net/api/NUTRITION_ANAEMIA_CHILDREN_NUM?$filter=SpatialDim%20eq%20'2'%20and%20TimeDim%20eq%202005%20and%20Dim1%20eq%20'SEX_BTSX'"
+     ],
+     "published": {
+      "n": 93631.976,
+      "lo": 9009.0,
+      "hi": 9694.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "n": 93631.976,
+      "lo": 9009.0,
+      "hi": 9694.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC07-P4",
+     "desc": "NUTRITION_ANAEMIA_CHILDREN_NUM point vs 95% interval, 142, 2012, SEX_BTSX",
+     "source": "CONFIRMED.md (every year)",
+     "fixed_if": "lo <= n <= hi",
+     "fixed_means": "Low ≤ estimate ≤ High (or the bounds withdrawn)",
+     "withdrawn_is_fix": true,
+     "links": [
+      "https://ghoapi.azureedge.net/api/NUTRITION_ANAEMIA_CHILDREN_NUM?$filter=SpatialDim%20eq%20'142'%20and%20TimeDim%20eq%202012%20and%20Dim1%20eq%20'SEX_BTSX'"
+     ],
+     "published": {
+      "n": 146347.359,
+      "lo": 13011.0,
+      "hi": 16291.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "n": 146347.359,
+      "lo": 13011.0,
+      "hi": 16291.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "GHO-RC08",
+   "kind": "probes",
+   "audit": "WHO GHO integrity audit",
+   "audit_repo": "https://github.com/Frostbyrne/gho-integrity-audit",
+   "evidence": "https://github.com/Frostbyrne/gho-integrity-audit/blob/main/verify/CONFIRMED.md",
+   "agency": "WHO (Global Health Observatory)",
+   "title": "Alcohol consumption (SDG 3.5.2 family): 95% CIs that exclude their own estimate",
+   "severity": "MEDIUM",
+   "reported_on": "2026-12-07",
+   "reported_via": "Email to the GHO team (gho_info@who.int), all 12 root causes with evidence and corrections links",
+   "status": "STILL_WRONG",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 5,
+    "n_fixed": 0,
+    "n_wrong": 5,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "status_since": "2026-12-09",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "days_since_report": 2,
+   "probes": [
+    {
+     "id": "GHO-RC08-P1",
+     "desc": "SA_0000001822 point vs 95% interval, BHS, 2018, SEX_MLE",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "lo <= n <= hi",
+     "fixed_means": "Low ≤ estimate ≤ High (or the bounds withdrawn)",
+     "withdrawn_is_fix": true,
+     "links": [
+      "https://ghoapi.azureedge.net/api/SA_0000001822?$filter=SpatialDim%20eq%20'BHS'%20and%20TimeDim%20eq%202018%20and%20Dim1%20eq%20'SEX_MLE'"
+     ],
+     "published": {
+      "n": 7.6,
+      "lo": 21.7,
+      "hi": 27.4
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "n": 7.6,
+      "lo": 21.7,
+      "hi": 27.4
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC08-P2",
+     "desc": "SA_0000001822 point vs 95% interval, THA, 2018, SEX_MLE",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "lo <= n <= hi",
+     "fixed_means": "Low ≤ estimate ≤ High (or the bounds withdrawn)",
+     "withdrawn_is_fix": true,
+     "links": [
+      "https://ghoapi.azureedge.net/api/SA_0000001822?$filter=SpatialDim%20eq%20'THA'%20and%20TimeDim%20eq%202018%20and%20Dim1%20eq%20'SEX_MLE'"
+     ],
+     "published": {
+      "n": 13.4,
+      "lo": 21.1,
+      "hi": 27.5
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "n": 13.4,
+      "lo": 21.1,
+      "hi": 27.5
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC08-P3",
+     "desc": "SA_0000001822 point vs 95% interval, ATG, 2018, SEX_MLE",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "lo <= n <= hi",
+     "fixed_means": "Low ≤ estimate ≤ High (or the bounds withdrawn)",
+     "withdrawn_is_fix": true,
+     "links": [
+      "https://ghoapi.azureedge.net/api/SA_0000001822?$filter=SpatialDim%20eq%20'ATG'%20and%20TimeDim%20eq%202018%20and%20Dim1%20eq%20'SEX_MLE'"
+     ],
+     "published": {
+      "n": 10.3,
+      "lo": 17.0,
+      "hi": 22.1
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "n": 10.3,
+      "lo": 17.0,
+      "hi": 22.1
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC08-P4",
+     "desc": "SA_0000001409 point vs 95% interval, ARE, 2011, SEX_MLE",
+     "source": "random corrections row (seed 20261209)",
+     "fixed_if": "lo <= n <= hi",
+     "fixed_means": "Low ≤ estimate ≤ High (or the bounds withdrawn)",
+     "withdrawn_is_fix": true,
+     "links": [
+      "https://ghoapi.azureedge.net/api/SA_0000001409?$filter=SpatialDim%20eq%20'ARE'%20and%20TimeDim%20eq%202011%20and%20Dim1%20eq%20'SEX_MLE'"
+     ],
+     "published": {
+      "n": 80.7182693,
+      "lo": 72.7949254,
+      "hi": 78.8402373
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "n": 80.7182693,
+      "lo": 72.7949254,
+      "hi": 78.8402373
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC08-P5",
+     "desc": "SA_0000001822 point vs 95% interval, EST, 2018, SEX_MLE",
+     "source": "random corrections row (seed 20261209)",
+     "fixed_if": "lo <= n <= hi",
+     "fixed_means": "Low ≤ estimate ≤ High (or the bounds withdrawn)",
+     "withdrawn_is_fix": true,
+     "links": [
+      "https://ghoapi.azureedge.net/api/SA_0000001822?$filter=SpatialDim%20eq%20'EST'%20and%20TimeDim%20eq%202018%20and%20Dim1%20eq%20'SEX_MLE'"
+     ],
+     "published": {
+      "n": 15.0,
+      "lo": 29.0,
+      "hi": 36.8
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "n": 15.0,
+      "lo": 29.0,
+      "hi": 36.8
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "GHO-RC09",
+   "kind": "probes",
+   "audit": "WHO GHO integrity audit",
+   "audit_repo": "https://github.com/Frostbyrne/gho-integrity-audit",
+   "evidence": "https://github.com/Frostbyrne/gho-integrity-audit/blob/main/verify/CONFIRMED.md",
+   "agency": "WHO (Global Health Observatory)",
+   "title": "Hepatitis B carriers labelled “per 100 000” are counts in thousands",
+   "severity": "MEDIUM",
+   "reported_on": "2026-12-07",
+   "reported_via": "Email to the GHO team (gho_info@who.int), all 12 root causes with evidence and corrections links",
+   "status": "STILL_WRONG",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 3,
+    "n_fixed": 0,
+    "n_wrong": 3,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "status_since": "2026-12-09",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "days_since_report": 2,
+   "probes": [
+    {
+     "id": "GHO-RC09-P1",
+     "desc": "HEPB_HBSAG_CARRIER indicator name unit",
+     "source": "corrections relabel row",
+     "fixed_if": "not contains(name, 'per 100 000')",
+     "fixed_means": "indicator name no longer says 'per 100 000'",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://ghoapi.azureedge.net/api/Indicator?$filter=IndicatorCode%20eq%20'HEPB_HBSAG_CARRIER'"
+     ],
+     "published": {
+      "name": "Hepatitis B surface antigen (HBsAG) carriers (per 100 000 population)"
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "name": "Hepatitis B surface antigen (HBsAG) carriers (per 100 000 population)"
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC09-P2",
+     "desc": "HEPB_HBSAG_CARRIER CHN, 2020, AGEGROUP_YEARSALL: value vs unit label (87,447 per 100k would be 87% of China)",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "not contains(name, 'per 100 000') or v <= 20000",
+     "fixed_means": "label no longer says 'per 100 000', or the value is plausible in that unit (v <= 20000)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://ghoapi.azureedge.net/api/Indicator?$filter=IndicatorCode%20eq%20'HEPB_HBSAG_CARRIER'",
+      "https://ghoapi.azureedge.net/api/HEPB_HBSAG_CARRIER?$filter=SpatialDim%20eq%20'CHN'%20and%20TimeDim%20eq%202020%20and%20Dim1%20eq%20'AGEGROUP_YEARSALL'"
+     ],
+     "published": {
+      "name": "Hepatitis B surface antigen (HBsAG) carriers (per 100 000 population)",
+      "v": 87447.2
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "name": "Hepatitis B surface antigen (HBsAG) carriers (per 100 000 population)",
+      "v": 87447.2
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC09-P3",
+     "desc": "HEPB_HBSAG_CARRIER GLOBAL, 2020, AGEGROUP_YEARSALL: value vs unit label (283,245 per 100k is impossible)",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "not contains(name, 'per 100 000') or v <= 20000",
+     "fixed_means": "label no longer says 'per 100 000', or the value is plausible in that unit (v <= 20000)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://ghoapi.azureedge.net/api/Indicator?$filter=IndicatorCode%20eq%20'HEPB_HBSAG_CARRIER'",
+      "https://ghoapi.azureedge.net/api/HEPB_HBSAG_CARRIER?$filter=SpatialDim%20eq%20'GLOBAL'%20and%20TimeDim%20eq%202020%20and%20Dim1%20eq%20'AGEGROUP_YEARSALL'"
+     ],
+     "published": {
+      "name": "Hepatitis B surface antigen (HBsAG) carriers (per 100 000 population)",
+      "v": 283245.1
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "name": "Hepatitis B surface antigen (HBsAG) carriers (per 100 000 population)",
+      "v": 283245.1
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "GHO-RC10",
+   "kind": "probes",
+   "audit": "WHO GHO integrity audit",
+   "audit_repo": "https://github.com/Frostbyrne/gho-integrity-audit",
+   "evidence": "https://github.com/Frostbyrne/gho-integrity-audit/blob/main/verify/CONFIRMED.md",
+   "agency": "WHO (Global Health Observatory)",
+   "title": "Child wasting counts labelled “millions” are thousands",
+   "severity": "MEDIUM",
+   "reported_on": "2026-12-07",
+   "reported_via": "Email to the GHO team (gho_info@who.int), all 12 root causes with evidence and corrections links",
+   "status": "STILL_WRONG",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 4,
+    "n_fixed": 0,
+    "n_wrong": 4,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "status_since": "2026-12-09",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "days_since_report": 2,
+   "probes": [
+    {
+     "id": "GHO-RC10-P1",
+     "desc": "NUTWASTINGNUM indicator name unit",
+     "source": "corrections relabel row",
+     "fixed_if": "not contains(name, 'millions')",
+     "fixed_means": "indicator name no longer says 'millions'",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://ghoapi.azureedge.net/api/Indicator?$filter=IndicatorCode%20eq%20'NUTWASTINGNUM'"
+     ],
+     "published": {
+      "name": "Wasted numbers among children under 5 years of age (millions), model-based estimates"
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "name": "Wasted numbers among children under 5 years of age (millions), model-based estimates"
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC10-P2",
+     "desc": "NUTSEVWASTINGNUM indicator name unit",
+     "source": "corrections relabel row",
+     "fixed_if": "not contains(name, 'millions')",
+     "fixed_means": "indicator name no longer says 'millions'",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://ghoapi.azureedge.net/api/Indicator?$filter=IndicatorCode%20eq%20'NUTSEVWASTINGNUM'"
+     ],
+     "published": {
+      "name": "Severe wasted numbers among children under 5 years of age (millions), model-based estimates"
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "name": "Severe wasted numbers among children under 5 years of age (millions), model-based estimates"
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC10-P3",
+     "desc": "NUTWASTINGNUM GLOBAL, 2022: value vs unit label (44,157.8 million wasted children is impossible)",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "not contains(name, 'millions') or v < 1000",
+     "fixed_means": "label no longer says 'millions', or the value is plausible in that unit (v < 1000)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://ghoapi.azureedge.net/api/Indicator?$filter=IndicatorCode%20eq%20'NUTWASTINGNUM'",
+      "https://ghoapi.azureedge.net/api/NUTWASTINGNUM?$filter=SpatialDim%20eq%20'GLOBAL'%20and%20TimeDim%20eq%202022"
+     ],
+     "published": {
+      "name": "Wasted numbers among children under 5 years of age (millions), model-based estimates",
+      "v": 44157.8
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "name": "Wasted numbers among children under 5 years of age (millions), model-based estimates",
+      "v": 44157.8
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC10-P4",
+     "desc": "NUTSEVWASTINGNUM GLOBAL, 2022: value vs unit label (12,655.6 million is impossible)",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "not contains(name, 'millions') or v < 1000",
+     "fixed_means": "label no longer says 'millions', or the value is plausible in that unit (v < 1000)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://ghoapi.azureedge.net/api/Indicator?$filter=IndicatorCode%20eq%20'NUTSEVWASTINGNUM'",
+      "https://ghoapi.azureedge.net/api/NUTSEVWASTINGNUM?$filter=SpatialDim%20eq%20'GLOBAL'%20and%20TimeDim%20eq%202022"
+     ],
+     "published": {
+      "name": "Severe wasted numbers among children under 5 years of age (millions), model-based estimates",
+      "v": 12655.6
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "name": "Severe wasted numbers among children under 5 years of age (millions), model-based estimates",
+      "v": 12655.6
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "GHO-RC11",
+   "kind": "probes",
+   "audit": "WHO GHO integrity audit",
+   "audit_repo": "https://github.com/Frostbyrne/gho-integrity-audit",
+   "evidence": "https://github.com/Frostbyrne/gho-integrity-audit/blob/main/verify/CONFIRMED.md",
+   "agency": "WHO (Global Health Observatory)",
+   "title": "SEAR regional HIV treatment coverage is impossible (below every member)",
+   "severity": "HIGH",
+   "reported_on": "2026-12-07",
+   "reported_via": "Email to the GHO team (gho_info@who.int), all 12 root causes with evidence and corrections links",
+   "status": "STILL_WRONG",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 5,
+    "n_fixed": 0,
+    "n_wrong": 5,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "status_since": "2026-12-09",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "days_since_report": 2,
+   "probes": [
+    {
+     "id": "GHO-RC11-P1",
+     "desc": "HIV_ARTCOVERAGE 2025: SEAR aggregate vs range of SEAR members",
+     "source": "CONFIRMED.md (2013–2025)",
+     "fixed_if": "mn - 1 <= sear <= mx + 1",
+     "fixed_means": "regional value lies within the range of its members (or is withdrawn)",
+     "withdrawn_is_fix": true,
+     "links": [
+      "https://ghoapi.azureedge.net/api/HIV_ARTCOVERAGE?$filter=TimeDim%20eq%202025"
+     ],
+     "published": {
+      "sear": 22.0,
+      "mn": 44.0,
+      "mx": 82.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "sear": 22.0,
+      "mn": 44.0,
+      "mx": 82.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC11-P2",
+     "desc": "HIV_ARTCOVERAGE 2020: SEAR aggregate vs range of SEAR members",
+     "source": "CONFIRMED.md (2013–2025)",
+     "fixed_if": "mn - 1 <= sear <= mx + 1",
+     "fixed_means": "regional value lies within the range of its members (or is withdrawn)",
+     "withdrawn_is_fix": true,
+     "links": [
+      "https://ghoapi.azureedge.net/api/HIV_ARTCOVERAGE?$filter=TimeDim%20eq%202020"
+     ],
+     "published": {
+      "sear": 19.0,
+      "mn": 29.0,
+      "mx": 69.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "sear": 19.0,
+      "mn": 29.0,
+      "mx": 69.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC11-P3",
+     "desc": "HIV_ARTCOVERAGE 2017: SEAR aggregate vs range of SEAR members",
+     "source": "CONFIRMED.md (2013–2025)",
+     "fixed_if": "mn - 1 <= sear <= mx + 1",
+     "fixed_means": "regional value lies within the range of its members (or is withdrawn)",
+     "withdrawn_is_fix": true,
+     "links": [
+      "https://ghoapi.azureedge.net/api/HIV_ARTCOVERAGE?$filter=TimeDim%20eq%202017"
+     ],
+     "published": {
+      "sear": 16.0,
+      "mn": 20.0,
+      "mx": 57.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "sear": 16.0,
+      "mn": 20.0,
+      "mx": 57.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC11-P4",
+     "desc": "HIV_STATUSKNOWNART 2025: SEAR aggregate vs range of SEAR members",
+     "source": "CONFIRMED.md (2013–2025)",
+     "fixed_if": "mn - 1 <= sear <= mx + 1",
+     "fixed_means": "regional value lies within the range of its members (or is withdrawn)",
+     "withdrawn_is_fix": true,
+     "links": [
+      "https://ghoapi.azureedge.net/api/HIV_STATUSKNOWNART?$filter=TimeDim%20eq%202025"
+     ],
+     "published": {
+      "sear": 25.0,
+      "mn": 70.0,
+      "mx": 92.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "sear": 25.0,
+      "mn": 70.0,
+      "mx": 92.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC11-P5",
+     "desc": "HIV_STATUSKNOWNART 2019: SEAR aggregate vs range of SEAR members",
+     "source": "CONFIRMED.md (2013–2025)",
+     "fixed_if": "mn - 1 <= sear <= mx + 1",
+     "fixed_means": "regional value lies within the range of its members (or is withdrawn)",
+     "withdrawn_is_fix": true,
+     "links": [
+      "https://ghoapi.azureedge.net/api/HIV_STATUSKNOWNART?$filter=TimeDim%20eq%202019"
+     ],
+     "published": {
+      "sear": 26.0,
+      "mn": 49.0,
+      "mx": 94.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "sear": 26.0,
+      "mn": 49.0,
+      "mx": 94.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "GHO-RC12",
+   "kind": "probes",
+   "audit": "WHO GHO integrity audit",
+   "audit_repo": "https://github.com/Frostbyrne/gho-integrity-audit",
+   "evidence": "https://github.com/Frostbyrne/gho-integrity-audit/blob/main/verify/CONFIRMED.md",
+   "agency": "WHO (Global Health Observatory)",
+   "title": "SDG 3.8.2 financial hardship: corrupt urban/rural cells",
+   "severity": "HIGH",
+   "reported_on": "2026-12-07",
+   "reported_via": "Email to the GHO team (gho_info@who.int), all 12 root causes with evidence and corrections links",
+   "status": "STILL_WRONG",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 4,
+    "n_fixed": 0,
+    "n_wrong": 4,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "status_since": "2026-12-09",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "days_since_report": 2,
+   "probes": [
+    {
+     "id": "GHO-RC12-P1",
+     "desc": "FINPROTECTION_CATA_TOT_10_POP CPV 2001: national vs urban/rural",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "0 <= urb <= 100 and 0 <= rur <= 100 and min(urb, rur) - 0.01 <= nat <= max(urb, rur) + 0.01",
+     "fixed_means": "shares within [0, 100] and national between urban and rural (or withdrawn)",
+     "withdrawn_is_fix": true,
+     "links": [
+      "https://ghoapi.azureedge.net/api/FINPROTECTION_CATA_TOT_10_POP?$filter=SpatialDim%20eq%20'CPV'%20and%20TimeDim%20eq%202001"
+     ],
+     "published": {
+      "nat": 2.81,
+      "urb": 311.03,
+      "rur": 246.1
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "nat": 2.81,
+      "urb": 311.03,
+      "rur": 246.1
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC12-P2",
+     "desc": "FINPROTECTION_CATA_TOT_25_POP CPV 2001: national vs urban/rural",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "0 <= urb <= 100 and 0 <= rur <= 100 and min(urb, rur) - 0.01 <= nat <= max(urb, rur) + 0.01",
+     "fixed_means": "shares within [0, 100] and national between urban and rural (or withdrawn)",
+     "withdrawn_is_fix": true,
+     "links": [
+      "https://ghoapi.azureedge.net/api/FINPROTECTION_CATA_TOT_25_POP?$filter=SpatialDim%20eq%20'CPV'%20and%20TimeDim%20eq%202001"
+     ],
+     "published": {
+      "nat": 0.49,
+      "urb": 33.76,
+      "rur": 66.88
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "nat": 0.49,
+      "urb": 33.76,
+      "rur": 66.88
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC12-P3",
+     "desc": "FINPROTECTION_CATA_TOT_10_POP YEM 1998: national vs urban/rural",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "0 <= urb <= 100 and 0 <= rur <= 100 and min(urb, rur) - 0.01 <= nat <= max(urb, rur) + 0.01",
+     "fixed_means": "shares within [0, 100] and national between urban and rural (or withdrawn)",
+     "withdrawn_is_fix": true,
+     "links": [
+      "https://ghoapi.azureedge.net/api/FINPROTECTION_CATA_TOT_10_POP?$filter=SpatialDim%20eq%20'YEM'%20and%20TimeDim%20eq%201998"
+     ],
+     "published": {
+      "nat": 6.09,
+      "urb": 0.05,
+      "rur": 0.06
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "nat": 6.09,
+      "urb": 0.05,
+      "rur": 0.06
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC12-P4",
+     "desc": "YEM 1998: share >25% must not exceed share >10% (urban, rural)",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "u25 <= u10 and r25 <= r10",
+     "fixed_means": ">25% share ≤ >10% share in both areas (or withdrawn)",
+     "withdrawn_is_fix": true,
+     "links": [
+      "https://ghoapi.azureedge.net/api/FINPROTECTION_CATA_TOT_10_POP?$filter=SpatialDim%20eq%20'YEM'%20and%20TimeDim%20eq%201998",
+      "https://ghoapi.azureedge.net/api/FINPROTECTION_CATA_TOT_25_POP?$filter=SpatialDim%20eq%20'YEM'%20and%20TimeDim%20eq%201998"
+     ],
+     "published": {
+      "u10": 0.05,
+      "r10": 0.06,
+      "u25": 1.02,
+      "r25": 1.46
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "u10": 0.05,
+      "r10": 0.06,
+      "u25": 1.02,
+      "r25": 1.46
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "DHS-RC01",
+   "kind": "probes",
+   "audit": "DHS STATcompiler API audit",
+   "audit_repo": "https://github.com/Frostbyrne/dhs-api-audit",
+   "evidence": "https://github.com/Frostbyrne/dhs-api-audit/blob/main/verify/CONFIRMED.md",
+   "agency": "The DHS Program",
+   "title": "Urban/rural rows built from part of the sample (older surveys)",
+   "severity": "HIGH",
+   "reported_on": "2026-12-07",
+   "reported_via": "Email to api@dhsprogram.com reporting the audit, with a link to the public evidence (verify/CONFIRMED.md); the exact text sent was not logged. The DHS User Forum needs an account and was not used.",
+   "status": "STILL_WRONG",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 6,
+    "n_fixed": 0,
+    "n_wrong": 6,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "status_since": "2026-12-09",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "days_since_report": 2,
+   "probes": [
+    {
+     "id": "DHS-RC01-P1",
+     "desc": "VN1997DHS CN_BRFI_C_EVR: Total vs Urban/Rural rows (value and weighted N)",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "min(u, rr) - 0.5 <= t <= max(u, rr) + 0.5 and abs(nu + nr - nt) <= 0.05*nt",
+     "fixed_means": "Total lies between Urban and Rural and Urban N + Rural N ≈ Total N (5%)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=CN_BRFI_C_EVR&surveyIds=VN1997DHS&breakdown=all&f=html"
+     ],
+     "published": {
+      "t": 98.6,
+      "u": 0.0,
+      "rr": 0.0,
+      "nt": 1140.0,
+      "nu": 166.0,
+      "nr": 974.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "t": 98.6,
+      "u": 0.0,
+      "rr": 0.0,
+      "nt": 1140.0,
+      "nu": 166.0,
+      "nr": 974.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC01-P2",
+     "desc": "TZ1992DHS AN_NUTS_W_SHT: Total vs Urban/Rural rows (value and weighted N)",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "min(u, rr) - 0.5 <= t <= max(u, rr) + 0.5 and abs(nu + nr - nt) <= 0.05*nt",
+     "fixed_means": "Total lies between Urban and Rural and Urban N + Rural N ≈ Total N (5%)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=AN_NUTS_W_SHT&surveyIds=TZ1992DHS&breakdown=all&f=html"
+     ],
+     "published": {
+      "t": 3.8,
+      "u": 3.1,
+      "rr": 4.2,
+      "nt": 5238.0,
+      "nu": 256.0,
+      "nr": 698.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "t": 3.8,
+      "u": 3.1,
+      "rr": 4.2,
+      "nt": 5238.0,
+      "nu": 256.0,
+      "nr": 698.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC01-P3",
+     "desc": "GH1993DHS CN_NUTS_C_HA3: Total vs Urban/Rural rows (value and weighted N)",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "min(u, rr) - 0.5 <= t <= max(u, rr) + 0.5 and abs(nu + nr - nt) <= 0.05*nt",
+     "fixed_means": "Total lies between Urban and Rural and Urban N + Rural N ≈ Total N (5%)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=CN_NUTS_C_HA3&surveyIds=GH1993DHS&breakdown=all&f=html"
+     ],
+     "published": {
+      "t": 13.0,
+      "u": 6.2,
+      "rr": 14.9,
+      "nt": 1819.0,
+      "nu": 486.0,
+      "nr": 959.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "t": 13.0,
+      "u": 6.2,
+      "rr": 14.9,
+      "nt": 1819.0,
+      "nu": 486.0,
+      "nr": 959.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC01-P4",
+     "desc": "BD1997DHS CN_NUTS_C_WA2: Total vs Urban/Rural rows (value and weighted N)",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "min(u, rr) - 0.5 <= t <= max(u, rr) + 0.5 and abs(nu + nr - nt) <= 0.05*nt",
+     "fixed_means": "Total lies between Urban and Rural and Urban N + Rural N ≈ Total N (5%)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=CN_NUTS_C_WA2&surveyIds=BD1997DHS&breakdown=all&f=html"
+     ],
+     "published": {
+      "t": 52.2,
+      "u": 39.5,
+      "rr": 51.9,
+      "nt": 4748.0,
+      "nu": 337.0,
+      "nr": 2942.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "t": 52.2,
+      "u": 39.5,
+      "rr": 51.9,
+      "nt": 4748.0,
+      "nu": 337.0,
+      "nr": 2942.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC01-P5",
+     "desc": "BR1996DHS CN_BRFI_C_EVR: Total vs Urban/Rural rows (value and weighted N)",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "min(u, rr) - 0.5 <= t <= max(u, rr) + 0.5 and abs(nu + nr - nt) <= 0.05*nt",
+     "fixed_means": "Total lies between Urban and Rural and Urban N + Rural N ≈ Total N (5%)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=CN_BRFI_C_EVR&surveyIds=BR1996DHS&breakdown=all&f=html"
+     ],
+     "published": {
+      "t": 94.0,
+      "u": 80.3,
+      "rr": 85.8,
+      "nt": 1803.0,
+      "nu": 1386.0,
+      "nr": 417.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "t": 94.0,
+      "u": 80.3,
+      "rr": 85.8,
+      "nt": 1803.0,
+      "nu": 1386.0,
+      "nr": 417.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC01-P6",
+     "desc": "TZ1996DHS CN_BRFI_C_1HR: Total vs Urban/Rural rows (value and weighted N)",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "min(u, rr) - 0.5 <= t <= max(u, rr) + 0.5 and abs(nu + nr - nt) <= 0.05*nt",
+     "fixed_means": "Total lies between Urban and Rural and Urban N + Rural N ≈ Total N (5%)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=CN_BRFI_C_1HR&surveyIds=TZ1996DHS&breakdown=all&f=html"
+     ],
+     "published": {
+      "t": 57.3,
+      "u": 3.8,
+      "rr": 1.5,
+      "nt": 2835.0,
+      "nu": 516.0,
+      "nr": 2319.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "t": 57.3,
+      "u": 3.8,
+      "rr": 1.5,
+      "nt": 2835.0,
+      "nu": 516.0,
+      "nr": 2319.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "DHS-RC02",
+   "kind": "probes",
+   "audit": "DHS STATcompiler API audit",
+   "audit_repo": "https://github.com/Frostbyrne/dhs-api-audit",
+   "evidence": "https://github.com/Frostbyrne/dhs-api-audit/blob/main/verify/CONFIRMED.md",
+   "agency": "The DHS Program",
+   "title": "Men's response rates of 100% by residence, computed on the wrong base",
+   "severity": "HIGH",
+   "reported_on": "2026-12-07",
+   "reported_via": "Email to api@dhsprogram.com reporting the audit, with a link to the public evidence (verify/CONFIRMED.md); the exact text sent was not logged. The DHS User Forum needs an account and was not used.",
+   "status": "STILL_WRONG",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 6,
+    "n_fixed": 0,
+    "n_wrong": 6,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "status_since": "2026-12-09",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "days_since_report": 2,
+   "probes": [
+    {
+     "id": "DHS-RC02-P1",
+     "desc": "MV2016DHS SV_RESI_M_INT: Total vs Urban/Rural response rates",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "min(u, rr) - 0.1 <= t <= max(u, rr) + 0.1",
+     "fixed_means": "Total rate lies between the Urban and Rural rates",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=SV_RESI_M_INT&surveyIds=MV2016DHS&breakdown=all&f=html"
+     ],
+     "published": {
+      "t": 68.5,
+      "u": 100.0,
+      "rr": 100.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "t": 68.5,
+      "u": 100.0,
+      "rr": 100.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC02-P2",
+     "desc": "PG2017DHS SV_RESI_M_INT: Total vs Urban/Rural response rates",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "min(u, rr) - 0.1 <= t <= max(u, rr) + 0.1",
+     "fixed_means": "Total rate lies between the Urban and Rural rates",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=SV_RESI_M_INT&surveyIds=PG2017DHS&breakdown=all&f=html"
+     ],
+     "published": {
+      "t": 80.2,
+      "u": 100.0,
+      "rr": 100.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "t": 80.2,
+      "u": 100.0,
+      "rr": 100.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC02-P3",
+     "desc": "AF2015DHS SV_RESI_M_ORR: Total vs Urban/Rural response rates",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "min(u, rr) - 0.1 <= t <= max(u, rr) + 0.1",
+     "fixed_means": "Total rate lies between the Urban and Rural rates",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=SV_RESI_M_ORR&surveyIds=AF2015DHS&breakdown=all&f=html"
+     ],
+     "published": {
+      "t": 89.3,
+      "u": 95.7,
+      "rr": 98.4
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "t": 89.3,
+      "u": 95.7,
+      "rr": 98.4
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC02-P4",
+     "desc": "UG2016DHS SV_RESI_M_INT: Total vs Urban/Rural response rates",
+     "source": "random survey among the 33 with Urban = Rural = 100 (seed 20261210)",
+     "fixed_if": "min(u, rr) - 0.1 <= t <= max(u, rr) + 0.1",
+     "fixed_means": "Total rate lies between the Urban and Rural rates",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=SV_RESI_M_INT&surveyIds=UG2016DHS&breakdown=all&f=html"
+     ],
+     "published": {
+      "t": 94.0,
+      "u": 100.0,
+      "rr": 100.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "t": 94.0,
+      "u": 100.0,
+      "rr": 100.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC02-P5",
+     "desc": "MW2015DHS SV_RESI_M_INT: Total vs Urban/Rural response rates",
+     "source": "random survey among the 33 with Urban = Rural = 100 (seed 20261210)",
+     "fixed_if": "min(u, rr) - 0.1 <= t <= max(u, rr) + 0.1",
+     "fixed_means": "Total rate lies between the Urban and Rural rates",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=SV_RESI_M_INT&surveyIds=MW2015DHS&breakdown=all&f=html"
+     ],
+     "published": {
+      "t": 94.6,
+      "u": 100.0,
+      "rr": 100.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "t": 94.6,
+      "u": 100.0,
+      "rr": 100.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC02-P6",
+     "desc": "GN2018DHS SV_RESI_M_INT: Total vs Urban/Rural response rates",
+     "source": "random survey among the 33 with Urban = Rural = 100 (seed 20261210)",
+     "fixed_if": "min(u, rr) - 0.1 <= t <= max(u, rr) + 0.1",
+     "fixed_means": "Total rate lies between the Urban and Rural rates",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=SV_RESI_M_INT&surveyIds=GN2018DHS&breakdown=all&f=html"
+     ],
+     "published": {
+      "t": 97.2,
+      "u": 100.0,
+      "rr": 100.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "t": 97.2,
+      "u": 100.0,
+      "rr": 100.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "DHS-RC03",
+   "kind": "probes",
+   "audit": "DHS STATcompiler API audit",
+   "audit_repo": "https://github.com/Frostbyrne/dhs-api-audit",
+   "evidence": "https://github.com/Frostbyrne/dhs-api-audit/blob/main/verify/CONFIRMED.md",
+   "agency": "The DHS Program",
+   "title": "Household indicators carry population denominators (wrong base)",
+   "severity": "MEDIUM",
+   "reported_on": "2026-12-07",
+   "reported_via": "Email to api@dhsprogram.com reporting the audit, with a link to the public evidence (verify/CONFIRMED.md); the exact text sent was not logged. The DHS User Forum needs an account and was not used.",
+   "status": "STILL_WRONG",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 5,
+    "n_fixed": 0,
+    "n_wrong": 5,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "status_since": "2026-12-09",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "days_since_report": 2,
+   "probes": [
+    {
+     "id": "DHS-RC03-P1",
+     "desc": "NG2024DHS HC_CKPL_H_OUT: N-weighted mean of Urban/Rural vs Total",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "abs((u*nu + rr*nr)/(nu + nr) - t) <= 0.2",
+     "fixed_means": "the published Ns reproduce the Total as the weighted mean of Urban and Rural (±0.2)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=HC_CKPL_H_OUT&surveyIds=NG2024DHS&breakdown=all&f=html"
+     ],
+     "published": {
+      "t": 39.7,
+      "u": 29.6,
+      "rr": 50.1,
+      "nu": 82551.0,
+      "nr": 98846.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "t": 39.7,
+      "u": 29.6,
+      "rr": 50.1,
+      "nu": 82551.0,
+      "nr": 98846.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC03-P2",
+     "desc": "BF2021DHS HC_CKPL_H_OUT: N-weighted mean of Urban/Rural vs Total",
+     "source": "live scan: weighted mean off by > 0.3 pt",
+     "fixed_if": "abs((u*nu + rr*nr)/(nu + nr) - t) <= 0.2",
+     "fixed_means": "the published Ns reproduce the Total as the weighted mean of Urban and Rural (±0.2)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=HC_CKPL_H_OUT&surveyIds=BF2021DHS&breakdown=all&f=html"
+     ],
+     "published": {
+      "t": 63.8,
+      "u": 52.4,
+      "rr": 69.8,
+      "nu": 22756.0,
+      "nr": 59635.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "t": 63.8,
+      "u": 52.4,
+      "rr": 69.8,
+      "nu": 22756.0,
+      "nr": 59635.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC03-P3",
+     "desc": "LS2023DHS HC_CKPL_H_OUT: N-weighted mean of Urban/Rural vs Total",
+     "source": "live scan: weighted mean off by > 0.3 pt",
+     "fixed_if": "abs((u*nu + rr*nr)/(nu + nr) - t) <= 0.2",
+     "fixed_means": "the published Ns reproduce the Total as the weighted mean of Urban and Rural (±0.2)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=HC_CKPL_H_OUT&surveyIds=LS2023DHS&breakdown=all&f=html"
+     ],
+     "published": {
+      "t": 33.7,
+      "u": 6.4,
+      "rr": 52.3,
+      "nu": 10832.0,
+      "nr": 17930.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "t": 33.7,
+      "u": 6.4,
+      "rr": 52.3,
+      "nu": 10832.0,
+      "nr": 17930.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC03-P4",
+     "desc": "SN2023DHS HC_CKPL_H_OUT: N-weighted mean of Urban/Rural vs Total",
+     "source": "live scan: weighted mean off by > 0.3 pt",
+     "fixed_if": "abs((u*nu + rr*nr)/(nu + nr) - t) <= 0.2",
+     "fixed_means": "the published Ns reproduce the Total as the weighted mean of Urban and Rural (±0.2)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=HC_CKPL_H_OUT&surveyIds=SN2023DHS&breakdown=all&f=html"
+     ],
+     "published": {
+      "t": 14.3,
+      "u": 9.0,
+      "rr": 19.8,
+      "nu": 31946.0,
+      "nr": 39210.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "t": 14.3,
+      "u": 9.0,
+      "rr": 19.8,
+      "nu": 31946.0,
+      "nr": 39210.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC03-P5",
+     "desc": "ML2023DHS HC_CKPL_H_OUT: N-weighted mean of Urban/Rural vs Total",
+     "source": "live scan: weighted mean off by > 0.3 pt",
+     "fixed_if": "abs((u*nu + rr*nr)/(nu + nr) - t) <= 0.2",
+     "fixed_means": "the published Ns reproduce the Total as the weighted mean of Urban and Rural (±0.2)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=HC_CKPL_H_OUT&surveyIds=ML2023DHS&breakdown=all&f=html"
+     ],
+     "published": {
+      "t": 40.7,
+      "u": 57.4,
+      "rr": 34.3,
+      "nu": 20507.0,
+      "nr": 65843.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "t": 40.7,
+      "u": 57.4,
+      "rr": 34.3,
+      "nu": 20507.0,
+      "nr": 65843.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "DHS-RC04",
+   "kind": "probes",
+   "audit": "DHS STATcompiler API audit",
+   "audit_repo": "https://github.com/Frostbyrne/dhs-api-audit",
+   "evidence": "https://github.com/Frostbyrne/dhs-api-audit/blob/main/verify/CONFIRMED.md",
+   "agency": "The DHS Program",
+   "title": "Domestic-violence indicators: misaligned unweighted N for ages 15-19",
+   "severity": "MEDIUM",
+   "reported_on": "2026-12-07",
+   "reported_via": "Email to api@dhsprogram.com reporting the audit, with a link to the public evidence (verify/CONFIRMED.md); the exact text sent was not logged. The DHS User Forum needs an account and was not used.",
+   "status": "STILL_WRONG",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 5,
+    "n_fixed": 0,
+    "n_wrong": 5,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "status_since": "2026-12-09",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "days_since_report": 2,
+   "probes": [
+    {
+     "id": "DHS-RC04-P1",
+     "desc": "CD2023DHS DV_FMVL_W_PAS: unweighted N of age 15-19 vs 15-17 + 18-19",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "abs(a - (b + c)) <= 1",
+     "fixed_means": "unweighted N(15-19) = N(15-17) + N(18-19)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=DV_FMVL_W_PAS&surveyIds=CD2023DHS&breakdown=all&f=html"
+     ],
+     "published": {
+      "a": 3708.0,
+      "b": 1079.0,
+      "c": 789.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "a": 3708.0,
+      "b": 1079.0,
+      "c": 789.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC04-P2",
+     "desc": "GM2013DHS DV_FMVL_W_PAS: unweighted N of age 15-19 vs 15-17 + 18-19",
+     "source": "random survey among those with the misalignment (seed 20261210)",
+     "fixed_if": "abs(a - (b + c)) <= 1",
+     "fixed_means": "unweighted N(15-19) = N(15-17) + N(18-19)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=DV_FMVL_W_PAS&surveyIds=GM2013DHS&breakdown=all&f=html"
+     ],
+     "published": {
+      "a": 1752.0,
+      "b": 470.0,
+      "c": 424.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "a": 1752.0,
+      "b": 470.0,
+      "c": 424.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC04-P3",
+     "desc": "CM2011DHS DV_FMVL_W_PAS: unweighted N of age 15-19 vs 15-17 + 18-19",
+     "source": "random survey among those with the misalignment (seed 20261210)",
+     "fixed_if": "abs(a - (b + c)) <= 1",
+     "fixed_means": "unweighted N(15-19) = N(15-17) + N(18-19)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=DV_FMVL_W_PAS&surveyIds=CM2011DHS&breakdown=all&f=html"
+     ],
+     "published": {
+      "a": 2050.0,
+      "b": 522.0,
+      "c": 398.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "a": 2050.0,
+      "b": 522.0,
+      "c": 398.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC04-P4",
+     "desc": "BU2016DHS DV_FMVL_W_PAS: unweighted N of age 15-19 vs 15-17 + 18-19",
+     "source": "random survey among those with the misalignment (seed 20261210)",
+     "fixed_if": "abs(a - (b + c)) <= 1",
+     "fixed_means": "unweighted N(15-19) = N(15-17) + N(18-19)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=DV_FMVL_W_PAS&surveyIds=BU2016DHS&breakdown=all&f=html"
+     ],
+     "published": {
+      "a": 3921.0,
+      "b": 1131.0,
+      "c": 655.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "a": 3921.0,
+      "b": 1131.0,
+      "c": 655.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC04-P5",
+     "desc": "GA2012DHS DV_FMVL_W_PAS: unweighted N of age 15-19 vs 15-17 + 18-19",
+     "source": "random survey among those with the misalignment (seed 20261210)",
+     "fixed_if": "abs(a - (b + c)) <= 1",
+     "fixed_means": "unweighted N(15-19) = N(15-17) + N(18-19)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=DV_FMVL_W_PAS&surveyIds=GA2012DHS&breakdown=all&f=html"
+     ],
+     "published": {
+      "a": 1933.0,
+      "b": 542.0,
+      "c": 371.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "a": 1933.0,
+      "b": 542.0,
+      "c": 371.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "DHS-RC05",
+   "kind": "probes",
+   "audit": "DHS STATcompiler API audit",
+   "audit_repo": "https://github.com/Frostbyrne/dhs-api-audit",
+   "evidence": "https://github.com/Frostbyrne/dhs-api-audit/blob/main/verify/CONFIRMED.md",
+   "agency": "The DHS Program",
+   "title": "Ever-married samples: subgroup rows not adjusted to all women",
+   "severity": "HIGH",
+   "reported_on": "2026-12-07",
+   "reported_via": "Email to api@dhsprogram.com reporting the audit, with a link to the public evidence (verify/CONFIRMED.md); the exact text sent was not logged. The DHS User Forum needs an account and was not used.",
+   "status": "STILL_WRONG",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 4,
+    "n_fixed": 0,
+    "n_wrong": 4,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "status_since": "2026-12-09",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "days_since_report": 2,
+   "probes": [
+    {
+     "id": "DHS-RC05-P1",
+     "desc": "PK1991DHS FE_TNPG_W_PRG: Total vs range of 'Education' rows",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "mn - 0.5 <= t <= mx + 0.5",
+     "fixed_means": "the all-women Total lies within the range of its 'Education' rows",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_PRG&surveyIds=PK1991DHS&breakdown=all&f=html"
+     ],
+     "published": {
+      "t": 3.5,
+      "mn": 11.3,
+      "mx": 14.5
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "t": 3.5,
+      "mn": 11.3,
+      "mx": 14.5
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC05-P2",
+     "desc": "NP2001DHS FE_TNPG_W_CBR: Total vs range of 'Wealth quintile' rows",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "mn - 0.5 <= t <= mx + 0.5",
+     "fixed_means": "the all-women Total lies within the range of its 'Wealth quintile' rows",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=NP2001DHS&breakdown=all&f=html"
+     ],
+     "published": {
+      "t": 21.4,
+      "mn": 46.5,
+      "mx": 58.7
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "t": 21.4,
+      "mn": 46.5,
+      "mx": 58.7
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC05-P3",
+     "desc": "LK1987DHS FE_TNPG_W_PRG: Total vs range of 'Education' rows",
+     "source": "CONFIRMED.md (LK1987)",
+     "fixed_if": "mn - 0.5 <= t <= mx + 0.5",
+     "fixed_means": "the all-women Total lies within the range of its 'Education' rows",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_PRG&surveyIds=LK1987DHS&breakdown=all&f=html"
+     ],
+     "published": {
+      "t": 1.5,
+      "mn": 16.5,
+      "mx": 20.2
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "t": 1.5,
+      "mn": 16.5,
+      "mx": 20.2
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC05-P4",
+     "desc": "IA1999DHS FE_TNPG_W_PRG: Total vs range of 'Education' rows",
+     "source": "CONFIRMED.md (IA1999)",
+     "fixed_if": "mn - 0.5 <= t <= mx + 0.5",
+     "fixed_means": "the all-women Total lies within the range of its 'Education' rows",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_PRG&surveyIds=IA1999DHS&breakdown=all&f=html"
+     ],
+     "published": {
+      "t": 4.3,
+      "mn": 10.6,
+      "mx": 19.9
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "t": 4.3,
+      "mn": 10.6,
+      "mx": 19.9
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "DHS-RC06",
+   "kind": "probes",
+   "audit": "DHS STATcompiler API audit",
+   "audit_repo": "https://github.com/Frostbyrne/dhs-api-audit",
+   "evidence": "https://github.com/Frostbyrne/dhs-api-audit/blob/main/verify/CONFIRMED.md",
+   "agency": "The DHS Program",
+   "title": "Numerator from a sub-population divided by everyone",
+   "severity": "HIGH",
+   "reported_on": "2026-12-07",
+   "reported_via": "Email to api@dhsprogram.com reporting the audit, with a link to the public evidence (verify/CONFIRMED.md); the exact text sent was not logged. The DHS User Forum needs an account and was not used.",
+   "status": "STILL_WRONG",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 6,
+    "n_fixed": 0,
+    "n_wrong": 6,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "status_since": "2026-12-09",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "days_since_report": 2,
+   "probes": [
+    {
+     "id": "DHS-RC06-P1",
+     "desc": "KE2014DHS HC_SMKH_H_* (Total): smoking-frequency distribution sums to 100",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "abs(s0 + s1 + s2 + s3 + s4 + s5 - 100) <= 1",
+     "fixed_means": "the six frequency categories sum to 100 (±1)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=HC_SMKH_H_DLY,HC_SMKH_H_WLY,HC_SMKH_H_MLY,HC_SMKH_H_LES,HC_SMKH_H_NEV,HC_SMKH_H_DKM&surveyIds=KE2014DHS&breakdown=all&f=html"
+     ],
+     "published": {
+      "s0": 5.8,
+      "s1": 0.9,
+      "s2": 0.2,
+      "s3": 0.3,
+      "s4": 40.5,
+      "s5": 0.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "s0": 5.8,
+      "s1": 0.9,
+      "s2": 0.2,
+      "s3": 0.3,
+      "s4": 40.5,
+      "s5": 0.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC06-P2",
+     "desc": "KE2014DHS HC_SMKH_H_* (Urban): smoking-frequency distribution sums to 100",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "abs(s0 + s1 + s2 + s3 + s4 + s5 - 100) <= 1",
+     "fixed_means": "the six frequency categories sum to 100 (±1)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=HC_SMKH_H_DLY,HC_SMKH_H_WLY,HC_SMKH_H_MLY,HC_SMKH_H_LES,HC_SMKH_H_NEV,HC_SMKH_H_DKM&surveyIds=KE2014DHS&breakdown=all&f=html"
+     ],
+     "published": {
+      "s0": 5.2,
+      "s1": 0.9,
+      "s2": 0.1,
+      "s3": 0.3,
+      "s4": 41.1,
+      "s5": 0.1
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "s0": 5.2,
+      "s1": 0.9,
+      "s2": 0.1,
+      "s3": 0.3,
+      "s4": 41.1,
+      "s5": 0.1
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC06-P3",
+     "desc": "KE2014DHS HC_SMKH_H_* (Rural): smoking-frequency distribution sums to 100",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "abs(s0 + s1 + s2 + s3 + s4 + s5 - 100) <= 1",
+     "fixed_means": "the six frequency categories sum to 100 (±1)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=HC_SMKH_H_DLY,HC_SMKH_H_WLY,HC_SMKH_H_MLY,HC_SMKH_H_LES,HC_SMKH_H_NEV,HC_SMKH_H_DKM&surveyIds=KE2014DHS&breakdown=all&f=html"
+     ],
+     "published": {
+      "s0": 6.2,
+      "s1": 0.9,
+      "s2": 0.2,
+      "s3": 0.2,
+      "s4": 40.1,
+      "s5": 0.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "s0": 6.2,
+      "s1": 0.9,
+      "s2": 0.2,
+      "s3": 0.2,
+      "s4": 40.1,
+      "s5": 0.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC06-P4",
+     "desc": "PE2012DHS HC_LVAR_C_TOT (Urban): living-arrangement total",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "abs(tot - 100) <= 1",
+     "fixed_means": "'Children: Total' is 100 (±1)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=HC_LVAR_C_TOT&surveyIds=PE2012DHS&breakdown=all&f=html"
+     ],
+     "published": {
+      "tot": 81.6
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "tot": 81.6
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC06-P5",
+     "desc": "PE2012DHS HC_LVAR_C_TOT (Rural): living-arrangement total",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "abs(tot - 100) <= 1",
+     "fixed_means": "'Children: Total' is 100 (±1)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=HC_LVAR_C_TOT&surveyIds=PE2012DHS&breakdown=all&f=html"
+     ],
+     "published": {
+      "tot": 84.6
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "tot": 84.6
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC06-P6",
+     "desc": "PE2012DHS HC_LVAR_C_TOT (Second): living-arrangement total",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "abs(tot - 100) <= 1",
+     "fixed_means": "'Children: Total' is 100 (±1)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=HC_LVAR_C_TOT&surveyIds=PE2012DHS&breakdown=all&f=html"
+     ],
+     "published": {
+      "tot": 83.5
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "tot": 83.5
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "DHS-RC07",
+   "kind": "probes",
+   "audit": "DHS STATcompiler API audit",
+   "audit_repo": "https://github.com/Frostbyrne/dhs-api-audit",
+   "evidence": "https://github.com/Frostbyrne/dhs-api-audit/blob/main/verify/CONFIRMED.md",
+   "agency": "The DHS Program",
+   "title": "One indicator ID carries two different indicators",
+   "severity": "HIGH",
+   "reported_on": "2026-12-07",
+   "reported_via": "Email to api@dhsprogram.com reporting the audit, with a link to the public evidence (verify/CONFIRMED.md); the exact text sent was not logged. The DHS User Forum needs an account and was not used.",
+   "status": "STILL_WRONG",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 4,
+    "n_fixed": 0,
+    "n_wrong": 4,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "status_since": "2026-12-09",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "days_since_report": 2,
+   "probes": [
+    {
+     "id": "DHS-RC07-P1",
+     "desc": "CO2010DHS RH_ANCS_W_BLP: preferred national Total rows under one IndicatorId",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "n == 1",
+     "fixed_means": "exactly one preferred Total value per indicator ID and survey",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=RH_ANCS_W_BLP&surveyIds=CO2010DHS&breakdown=national&f=html&perpage=5000"
+     ],
+     "published": {
+      "n": 2.0,
+      "mn": 96.4,
+      "mx": 99.5
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "n": 2.0,
+      "mn": 96.4,
+      "mx": 99.5
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC07-P2",
+     "desc": "AO2023DHS CH_DIFP_C_FAL: preferred national Total rows under one IndicatorId",
+     "source": "random survey with duplicate preferred rows (seed 20261210)",
+     "fixed_if": "n == 1",
+     "fixed_means": "exactly one preferred Total value per indicator ID and survey",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=CH_DIFP_C_FAL&surveyIds=AO2023DHS&breakdown=national&f=html&perpage=5000"
+     ],
+     "published": {
+      "n": 2.0,
+      "mn": 27.2,
+      "mx": 33.9
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "n": 2.0,
+      "mn": 27.2,
+      "mx": 33.9
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC07-P3",
+     "desc": "AO2023DHS WS_HNDW_H_NUM: preferred national Total rows under one IndicatorId",
+     "source": "random survey with duplicate preferred rows (seed 20261210)",
+     "fixed_if": "n == 1",
+     "fixed_means": "exactly one preferred Total value per indicator ID and survey",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=WS_HNDW_H_NUM&surveyIds=AO2023DHS&breakdown=national&f=html&perpage=5000"
+     ],
+     "published": {
+      "n": 2.0,
+      "mn": 14152.0,
+      "mx": 16243.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "n": 2.0,
+      "mn": 14152.0,
+      "mx": 16243.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC07-P4",
+     "desc": "AF2015DHS RH_ANCS_W_BLP: preferred national Total rows under one IndicatorId",
+     "source": "random survey with duplicate preferred rows (seed 20261210)",
+     "fixed_if": "n == 1",
+     "fixed_means": "exactly one preferred Total value per indicator ID and survey",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=RH_ANCS_W_BLP&surveyIds=AF2015DHS&breakdown=national&f=html&perpage=5000"
+     ],
+     "published": {
+      "n": 2.0,
+      "mn": 50.2,
+      "mx": 78.9
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "n": 2.0,
+      "mn": 50.2,
+      "mx": 78.9
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "DHS-RC08",
+   "kind": "probes",
+   "audit": "DHS STATcompiler API audit",
+   "audit_repo": "https://github.com/Frostbyrne/dhs-api-audit",
+   "evidence": "https://github.com/Frostbyrne/dhs-api-audit/blob/main/verify/CONFIRMED.md",
+   "agency": "The DHS Program",
+   "title": "“Knowledge of a method” above 100%: components summed instead of combined",
+   "severity": "HIGH",
+   "reported_on": "2026-12-07",
+   "reported_via": "Email to api@dhsprogram.com reporting the audit, with a link to the public evidence (verify/CONFIRMED.md); the exact text sent was not logged. The DHS User Forum needs an account and was not used.",
+   "status": "STILL_WRONG",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 6,
+    "n_fixed": 0,
+    "n_wrong": 6,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "status_since": "2026-12-09",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "days_since_report": 2,
+   "probes": [
+    {
+     "id": "DHS-RC08-P1",
+     "desc": "BF2021DHS FP_KMTM_W_INJ: largest published value",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "mx <= 100",
+     "fixed_means": "no cell of this percentage indicator exceeds 100",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FP_KMTM_W_INJ&surveyIds=BF2021DHS&breakdown=all&f=html"
+     ],
+     "published": {
+      "mx": 159.1
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "mx": 159.1
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC08-P2",
+     "desc": "PH2008DHS FP_KMTU_W_OMD: largest published value",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "mx <= 100",
+     "fixed_means": "no cell of this percentage indicator exceeds 100",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FP_KMTU_W_OMD&surveyIds=PH2008DHS&breakdown=all&f=html"
+     ],
+     "published": {
+      "mx": 110.3
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "mx": 110.3
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC08-P3",
+     "desc": "RW2008DHS FP_KMTM_M_OTR: largest published value",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "mx <= 100",
+     "fixed_means": "no cell of this percentage indicator exceeds 100",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FP_KMTM_M_OTR&surveyIds=RW2008DHS&breakdown=all&f=html"
+     ],
+     "published": {
+      "mx": 119.1
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "mx": 119.1
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC08-P4",
+     "desc": "DR1999DHS FP_KMTM_W_FCN: largest published value",
+     "source": "CONFIRMED.md (DR1999 female condom)",
+     "fixed_if": "mx <= 100",
+     "fixed_means": "no cell of this percentage indicator exceeds 100",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FP_KMTM_W_FCN&surveyIds=DR1999DHS&breakdown=all&f=html"
+     ],
+     "published": {
+      "mx": 100.9
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "mx": 100.9
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC08-P5",
+     "desc": "PH2022DHS FP_KMTU_W_OMD: largest published value",
+     "source": "CONFIRMED.md (PH2022)",
+     "fixed_if": "mx <= 100",
+     "fixed_means": "no cell of this percentage indicator exceeds 100",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FP_KMTU_W_OMD&surveyIds=PH2022DHS&breakdown=all&f=html"
+     ],
+     "published": {
+      "mx": 129.3
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "mx": 129.3
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC08-P6",
+     "desc": "BF2021DHS FP_KMTM_M_INJ: largest published value",
+     "source": "live scan (men, same construction)",
+     "fixed_if": "mx <= 100",
+     "fixed_means": "no cell of this percentage indicator exceeds 100",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FP_KMTM_M_INJ&surveyIds=BF2021DHS&breakdown=all&f=html"
+     ],
+     "published": {
+      "mx": 137.6
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "mx": 137.6
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "DHS-RC09",
+   "kind": "probes",
+   "audit": "DHS STATcompiler API audit",
+   "audit_repo": "https://github.com/Frostbyrne/dhs-api-audit",
+   "evidence": "https://github.com/Frostbyrne/dhs-api-audit/blob/main/verify/CONFIRMED.md",
+   "agency": "The DHS Program",
+   "title": "Contraceptive use: 'any method' recalculated, 'not using' left unchanged",
+   "severity": "MEDIUM",
+   "reported_on": "2026-12-07",
+   "reported_via": "Email to api@dhsprogram.com reporting the audit, with a link to the public evidence (verify/CONFIRMED.md); the exact text sent was not logged. The DHS User Forum needs an account and was not used.",
+   "status": "STILL_WRONG",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 5,
+    "n_fixed": 0,
+    "n_wrong": 5,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "status_since": "2026-12-09",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "days_since_report": 2,
+   "probes": [
+    {
+     "id": "DHS-RC09-P1",
+     "desc": "JO2007DHS Urban: any method + not using",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "abs(any + ncu - 100) <= 0.15",
+     "fixed_means": "'any method' + 'not using' = 100 (±0.15)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FP_CUSM_W_ANY,FP_CUSM_W_NCU&surveyIds=JO2007DHS&breakdown=all&f=html"
+     ],
+     "published": {
+      "any": 57.8,
+      "ncu": 41.9
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "any": 57.8,
+      "ncu": 41.9
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC09-P2",
+     "desc": "HN2011DHS El Paraíso: any method + not using",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "abs(any + ncu - 100) <= 0.15",
+     "fixed_means": "'any method' + 'not using' = 100 (±0.15)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FP_CUSM_W_ANY,FP_CUSM_W_NCU&surveyIds=HN2011DHS&breakdown=all&f=html"
+     ],
+     "published": {
+      "any": 77.0,
+      "ncu": 22.7
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "any": 77.0,
+      "ncu": 22.7
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC09-P3",
+     "desc": "JO2007DHS Total: any method + not using",
+     "source": "live scan",
+     "fixed_if": "abs(any + ncu - 100) <= 0.15",
+     "fixed_means": "'any method' + 'not using' = 100 (±0.15)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FP_CUSM_W_ANY,FP_CUSM_W_NCU&surveyIds=JO2007DHS&breakdown=all&f=html"
+     ],
+     "published": {
+      "any": 56.8,
+      "ncu": 42.9
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "any": 56.8,
+      "ncu": 42.9
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC09-P4",
+     "desc": "JO2007DHS Rural: any method + not using",
+     "source": "live scan",
+     "fixed_if": "abs(any + ncu - 100) <= 0.15",
+     "fixed_means": "'any method' + 'not using' = 100 (±0.15)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FP_CUSM_W_ANY,FP_CUSM_W_NCU&surveyIds=JO2007DHS&breakdown=all&f=html"
+     ],
+     "published": {
+      "any": 51.2,
+      "ncu": 48.4
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "any": 51.2,
+      "ncu": 48.4
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC09-P5",
+     "desc": "HN2011DHS Higher: any method + not using",
+     "source": "live scan",
+     "fixed_if": "abs(any + ncu - 100) <= 0.15",
+     "fixed_means": "'any method' + 'not using' = 100 (±0.15)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FP_CUSM_W_ANY,FP_CUSM_W_NCU&surveyIds=HN2011DHS&breakdown=all&f=html"
+     ],
+     "published": {
+      "any": 77.8,
+      "ncu": 21.9
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "any": 77.8,
+      "ncu": 21.9
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "DHS-RC10",
+   "kind": "probes",
+   "audit": "DHS STATcompiler API audit",
+   "audit_repo": "https://github.com/Frostbyrne/dhs-api-audit",
+   "evidence": "https://github.com/Frostbyrne/dhs-api-audit/blob/main/verify/CONFIRMED.md",
+   "agency": "The DHS Program",
+   "title": "Single-survey construction errors (DR1996, IA1993, ET2000)",
+   "severity": "HIGH",
+   "reported_on": "2026-12-07",
+   "reported_via": "Email to api@dhsprogram.com reporting the audit, with a link to the public evidence (verify/CONFIRMED.md); the exact text sent was not logged. The DHS User Forum needs an account and was not used.",
+   "status": "STILL_WRONG",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 6,
+    "n_fixed": 0,
+    "n_wrong": 6,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "status_since": "2026-12-09",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "days_since_report": 2,
+   "probes": [
+    {
+     "id": "DHS-RC10-P1",
+     "desc": "DR1996DHS CH_DIAT_C_ORI (Total): 'ORT or increased fluids' vs its parts",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "ori >= max(ort, inc)",
+     "fixed_means": "the union 'ORT or increased fluids' is at least each of its parts",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=CH_DIAT_C_ORI,CH_DIAT_C_ORT,CH_DIAT_C_INC&surveyIds=DR1996DHS&breakdown=all&f=html"
+     ],
+     "published": {
+      "ori": 13.8,
+      "ort": 13.8,
+      "inc": 15.2
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "ori": 13.8,
+      "ort": 13.8,
+      "inc": 15.2
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC10-P2",
+     "desc": "DR1996DHS CH_DIAT_C_ORI (Urban): 'ORT or increased fluids' vs its parts",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "ori >= max(ort, inc)",
+     "fixed_means": "the union 'ORT or increased fluids' is at least each of its parts",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=CH_DIAT_C_ORI,CH_DIAT_C_ORT,CH_DIAT_C_INC&surveyIds=DR1996DHS&breakdown=all&f=html"
+     ],
+     "published": {
+      "ori": 14.3,
+      "ort": 14.3,
+      "inc": 14.7
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "ori": 14.3,
+      "ort": 14.3,
+      "inc": 14.7
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC10-P3",
+     "desc": "IA1993DHS RH_ANCP_W_TOT (Total): ANC-provider distribution total",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "tot <= 100.5",
+     "fixed_means": "the distribution totals at most 100",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=RH_ANCP_W_TOT&surveyIds=IA1993DHS&breakdown=all&f=html"
+     ],
+     "published": {
+      "tot": 148.2
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "tot": 148.2
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC10-P4",
+     "desc": "IA1993DHS RH_ANCP_W_TOT (Rural): ANC-provider distribution total",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "tot <= 100.5",
+     "fixed_means": "the distribution totals at most 100",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=RH_ANCP_W_TOT&surveyIds=IA1993DHS&breakdown=all&f=html"
+     ],
+     "published": {
+      "tot": 156.2
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "tot": 156.2
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC10-P5",
+     "desc": "ET2000DHS CN_NUTS_C_HA2: education rows cover the sample",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "abs(n1 + n2 - nt) <= 0.05*nt",
+     "fixed_means": "N('No education or primary') + N('Secondary or higher') ≈ Total N (5%)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=CN_NUTS_C_HA2&surveyIds=ET2000DHS&breakdown=all&f=html"
+     ],
+     "published": {
+      "nt": 10503.0,
+      "n1": 1280.0,
+      "n2": 508.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "nt": 10503.0,
+      "n1": 1280.0,
+      "n2": 508.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC10-P6",
+     "desc": "ET2000DHS CN_NUTS_C_WH2: education rows cover the sample",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "abs(n1 + n2 - nt) <= 0.05*nt",
+     "fixed_means": "N('No education or primary') + N('Secondary or higher') ≈ Total N (5%)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=CN_NUTS_C_WH2&surveyIds=ET2000DHS&breakdown=all&f=html"
+     ],
+     "published": {
+      "nt": 10503.0,
+      "n1": 1280.0,
+      "n2": 508.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "nt": 10503.0,
+      "n1": 1280.0,
+      "n2": 508.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "DHS-RC11",
+   "kind": "probes",
+   "audit": "DHS STATcompiler API audit",
+   "audit_repo": "https://github.com/Frostbyrne/dhs-api-audit",
+   "evidence": "https://github.com/Frostbyrne/dhs-api-audit/blob/main/verify/CONFIRMED.md",
+   "agency": "The DHS Program",
+   "title": "Impossible derived statistics published instead of suppressed",
+   "severity": "MEDIUM",
+   "reported_on": "2026-12-07",
+   "reported_via": "Email to api@dhsprogram.com reporting the audit, with a link to the public evidence (verify/CONFIRMED.md); the exact text sent was not logged. The DHS User Forum needs an account and was not used.",
+   "status": "STILL_WRONG",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 5,
+    "n_fixed": 0,
+    "n_wrong": 5,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "status_since": "2026-12-09",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "days_since_report": 2,
+   "probes": [
+    {
+     "id": "DHS-RC11-P1",
+     "desc": "MA2003DHS CM_ECMR_C_PNX (Education: Higher)",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "v >= 0",
+     "fixed_means": "the statistic is non-negative or suppressed (withdrawn)",
+     "withdrawn_is_fix": true,
+     "links": [
+      "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=CM_ECMR_C_PNX&surveyIds=MA2003DHS&breakdown=all&f=html"
+     ],
+     "published": {
+      "v": -99.519
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "v": -99.519
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC11-P2",
+     "desc": "CD2023DHS SV_INTV_M_MNI (Region: ..Tshopo)",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "v >= 0",
+     "fixed_means": "the statistic is non-negative or suppressed (withdrawn)",
+     "withdrawn_is_fix": true,
+     "links": [
+      "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=SV_INTV_M_MNI&surveyIds=CD2023DHS&breakdown=all&f=html"
+     ],
+     "published": {
+      "v": -8.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "v": -8.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC11-P3",
+     "desc": "AL2008DHS CM_ECMR_C_PNX (Education: Higher)",
+     "source": "live scan",
+     "fixed_if": "v >= 0",
+     "fixed_means": "the statistic is non-negative or suppressed (withdrawn)",
+     "withdrawn_is_fix": true,
+     "links": [
+      "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=CM_ECMR_C_PNX&surveyIds=AL2008DHS&breakdown=all&f=html"
+     ],
+     "published": {
+      "v": -53.56
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "v": -53.56
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC11-P4",
+     "desc": "BR1996DHS CM_ECMR_C_PNX (Education: Higher)",
+     "source": "live scan",
+     "fixed_if": "v >= 0",
+     "fixed_means": "the statistic is non-negative or suppressed (withdrawn)",
+     "withdrawn_is_fix": true,
+     "links": [
+      "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=CM_ECMR_C_PNX&surveyIds=BR1996DHS&breakdown=all&f=html"
+     ],
+     "published": {
+      "v": -36.748
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "v": -36.748
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC11-P5",
+     "desc": "CO2005DHS CM_ECMR_C_PNX (Region: San Andrés)",
+     "source": "live scan",
+     "fixed_if": "v >= 0",
+     "fixed_means": "the statistic is non-negative or suppressed (withdrawn)",
+     "withdrawn_is_fix": true,
+     "links": [
+      "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=CM_ECMR_C_PNX&surveyIds=CO2005DHS&breakdown=all&f=html"
+     ],
+     "published": {
+      "v": -63.269
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "v": -63.269
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "WDI-RC01",
+   "kind": "probes",
+   "audit": "World Bank WDI integrity audit",
+   "audit_repo": "https://github.com/Frostbyrne/wdi-integrity-audit",
+   "evidence": "https://github.com/Frostbyrne/wdi-integrity-audit/blob/main/verify/CONFIRMED.md",
+   "agency": "World Bank (World Development Indicators)",
+   "title": "Non-hydro renewable electricity derived by subtracting mismatched inputs (negative shares)",
+   "severity": "HIGH",
+   "reported_on": "2026-12-07",
+   "reported_via": "Email to data@worldbank.org (WDI team), items 1-6 and 8",
+   "status": "STILL_WRONG",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 6,
+    "n_fixed": 0,
+    "n_wrong": 6,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "status_since": "2026-12-09",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "days_since_report": 2,
+   "probes": [
+    {
+     "id": "WDI-RC01-P1",
+     "desc": "LUX 1990 EG.ELC.RNWX.ZS (non-hydro renewable share)",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "v >= 0",
+     "fixed_means": "share is not negative (or withdrawn)",
+     "withdrawn_is_fix": true,
+     "links": [
+      "https://api.worldbank.org/v2/country/LUX/indicator/EG.ELC.RNWX.ZS?date=1990&format=json&per_page=1000",
+      "https://data.worldbank.org/indicator/EG.ELC.RNWX.ZS?locations=LUX"
+     ],
+     "published": {
+      "v": -53.7400145243283
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "v": -53.7400145243283
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC01-P2",
+     "desc": "GNQ 2008 EG.ELC.RNWX.ZS",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "v >= 0",
+     "fixed_means": "share is not negative (or withdrawn)",
+     "withdrawn_is_fix": true,
+     "links": [
+      "https://api.worldbank.org/v2/country/GNQ/indicator/EG.ELC.RNWX.ZS?date=2008&format=json&per_page=1000",
+      "https://data.worldbank.org/indicator/EG.ELC.RNWX.ZS?locations=GNQ"
+     ],
+     "published": {
+      "v": -3.34928229665072
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "v": -3.34928229665072
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC01-P3",
+     "desc": "TGO 2004: listed electricity source shares (coal, gas, oil, nuclear, hydro, non-hydro renewables)",
+     "source": "CONFIRMED.md example (sum 213.9%)",
+     "fixed_if": "tot <= 100.5",
+     "fixed_means": "listed source shares sum to at most 100.5%",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.worldbank.org/v2/country/TGO/indicator/EG.ELC.COAL.ZS;EG.ELC.NGAS.ZS;EG.ELC.PETR.ZS;EG.ELC.NUCL.ZS;EG.ELC.HYRO.ZS;EG.ELC.RNWX.ZS?date=2004&format=json&per_page=1000&source=2"
+     ],
+     "published": {
+      "tot": 213.9462365591398
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "tot": 213.9462365591398
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC01-P4",
+     "desc": "ARG 2009 EG.ELC.RNWX.KH (negative production)",
+     "source": "random corrections row (seed 20261211, action replace)",
+     "fixed_if": "v >= 0",
+     "fixed_means": "value is not negative (or withdrawn)",
+     "withdrawn_is_fix": true,
+     "links": [
+      "https://api.worldbank.org/v2/country/ARG/indicator/EG.ELC.RNWX.KH?date=2009&format=json&per_page=1000",
+      "https://data.worldbank.org/indicator/EG.ELC.RNWX.KH?locations=ARG"
+     ],
+     "published": {
+      "v": -6677490000.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "v": -6677490000.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC01-P5",
+     "desc": "COL 2014 EG.ELC.RNWX.KH (negative production)",
+     "source": "random corrections row (seed 20261211, action replace)",
+     "fixed_if": "v >= 0",
+     "fixed_means": "value is not negative (or withdrawn)",
+     "withdrawn_is_fix": true,
+     "links": [
+      "https://api.worldbank.org/v2/country/COL/indicator/EG.ELC.RNWX.KH?date=2014&format=json&per_page=1000",
+      "https://data.worldbank.org/indicator/EG.ELC.RNWX.KH?locations=COL"
+     ],
+     "published": {
+      "v": -1622090000.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "v": -1622090000.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC01-P6",
+     "desc": "GEO 2003 EG.ELC.RNWX.ZS (negative production)",
+     "source": "random corrections row (seed 20261211, action replace)",
+     "fixed_if": "v >= 0",
+     "fixed_means": "value is not negative (or withdrawn)",
+     "withdrawn_is_fix": true,
+     "links": [
+      "https://api.worldbank.org/v2/country/GEO/indicator/EG.ELC.RNWX.ZS?date=2003&format=json&per_page=1000",
+      "https://data.worldbank.org/indicator/EG.ELC.RNWX.ZS?locations=GEO"
+     ],
+     "published": {
+      "v": -0.402234636871508
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "v": -0.402234636871508
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "WDI-RC02",
+   "kind": "probes",
+   "audit": "World Bank WDI integrity audit",
+   "audit_repo": "https://github.com/Frostbyrne/wdi-integrity-audit",
+   "evidence": "https://github.com/Frostbyrne/wdi-integrity-audit/blob/main/verify/CONFIRMED.md",
+   "agency": "World Bank (World Development Indicators)",
+   "title": "Gas-fired electricity that IEA does not report",
+   "severity": "HIGH",
+   "reported_on": "2026-12-07",
+   "reported_via": "Email to data@worldbank.org (WDI team), items 1-6 and 8",
+   "status": "STILL_WRONG",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 5,
+    "n_fixed": 0,
+    "n_wrong": 5,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "status_since": "2026-12-09",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "days_since_report": 2,
+   "probes": [
+    {
+     "id": "WDI-RC02-P1",
+     "desc": "TCD 2015 EG.ELC.NGAS.ZS (IEA: no gas-fired generation)",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "v <= 0.5",
+     "fixed_means": "gas share ≈ 0 as in IEA (or withdrawn)",
+     "withdrawn_is_fix": true,
+     "links": [
+      "https://api.worldbank.org/v2/country/TCD/indicator/EG.ELC.NGAS.ZS?date=2015&format=json&per_page=1000",
+      "https://data.worldbank.org/indicator/EG.ELC.NGAS.ZS?locations=TCD"
+     ],
+     "published": {
+      "v": 77.8068965517241
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "v": 77.8068965517241
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC02-P2",
+     "desc": "TGO 2013 EG.ELC.NGAS.ZS",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "v <= 0.5",
+     "fixed_means": "gas share ≈ 0 as in IEA (or withdrawn)",
+     "withdrawn_is_fix": true,
+     "links": [
+      "https://api.worldbank.org/v2/country/TGO/indicator/EG.ELC.NGAS.ZS?date=2013&format=json&per_page=1000",
+      "https://data.worldbank.org/indicator/EG.ELC.NGAS.ZS?locations=TGO"
+     ],
+     "published": {
+      "v": 37.5796178343949
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "v": 37.5796178343949
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC02-P3",
+     "desc": "AGO 2011 EG.ELC.NGAS.ZS",
+     "source": "random corrections row (seed 20261211)",
+     "fixed_if": "v <= 0.5",
+     "fixed_means": "gas share ≈ 0 as in IEA (or withdrawn)",
+     "withdrawn_is_fix": true,
+     "links": [
+      "https://api.worldbank.org/v2/country/AGO/indicator/EG.ELC.NGAS.ZS?date=2011&format=json&per_page=1000",
+      "https://data.worldbank.org/indicator/EG.ELC.NGAS.ZS?locations=AGO"
+     ],
+     "published": {
+      "v": 3.18640467339352
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "v": 3.18640467339352
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC02-P4",
+     "desc": "NER 2017 EG.ELC.NGAS.ZS",
+     "source": "random corrections row (seed 20261211)",
+     "fixed_if": "v <= 0.5",
+     "fixed_means": "gas share ≈ 0 as in IEA (or withdrawn)",
+     "withdrawn_is_fix": true,
+     "links": [
+      "https://api.worldbank.org/v2/country/NER/indicator/EG.ELC.NGAS.ZS?date=2017&format=json&per_page=1000",
+      "https://data.worldbank.org/indicator/EG.ELC.NGAS.ZS?locations=NER"
+     ],
+     "published": {
+      "v": 8.02135231316726
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "v": 8.02135231316726
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC02-P5",
+     "desc": "GHA 2003 EG.ELC.NGAS.ZS",
+     "source": "random corrections row (seed 20261211)",
+     "fixed_if": "v <= 0.5",
+     "fixed_means": "gas share ≈ 0 as in IEA (or withdrawn)",
+     "withdrawn_is_fix": true,
+     "links": [
+      "https://api.worldbank.org/v2/country/GHA/indicator/EG.ELC.NGAS.ZS?date=2003&format=json&per_page=1000",
+      "https://data.worldbank.org/indicator/EG.ELC.NGAS.ZS?locations=GHA"
+     ],
+     "published": {
+      "v": 11.3566814008841
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "v": 11.3566814008841
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "WDI-RC03",
+   "kind": "probes",
+   "audit": "World Bank WDI integrity audit",
+   "audit_repo": "https://github.com/Frostbyrne/wdi-integrity-audit",
+   "evidence": "https://github.com/Frostbyrne/wdi-integrity-audit/blob/main/verify/CONFIRMED.md",
+   "agency": "World Bank (World Development Indicators)",
+   "title": "Secondary enrolment total and its components from two different UIS vintages",
+   "severity": "MEDIUM",
+   "reported_on": "2026-12-07",
+   "reported_via": "Email to data@worldbank.org (WDI team), items 1-6 and 8",
+   "status": "STILL_WRONG",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 5,
+    "n_fixed": 0,
+    "n_wrong": 5,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "status_since": "2026-12-09",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "days_since_report": 2,
+   "probes": [
+    {
+     "id": "WDI-RC03-P1",
+     "desc": "SLV 2013: SE.SEC.ENRL vs SE.SEC.ENRL.GC + SE.SEC.ENRL.VO",
+     "source": "CONFIRMED.md example (stale total)",
+     "fixed_if": "abs(t - (gc + vo)) <= 1",
+     "fixed_means": "total = general + vocational",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.worldbank.org/v2/country/SLV/indicator/SE.SEC.ENRL;SE.SEC.ENRL.GC;SE.SEC.ENRL.VO?date=2013&format=json&per_page=1000&source=2",
+      "https://data.worldbank.org/indicator/SE.SEC.ENRL?locations=SLV"
+     ],
+     "published": {
+      "t": 623872.0,
+      "gc": 522021.0,
+      "vo": 114532.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "t": 623872.0,
+      "gc": 522021.0,
+      "vo": 114532.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC03-P2",
+     "desc": "CPV 2013: SE.SEC.ENRL vs SE.SEC.ENRL.GC + SE.SEC.ENRL.VO",
+     "source": "CONFIRMED.md example (stale total)",
+     "fixed_if": "abs(t - (gc + vo)) <= 1",
+     "fixed_means": "total = general + vocational",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.worldbank.org/v2/country/CPV/indicator/SE.SEC.ENRL;SE.SEC.ENRL.GC;SE.SEC.ENRL.VO?date=2013&format=json&per_page=1000&source=2",
+      "https://data.worldbank.org/indicator/SE.SEC.ENRL?locations=CPV"
+     ],
+     "published": {
+      "t": 60799.0,
+      "gc": 60482.0,
+      "vo": 1815.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "t": 60799.0,
+      "gc": 60482.0,
+      "vo": 1815.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC03-P3",
+     "desc": "SMR 2008: SE.SEC.ENRL vs SE.SEC.ENRL.GC + SE.SEC.ENRL.VO",
+     "source": "CONFIRMED.md example (stale components)",
+     "fixed_if": "abs(t - (gc + vo)) <= 1",
+     "fixed_means": "total = general + vocational",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.worldbank.org/v2/country/SMR/indicator/SE.SEC.ENRL;SE.SEC.ENRL.GC;SE.SEC.ENRL.VO?date=2008&format=json&per_page=1000&source=2",
+      "https://data.worldbank.org/indicator/SE.SEC.ENRL?locations=SMR"
+     ],
+     "published": {
+      "t": 1462.0,
+      "gc": 1710.0,
+      "vo": 513.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "t": 1462.0,
+      "gc": 1710.0,
+      "vo": 513.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC03-P4",
+     "desc": "OMN 2013: SE.SEC.ENRL vs SE.SEC.ENRL.GC + SE.SEC.ENRL.VO",
+     "source": "random corrections row (seed 20261211)",
+     "fixed_if": "abs(t - (gc + vo)) <= 1",
+     "fixed_means": "total = general + vocational",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.worldbank.org/v2/country/OMN/indicator/SE.SEC.ENRL;SE.SEC.ENRL.GC;SE.SEC.ENRL.VO?date=2013&format=json&per_page=1000&source=2",
+      "https://data.worldbank.org/indicator/SE.SEC.ENRL?locations=OMN"
+     ],
+     "published": {
+      "t": 292184.0,
+      "gc": 292705.0,
+      "vo": 109.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "t": 292184.0,
+      "gc": 292705.0,
+      "vo": 109.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC03-P5",
+     "desc": "BHR 2016: SE.SEC.ENRL vs SE.SEC.ENRL.GC + SE.SEC.ENRL.VO",
+     "source": "random corrections row (seed 20261211)",
+     "fixed_if": "abs(t - (gc + vo)) <= 1",
+     "fixed_means": "total = general + vocational",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.worldbank.org/v2/country/BHR/indicator/SE.SEC.ENRL;SE.SEC.ENRL.GC;SE.SEC.ENRL.VO?date=2016&format=json&per_page=1000&source=2",
+      "https://data.worldbank.org/indicator/SE.SEC.ENRL?locations=BHR"
+     ],
+     "published": {
+      "t": 94957.0,
+      "gc": 89302.0,
+      "vo": 6364.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "t": 94957.0,
+      "gc": 89302.0,
+      "vo": 6364.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "WDI-RC04",
+   "kind": "probes",
+   "audit": "World Bank WDI integrity audit",
+   "audit_repo": "https://github.com/Frostbyrne/wdi-integrity-audit",
+   "evidence": "https://github.com/Frostbyrne/wdi-integrity-audit/blob/main/verify/CONFIRMED.md",
+   "agency": "World Bank (World Development Indicators)",
+   "title": "Constant-price GNI per capita ≠ constant-price GNI ÷ population",
+   "severity": "HIGH",
+   "reported_on": "2026-12-07",
+   "reported_via": "Email to data@worldbank.org (WDI team), items 1-6 and 8",
+   "status": "STILL_WRONG",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 6,
+    "n_fixed": 0,
+    "n_wrong": 6,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "status_since": "2026-12-09",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "days_since_report": 2,
+   "probes": [
+    {
+     "id": "WDI-RC04-P1",
+     "desc": "DEU 1984: NY.GNP.PCAP.KD vs NY.GNP.MKTP.KD / SP.POP.TOTL",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "abs(pc*pop/gni - 1) <= 0.005",
+     "fixed_means": "per-capita GNI = GNI ÷ population (within 0.5%)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.worldbank.org/v2/country/DEU/indicator/NY.GNP.PCAP.KD;NY.GNP.MKTP.KD;SP.POP.TOTL?date=1984&format=json&per_page=1000&source=2",
+      "https://data.worldbank.org/indicator/NY.GNP.PCAP.KD?locations=DEU"
+     ],
+     "published": {
+      "pc": 22299.6261290665,
+      "gni": 1916734623012.46,
+      "pop": 77858685.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "pc": 22299.6261290665,
+      "gni": 1916734623012.46,
+      "pop": 77858685.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC04-P2",
+     "desc": "IRN 1992: NY.GNP.PCAP.KD vs NY.GNP.MKTP.KD / SP.POP.TOTL",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "abs(pc*pop/gni - 1) <= 0.005",
+     "fixed_means": "per-capita GNI = GNI ÷ population (within 0.5%)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.worldbank.org/v2/country/IRN/indicator/NY.GNP.PCAP.KD;NY.GNP.MKTP.KD;SP.POP.TOTL?date=1992&format=json&per_page=1000&source=2",
+      "https://data.worldbank.org/indicator/NY.GNP.PCAP.KD?locations=IRN"
+     ],
+     "published": {
+      "pc": 3345.92789111467,
+      "gni": 314867982058.679,
+      "pop": 61184983.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "pc": 3345.92789111467,
+      "gni": 314867982058.679,
+      "pop": 61184983.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC04-P3",
+     "desc": "NZL 1973: NY.GNP.PCAP.KD vs NY.GNP.MKTP.KD / SP.POP.TOTL",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "abs(pc*pop/gni - 1) <= 0.005",
+     "fixed_means": "per-capita GNI = GNI ÷ population (within 0.5%)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.worldbank.org/v2/country/NZL/indicator/NY.GNP.PCAP.KD;NY.GNP.MKTP.KD;SP.POP.TOTL?date=1973&format=json&per_page=1000&source=2",
+      "https://data.worldbank.org/indicator/NY.GNP.PCAP.KD?locations=NZL"
+     ],
+     "published": {
+      "pc": 22387.4593989271,
+      "gni": 69043105555.7033,
+      "pop": 2961300.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "pc": 22387.4593989271,
+      "gni": 69043105555.7033,
+      "pop": 2961300.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC04-P4",
+     "desc": "DNK 1994: NY.GNP.PCAP.KD vs NY.GNP.MKTP.KD / SP.POP.TOTL",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "abs(pc*pop/gni - 1) <= 0.005",
+     "fixed_means": "per-capita GNI = GNI ÷ population (within 0.5%)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.worldbank.org/v2/country/DNK/indicator/NY.GNP.PCAP.KD;NY.GNP.MKTP.KD;SP.POP.TOTL?date=1994&format=json&per_page=1000&source=2",
+      "https://data.worldbank.org/indicator/NY.GNP.PCAP.KD?locations=DNK"
+     ],
+     "published": {
+      "pc": 37527.8707390179,
+      "gni": 210224774412.652,
+      "pop": 5206180.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "pc": 37527.8707390179,
+      "gni": 210224774412.652,
+      "pop": 5206180.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC04-P5",
+     "desc": "IND 2005: NY.GNP.PCAP.KN vs NY.GNP.MKTP.KN / SP.POP.TOTL",
+     "source": "random corrections row (seed 20261211)",
+     "fixed_if": "abs(pc*pop/gni - 1) <= 0.005",
+     "fixed_means": "per-capita GNI = GNI ÷ population (within 0.5%)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.worldbank.org/v2/country/IND/indicator/NY.GNP.PCAP.KN;NY.GNP.MKTP.KN;SP.POP.TOTL?date=2005&format=json&per_page=1000&source=2",
+      "https://data.worldbank.org/indicator/NY.GNP.PCAP.KN?locations=IND"
+     ],
+     "published": {
+      "pc": 82159.1098179869,
+      "gni": 95501919968224.1,
+      "pop": 1154676322.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "pc": 82159.1098179869,
+      "gni": 95501919968224.1,
+      "pop": 1154676322.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC04-P6",
+     "desc": "ESP 1979: NY.GNP.PCAP.KD vs NY.GNP.MKTP.KD / SP.POP.TOTL",
+     "source": "random corrections row (seed 20261211)",
+     "fixed_if": "abs(pc*pop/gni - 1) <= 0.005",
+     "fixed_means": "per-capita GNI = GNI ÷ population (within 0.5%)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.worldbank.org/v2/country/ESP/indicator/NY.GNP.PCAP.KD;NY.GNP.MKTP.KD;SP.POP.TOTL?date=1979&format=json&per_page=1000&source=2",
+      "https://data.worldbank.org/indicator/NY.GNP.PCAP.KD?locations=ESP"
+     ],
+     "published": {
+      "pc": 14056.3471882643,
+      "gni": 531722927461.489,
+      "pop": 37191330.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "pc": 14056.3471882643,
+      "gni": 531722927461.489,
+      "pop": 37191330.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "WDI-RC05",
+   "kind": "probes",
+   "audit": "World Bank WDI integrity audit",
+   "audit_repo": "https://github.com/Frostbyrne/wdi-integrity-audit",
+   "evidence": "https://github.com/Frostbyrne/wdi-integrity-audit/blob/main/verify/CONFIRMED.md",
+   "agency": "World Bank (World Development Indicators)",
+   "title": "Regional and income-group totals below the sum of their own members",
+   "severity": "HIGH",
+   "reported_on": "2026-12-07",
+   "reported_via": "Email to data@worldbank.org (WDI team), items 1-6 and 8",
+   "status": "STILL_WRONG",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 6,
+    "n_fixed": 0,
+    "n_wrong": 6,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "status_since": "2026-12-09",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "days_since_report": 2,
+   "probes": [
+    {
+     "id": "WDI-RC05-P1",
+     "desc": "AFW 2020 AG.LND.FRST.K2: aggregate vs sum of its 22 members",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "agg >= 0.999*msum",
+     "fixed_means": "aggregate ≥ sum of its reporting members (0.1% tolerance)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.worldbank.org/v2/country/AFW/indicator/AG.LND.FRST.K2?date=2020&format=json&per_page=1000",
+      "https://data.worldbank.org/indicator/AG.LND.FRST.K2?locations=AFW"
+     ],
+     "published": {
+      "agg": 1792580.7,
+      "msum": 1927758.3,
+      "nrep": 22.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "agg": 1792580.7,
+      "msum": 1927758.3,
+      "nrep": 22.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC05-P2",
+     "desc": "LIC 2020 SH.DTH.NMRT: aggregate vs sum of its 25 members",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "agg >= 0.999*msum",
+     "fixed_means": "aggregate ≥ sum of its reporting members (0.1% tolerance)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.worldbank.org/v2/country/LIC/indicator/SH.DTH.NMRT?date=2020&format=json&per_page=1000",
+      "https://data.worldbank.org/indicator/SH.DTH.NMRT?locations=LIC"
+     ],
+     "published": {
+      "agg": 527086.0,
+      "msum": 630832.0,
+      "nrep": 25.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "agg": 527086.0,
+      "msum": 630832.0,
+      "nrep": 25.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC05-P3",
+     "desc": "MNA 2000 IT.MLT.MAIN: aggregate vs sum of its 15 members",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "agg >= 0.999*msum",
+     "fixed_means": "aggregate ≥ sum of its reporting members (0.1% tolerance)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.worldbank.org/v2/country/MNA/indicator/IT.MLT.MAIN?date=2000&format=json&per_page=1000",
+      "https://data.worldbank.org/indicator/IT.MLT.MAIN?locations=MNA"
+     ],
+     "published": {
+      "agg": 23891189.0,
+      "msum": 26973649.0,
+      "nrep": 15.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "agg": 23891189.0,
+      "msum": 26973649.0,
+      "nrep": 15.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC05-P4",
+     "desc": "PST 2020 DC.DAC.ISLL.CD: aggregate vs sum of its 38 members",
+     "source": "CONFIRMED.md example (published as 0)",
+     "fixed_if": "agg >= 0.999*msum",
+     "fixed_means": "aggregate ≥ sum of its reporting members (0.1% tolerance)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.worldbank.org/v2/country/PST/indicator/DC.DAC.ISLL.CD?date=2020&format=json&per_page=1000",
+      "https://data.worldbank.org/indicator/DC.DAC.ISLL.CD?locations=PST"
+     ],
+     "published": {
+      "agg": 0.0,
+      "msum": 1206.99999388307,
+      "nrep": 1.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "agg": 0.0,
+      "msum": 1206.99999388307,
+      "nrep": 1.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC05-P5",
+     "desc": "UMC 1995 SH.DTH.1014: aggregate vs sum of its 59 members",
+     "source": "random corrections row (seed 20261211); member sum 122,144",
+     "fixed_if": "agg >= 0.999*msum",
+     "fixed_means": "aggregate ≥ sum of its reporting members (0.1% tolerance)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.worldbank.org/v2/country/UMC/indicator/SH.DTH.1014?date=1995&format=json&per_page=1000",
+      "https://data.worldbank.org/indicator/SH.DTH.1014?locations=UMC"
+     ],
+     "published": {
+      "agg": 111318.0,
+      "msum": 122144.0,
+      "nrep": 59.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "agg": 111318.0,
+      "msum": 122144.0,
+      "nrep": 59.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC05-P6",
+     "desc": "OSS 2018 AG.LND.FRST.K2: aggregate vs sum of its 17 members",
+     "source": "random corrections row (seed 20261211); member sum 83,037",
+     "fixed_if": "agg >= 0.999*msum",
+     "fixed_means": "aggregate ≥ sum of its reporting members (0.1% tolerance)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.worldbank.org/v2/country/OSS/indicator/AG.LND.FRST.K2?date=2018&format=json&per_page=1000",
+      "https://data.worldbank.org/indicator/AG.LND.FRST.K2?locations=OSS"
+     ],
+     "published": {
+      "agg": 82205.4,
+      "msum": 83037.40000000001,
+      "nrep": 17.0
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "agg": 82205.4,
+      "msum": 83037.40000000001,
+      "nrep": 17.0
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "WDI-RC06",
+   "kind": "probes",
+   "audit": "World Bank WDI integrity audit",
+   "audit_repo": "https://github.com/Frostbyrne/wdi-integrity-audit",
+   "evidence": "https://github.com/Frostbyrne/wdi-integrity-audit/blob/main/verify/CONFIRMED.md",
+   "agency": "World Bank (World Development Indicators)",
+   "title": "Values that no longer match the current source (UIS, ILOSTAT)",
+   "severity": "MEDIUM",
+   "reported_on": "2026-12-07",
+   "reported_via": "Email to data@worldbank.org (WDI team), items 1-6 and 8",
+   "status": "STILL_WRONG",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 5,
+    "n_fixed": 0,
+    "n_wrong": 5,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "status_since": "2026-12-09",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "days_since_report": 2,
+   "probes": [
+    {
+     "id": "WDI-RC06-P1",
+     "desc": "MNG 2005: SE.PRM.TENR total vs male/female",
+     "source": "CONFIRMED.md example (UIS 90.68/90.73/90.62)",
+     "fixed_if": "min(m, f) - 0.05 <= t <= max(m, f) + 0.05",
+     "fixed_means": "total lies between the male and female values",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.worldbank.org/v2/country/MNG/indicator/SE.PRM.TENR;SE.PRM.TENR.MA;SE.PRM.TENR.FE?date=2005&format=json&per_page=1000&source=2",
+      "https://data.worldbank.org/indicator/SE.PRM.TENR?locations=MNG"
+     ],
+     "published": {
+      "t": 93.28593,
+      "m": 91.81259,
+      "f": 93.08856
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "t": 93.28593,
+      "m": 91.81259,
+      "f": 93.08856
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC06-P2",
+     "desc": "MUS 1984: SL.TLF.CACT.NE.ZS total vs male/female",
+     "source": "CONFIRMED.md example (sex values are contributions)",
+     "fixed_if": "min(m, f) - 0.05 <= t <= max(m, f) + 0.05",
+     "fixed_means": "total lies between the male and female values",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.worldbank.org/v2/country/MUS/indicator/SL.TLF.CACT.NE.ZS;SL.TLF.CACT.MA.NE.ZS;SL.TLF.CACT.FE.NE.ZS?date=1984&format=json&per_page=1000&source=2",
+      "https://data.worldbank.org/indicator/SL.TLF.CACT.NE.ZS?locations=MUS"
+     ],
+     "published": {
+      "t": 55.041,
+      "m": 40.839,
+      "f": 14.202
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "t": 55.041,
+      "m": 40.839,
+      "f": 14.202
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC06-P3",
+     "desc": "DOM 2013 SE.SEC.UNER.LO.ZS vs current UIS (2.31)",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "abs(v - 2.31) <= 0.05",
+     "fixed_means": "matches the current UIS value 2.31 (±0.05)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.worldbank.org/v2/country/DOM/indicator/SE.SEC.UNER.LO.ZS?date=2013&format=json&per_page=1000",
+      "https://data.worldbank.org/indicator/SE.SEC.UNER.LO.ZS?locations=DOM"
+     ],
+     "published": {
+      "v": 0.978219519552164
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "v": 0.978219519552164
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC06-P4",
+     "desc": "ABW 2014 SE.PRM.ENRR.MA vs current UIS (115.92)",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "abs(v - 115.92) <= 0.05",
+     "fixed_means": "matches the current UIS value 115.92 (±0.05)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.worldbank.org/v2/country/ABW/indicator/SE.PRM.ENRR.MA?date=2014&format=json&per_page=1000",
+      "https://data.worldbank.org/indicator/SE.PRM.ENRR.MA?locations=ABW"
+     ],
+     "published": {
+      "v": 117.553191489362
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "v": 117.553191489362
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC06-P5",
+     "desc": "GMB 2013 SE.SEC.CMPT.LO.MA.ZS vs current UIS (53.70)",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "abs(v - 53.70) <= 0.05",
+     "fixed_means": "matches the current UIS value 53.70 (±0.05)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.worldbank.org/v2/country/GMB/indicator/SE.SEC.CMPT.LO.MA.ZS?date=2013&format=json&per_page=1000",
+      "https://data.worldbank.org/indicator/SE.SEC.CMPT.LO.MA.ZS?locations=GMB"
+     ],
+     "published": {
+      "v": 54.4721831859139
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "v": 54.4721831859139
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "WDI-RC07",
+   "kind": "probes",
+   "audit": "World Bank WDI integrity audit",
+   "audit_repo": "https://github.com/Frostbyrne/wdi-integrity-audit",
+   "evidence": "https://github.com/Frostbyrne/wdi-integrity-audit/blob/main/verify/CONFIRMED.md",
+   "agency": "Upstream sources via WDI (ILOSTAT, UNESCO UIS, WHO GHED, FAO AQUASTAT)",
+   "title": "Impossible values already in the source agencies' data (republished by WDI)",
+   "severity": "MEDIUM",
+   "reported_on": null,
+   "reported_via": "not yet reported: drafts to ILOSTAT, UIS, WHO GHED and AQUASTAT are unsent; the World Bank email only noted the item as upstream",
+   "status": "STILL_WRONG",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 6,
+    "n_fixed": 0,
+    "n_wrong": 6,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "status_since": "2026-12-09",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "days_since_report": null,
+   "probes": [
+    {
+     "id": "WDI-RC07-P1",
+     "desc": "PRY 1993: SL.UEM.TOTL.NE.ZS total vs male/female",
+     "source": "CONFIRMED.md (ILOSTAT)",
+     "fixed_if": "min(m, f) - 0.05 <= t <= max(m, f) + 0.05",
+     "fixed_means": "total lies between the male and female values",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.worldbank.org/v2/country/PRY/indicator/SL.UEM.TOTL.NE.ZS;SL.UEM.TOTL.MA.NE.ZS;SL.UEM.TOTL.FE.NE.ZS?date=1993&format=json&per_page=1000&source=2",
+      "https://data.worldbank.org/indicator/SL.UEM.TOTL.NE.ZS?locations=PRY"
+     ],
+     "published": {
+      "t": 5.062,
+      "m": 2.995,
+      "f": 2.75
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "t": 5.062,
+      "m": 2.995,
+      "f": 2.75
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC07-P2",
+     "desc": "SGP 2005: SL.UEM.TOTL.NE.ZS total vs male/female",
+     "source": "CONFIRMED.md (ILOSTAT)",
+     "fixed_if": "min(m, f) - 0.05 <= t <= max(m, f) + 0.05",
+     "fixed_means": "total lies between the male and female values",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.worldbank.org/v2/country/SGP/indicator/SL.UEM.TOTL.NE.ZS;SL.UEM.TOTL.MA.NE.ZS;SL.UEM.TOTL.FE.NE.ZS?date=2005&format=json&per_page=1000&source=2",
+      "https://data.worldbank.org/indicator/SL.UEM.TOTL.NE.ZS?locations=SGP"
+     ],
+     "published": {
+      "t": 3.4,
+      "m": 4.97,
+      "f": 6.475
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "t": 3.4,
+      "m": 4.97,
+      "f": 6.475
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC07-P3",
+     "desc": "PRI 2002: SL.UEM.1524.NE.ZS total vs male/female",
+     "source": "CONFIRMED.md (ILOSTAT, ages 15-24)",
+     "fixed_if": "min(m, f) - 0.05 <= t <= max(m, f) + 0.05",
+     "fixed_means": "total lies between the male and female values",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.worldbank.org/v2/country/PRI/indicator/SL.UEM.1524.NE.ZS;SL.UEM.1524.MA.NE.ZS;SL.UEM.1524.FE.NE.ZS?date=2002&format=json&per_page=1000&source=2",
+      "https://data.worldbank.org/indicator/SL.UEM.1524.NE.ZS?locations=PRI"
+     ],
+     "published": {
+      "t": 23.267,
+      "m": 23.967,
+      "f": 23.457
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "t": 23.267,
+      "m": 23.967,
+      "f": 23.457
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC07-P4",
+     "desc": "MNE 2006: SE.PRM.UNER.ZS total vs male/female",
+     "source": "CONFIRMED.md (UIS)",
+     "fixed_if": "min(m, f) - 0.05 <= t <= max(m, f) + 0.05",
+     "fixed_means": "total lies between the male and female values",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.worldbank.org/v2/country/MNE/indicator/SE.PRM.UNER.ZS;SE.PRM.UNER.MA.ZS;SE.PRM.UNER.FE.ZS?date=2006&format=json&per_page=1000&source=2",
+      "https://data.worldbank.org/indicator/SE.PRM.UNER.ZS?locations=MNE"
+     ],
+     "published": {
+      "t": 3.30468010902405,
+      "m": 4.30258989334106,
+      "f": 5.31339979171753
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "t": 3.30468010902405,
+      "m": 4.30258989334106,
+      "f": 5.31339979171753
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC07-P5",
+     "desc": "AZE 2002: out-of-pocket vs domestic private health spending (% of CHE)",
+     "source": "CONFIRMED.md (WHO GHED)",
+     "fixed_if": "oop <= pvt + 0.01",
+     "fixed_means": "out-of-pocket ≤ domestic private (its parent)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.worldbank.org/v2/country/AZE/indicator/SH.XPD.OOPC.CH.ZS;SH.XPD.PVTD.CH.ZS?date=2002&format=json&per_page=1000&source=2",
+      "https://data.worldbank.org/indicator/SH.XPD.OOPC.CH.ZS?locations=AZE"
+     ],
+     "published": {
+      "oop": 72.33946991,
+      "pvt": 72.10481262
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "oop": 72.33946991,
+      "pvt": 72.10481262
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC07-P6",
+     "desc": "BRN 2010 ER.H2O.FWDM.ZS (domestic share of withdrawal)",
+     "source": "CONFIRMED.md (AQUASTAT)",
+     "fixed_if": "v <= 100",
+     "fixed_means": "share ≤ 100%",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.worldbank.org/v2/country/BRN/indicator/ER.H2O.FWDM.ZS?date=2010&format=json&per_page=1000",
+      "https://data.worldbank.org/indicator/ER.H2O.FWDM.ZS?locations=BRN"
+     ],
+     "published": {
+      "v": 164.673913
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "v": 164.673913
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "WDI-RC08",
+   "kind": "probes",
+   "audit": "World Bank WDI integrity audit",
+   "audit_repo": "https://github.com/Frostbyrne/wdi-integrity-audit",
+   "evidence": "https://github.com/Frostbyrne/wdi-integrity-audit/blob/main/verify/CONFIRMED.md",
+   "agency": "World Bank (World Development Indicators)",
+   "title": "Bolivia's water withdrawal understated six-fold in 2020-2022",
+   "severity": "HIGH",
+   "reported_on": "2026-12-07",
+   "reported_via": "Email to data@worldbank.org (WDI team), items 1-6 and 8",
+   "status": "STILL_WRONG",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 4,
+    "n_fixed": 0,
+    "n_wrong": 4,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "status_since": "2026-12-09",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "days_since_report": 2,
+   "probes": [
+    {
+     "id": "WDI-RC08-P1",
+     "desc": "BOL 2020: agricultural + domestic + industrial withdrawal shares",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "abs(ag + dm + ind - 100) <= 1.5",
+     "fixed_means": "sector shares sum to 100%",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.worldbank.org/v2/country/BOL/indicator/ER.H2O.FWAG.ZS;ER.H2O.FWDM.ZS;ER.H2O.FWIN.ZS?date=2020&format=json&per_page=1000&source=2",
+      "https://data.worldbank.org/indicator/ER.H2O.FWAG.ZS?locations=BOL"
+     ],
+     "published": {
+      "ag": 521.9285082,
+      "dm": 69.90087686,
+      "ind": 8.69880847
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "ag": 521.9285082,
+      "dm": 69.90087686,
+      "ind": 8.69880847
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC08-P2",
+     "desc": "BOL 2021: agricultural + domestic + industrial withdrawal shares",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "abs(ag + dm + ind - 100) <= 1.5",
+     "fixed_means": "sector shares sum to 100%",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.worldbank.org/v2/country/BOL/indicator/ER.H2O.FWAG.ZS;ER.H2O.FWDM.ZS;ER.H2O.FWIN.ZS?date=2021&format=json&per_page=1000&source=2",
+      "https://data.worldbank.org/indicator/ER.H2O.FWAG.ZS?locations=BOL"
+     ],
+     "published": {
+      "ag": 533.2062658,
+      "dm": 70.23606049,
+      "ind": 8.886771097
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "ag": 533.2062658,
+      "dm": 70.23606049,
+      "ind": 8.886771097
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC08-P3",
+     "desc": "BOL ER.H2O.FWTL.K3: 2020 total withdrawal vs 2019",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "y1 >= 0.5*y0",
+     "fixed_means": "2020 total is no longer a ~6× drop from 2019 (≥ half of 2019)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.worldbank.org/v2/country/BOL/indicator/ER.H2O.FWTL.K3?date=2019:2020&format=json&per_page=1000",
+      "https://data.worldbank.org/indicator/ER.H2O.FWTL.K3?locations=BOL"
+     ],
+     "published": {
+      "y0": 2.2042644,
+      "y1": 0.367866474
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "y0": 2.2042644,
+      "y1": 0.367866474
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC08-P4",
+     "desc": "BOL ER.H2O.FWTL.K3: 2022 total withdrawal vs 2019",
+     "source": "CONFIRMED.md example",
+     "fixed_if": "y1 >= 0.5*y0",
+     "fixed_means": "2022 total is no longer a ~6× drop from 2019 (≥ half of 2019)",
+     "withdrawn_is_fix": false,
+     "links": [
+      "https://api.worldbank.org/v2/country/BOL/indicator/ER.H2O.FWTL.K3?date=2019:2022&format=json&per_page=1000",
+      "https://data.worldbank.org/indicator/ER.H2O.FWTL.K3?locations=BOL"
+     ],
+     "published": {
+      "y0": 2.2042644,
+      "y1": 0.360085791
+     },
+     "status": "STILL_WRONG",
+     "values": {
+      "y0": 2.2042644,
+      "y1": 0.360085791
+     },
+     "diffs_vs_published": [],
+     "first_fixed_on": null,
+     "note": "",
+     "status_since": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "DM-METFORMIN",
+   "kind": "dailymed",
+   "audit": "Drug label dosing audit (DailyMed)",
+   "audit_repo": "https://github.com/Frostbyrne/drug-label-dosing-audit",
+   "evidence": "https://github.com/Frostbyrne/drug-label-dosing-audit",
+   "agency": "FDA / DailyMed (label holders)",
+   "title": "Metformin IR: 79 labels still define the renal contraindication by serum creatinine (no eGFR)",
+   "severity": "HIGH",
+   "reported_on": "2026-12-07",
+   "reported_via": "Email to FDA CDER Division of Drug Information (druginfo@fda.hhs.gov); labelers not contacted (no verified address)",
+   "status": "STILL_WRONG",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 79,
+    "n_fixed": 0,
+    "n_wrong": 79,
+    "n_withdrawn": 0,
+    "n_error": 0,
+    "label_counts": {
+     "STILL_STALE": 79
+    },
+    "label_counts_by_role": {
+     "original": {
+      "STILL_STALE": 10
+     },
+     "repackager": {
+      "STILL_STALE": 69
+     }
+    }
+   },
+   "status_since": "2026-12-09",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "days_since_report": 2,
+   "source": {
+    "url": "https://raw.githubusercontent.com/Frostbyrne/drug-label-dosing-audit/main/tracker/status.csv",
+    "drug": "metformin",
+    "note": "Per-label status from the drug-label-dosing-audit weekly CI (Wednesdays 06:37 UTC)"
+   },
+   "note": ""
+  },
+  {
+   "id": "DM-FAMOTIDINE",
+   "kind": "dailymed",
+   "audit": "Drug label dosing audit (DailyMed)",
+   "audit_repo": "https://github.com/Frostbyrne/drug-label-dosing-audit",
+   "evidence": "https://github.com/Frostbyrne/drug-label-dosing-audit",
+   "agency": "FDA / DailyMed (label holders)",
+   "title": "Famotidine: 27 labels still adjust the dose only below CrCl 50 mL/min (pre-2018 text)",
+   "severity": "MEDIUM",
+   "reported_on": "2026-12-07",
+   "reported_via": "Email to FDA CDER Division of Drug Information (druginfo@fda.hhs.gov); labelers not contacted (no verified address)",
+   "status": "STILL_WRONG",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 27,
+    "n_fixed": 0,
+    "n_wrong": 27,
+    "n_withdrawn": 0,
+    "n_error": 0,
+    "label_counts": {
+     "STILL_STALE": 27
+    },
+    "label_counts_by_role": {
+     "original": {
+      "STILL_STALE": 2
+     },
+     "repackager": {
+      "STILL_STALE": 25
+     }
+    }
+   },
+   "status_since": "2026-12-09",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "days_since_report": 2,
+   "source": {
+    "url": "https://raw.githubusercontent.com/Frostbyrne/drug-label-dosing-audit/main/tracker/status.csv",
+    "drug": "famotidine",
+    "note": "Per-label status from the drug-label-dosing-audit weekly CI (Wednesdays 06:37 UTC)"
+   },
+   "note": ""
+  },
+  {
+   "id": "DM-ALLOPURINOL",
+   "kind": "dailymed",
+   "audit": "Drug label dosing audit (DailyMed)",
+   "audit_repo": "https://github.com/Frostbyrne/drug-label-dosing-audit",
+   "evidence": "https://github.com/Frostbyrne/drug-label-dosing-audit",
+   "agency": "FDA / DailyMed (label holders)",
+   "title": "Allopurinol: 56 labels still use the pre-2023 CrCl dosing bands",
+   "severity": "MEDIUM",
+   "reported_on": "2026-12-07",
+   "reported_via": "Email to FDA CDER Division of Drug Information (druginfo@fda.hhs.gov); labelers not contacted (no verified address)",
+   "status": "STILL_WRONG",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 56,
+    "n_fixed": 0,
+    "n_wrong": 56,
+    "n_withdrawn": 0,
+    "n_error": 0,
+    "label_counts": {
+     "STILL_STALE": 56
+    },
+    "label_counts_by_role": {
+     "original": {
+      "STILL_STALE": 2
+     },
+     "repackager": {
+      "STILL_STALE": 54
+     }
+    }
+   },
+   "status_since": "2026-12-09",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "days_since_report": 2,
+   "source": {
+    "url": "https://raw.githubusercontent.com/Frostbyrne/drug-label-dosing-audit/main/tracker/status.csv",
+    "drug": "allopurinol",
+    "note": "Per-label status from the drug-label-dosing-audit weekly CI (Wednesdays 06:37 UTC)"
+   },
+   "note": ""
+  }
+ ]
+}

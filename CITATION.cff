@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this tracker or its data, please cite it as below."
+title: "Agency Accountability Tracker: do data agencies fix reported errors?"
+abstract: >-
+  A weekly CI scoreboard that re-queries the live APIs of the WHO Global Health
+  Observatory, The DHS Program, the World Bank World Development Indicators and
+  (via a companion audit) DailyMed, and tests mechanically whether data errors
+  reported by independent audits have been corrected.
+authors:
+  - family-names: Byrne
+    given-names: James
+version: 1.0.0
+date-released: 2026-12-09
+repository-code: "https://github.com/Frostbyrne/agency-fix-tracker"
+url: "https://frostbyrne.github.io/agency-fix-tracker/"
+keywords:
+  - open data
+  - data quality
+  - accountability
+  - WHO GHO
+  - DHS Program
+  - World Development Indicators
+  - DailyMed
