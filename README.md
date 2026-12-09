@@ -1,5 +1,7 @@
 # Agency Accountability Tracker
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25012459.svg)](https://doi.org/10.5281/zenodo.25012459)
+
 **Scoreboard: https://frostbyrne.github.io/agency-fix-tracker/** (updated weekly, Thursdays 05:17 UTC)
 
 **Do data agencies fix errors that are reported to them?** Our independent audits found and verified errors in public statistics from the **WHO Global Health Observatory**, **The DHS Program** (STATcompiler API), the **World Bank's World Development Indicators**, and in drug labels on **DailyMed**, and reported them to the agencies. Each week this repository re-queries the agencies' own live APIs and tests, mechanically, whether each reported error is still there.
