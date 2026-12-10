@@ -1,0 +1,4217 @@
+{
+ "run": {
+  "date": "2026-12-10",
+  "started_utc": "2026-12-10T05:26:43Z",
+  "finished_utc": "2026-12-10T05:28:37Z",
+  "n_requests": 167,
+  "elapsed_s": 113.8,
+  "issues_file_version": "1.0.0"
+ },
+ "issues": [
+  {
+   "id": "GHO-RC01",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 5,
+    "n_fixed": 0,
+    "n_wrong": 5,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "probes": [
+    {
+     "id": "GHO-RC01-P1",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "yld": 20304.57031,
+      "daly": 20304.59961,
+      "yll": 18376.57031
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC01-P2",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "yld": 111.24,
+      "daly": 111.2,
+      "yll": 41.61829
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC01-P3",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "yld": 825.03003,
+      "daly": 825.0,
+      "yll": 698.13672
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC01-P4",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "yld": 144.71001,
+      "daly": 144.7,
+      "yll": 143.0898
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC01-P5",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "yld": 27.34,
+      "daly": 27.3,
+      "yll": 1.22875
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    }
+   ],
+   "note": "",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "status_since": "2026-12-09",
+   "previous_status": "STILL_WRONG"
+  },
+  {
+   "id": "GHO-RC02",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 5,
+    "n_fixed": 0,
+    "n_wrong": 5,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "probes": [
+    {
+     "id": "GHO-RC02-P1",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "v": "458 779 [376 020-458 779]",
+      "high": 559969.4
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC02-P2",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "v": "65 422 [32 480-65 422]",
+      "high": 116680.3
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC02-P3",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "v": "131 439 [104 760-131 439]",
+      "high": 164210.6
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC02-P4",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "v": "115 405 [65 908-115 405]",
+      "high": 187310.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC02-P5",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "v": "74 676 [61 278-74 676]",
+      "high": 91422.3
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    }
+   ],
+   "note": "",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "status_since": "2026-12-09",
+   "previous_status": "STILL_WRONG"
+  },
+  {
+   "id": "GHO-RC03",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 5,
+    "n_fixed": 0,
+    "n_wrong": 5,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "probes": [
+    {
+     "id": "GHO-RC03-P1",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "n": 210.831,
+      "v": 210831.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC03-P2",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "n": 1.012,
+      "v": 1012.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC03-P3",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "n": 3.404,
+      "v": 3404.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC03-P4",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "n": 7.939,
+      "v": 7939.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC03-P5",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "n": 11.627,
+      "v": 11627.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    }
+   ],
+   "note": "",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "status_since": "2026-12-09",
+   "previous_status": "STILL_WRONG"
+  },
+  {
+   "id": "GHO-RC04",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 5,
+    "n_fixed": 0,
+    "n_wrong": 5,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "probes": [
+    {
+     "id": "GHO-RC04-P1",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "daly": 15455173.0,
+      "yll": 11395719.0,
+      "yld": 3423835.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC04-P2",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "daly": 925727936.0,
+      "yll": 1125353216.0,
+      "yld": 118068360.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC04-P3",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "daly": 45859.0,
+      "yll": 9671.0,
+      "yld": 24537.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC04-P4",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "daly": 35024.0,
+      "yll": 34107.0,
+      "yld": 1395.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC04-P5",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "daly": 955340.0,
+      "yll": 663364.0,
+      "yld": 20276.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    }
+   ],
+   "note": "",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "status_since": "2026-12-09",
+   "previous_status": "STILL_WRONG"
+  },
+  {
+   "id": "GHO-RC05",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 4,
+    "n_fixed": 0,
+    "n_wrong": 4,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "probes": [
+    {
+     "id": "GHO-RC05-P1",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "maxdup": 7.0,
+      "n": 7.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC05-P2",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "maxdup": 12.0,
+      "n": 15.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC05-P3",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "maxdup": 7.0,
+      "n": 7.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC05-P4",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "maxdup": 11.0,
+      "n": 15.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    }
+   ],
+   "note": "",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "status_since": "2026-12-09",
+   "previous_status": "STILL_WRONG"
+  },
+  {
+   "id": "GHO-RC06",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 5,
+    "n_fixed": 0,
+    "n_wrong": 5,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "probes": [
+    {
+     "id": "GHO-RC06-P1",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "n": 0.16,
+      "v": 16.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC06-P2",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "n": 0.23,
+      "v": 23.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC06-P3",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "n": 0.12,
+      "v": 12.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC06-P4",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "n": 0.35,
+      "v": 35.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC06-P5",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "n": 0.11,
+      "v": 11.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    }
+   ],
+   "note": "",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "status_since": "2026-12-09",
+   "previous_status": "STILL_WRONG"
+  },
+  {
+   "id": "GHO-RC07",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 4,
+    "n_fixed": 0,
+    "n_wrong": 4,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "probes": [
+    {
+     "id": "GHO-RC07-P1",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "n": 112786.669,
+      "lo": 10597.0,
+      "hi": 11943.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC07-P2",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "n": 136450.372,
+      "lo": 11385.0,
+      "hi": 15971.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC07-P3",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "n": 93631.976,
+      "lo": 9009.0,
+      "hi": 9694.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC07-P4",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "n": 146347.359,
+      "lo": 13011.0,
+      "hi": 16291.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    }
+   ],
+   "note": "",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "status_since": "2026-12-09",
+   "previous_status": "STILL_WRONG"
+  },
+  {
+   "id": "GHO-RC08",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 5,
+    "n_fixed": 0,
+    "n_wrong": 5,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "probes": [
+    {
+     "id": "GHO-RC08-P1",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "n": 7.6,
+      "lo": 21.7,
+      "hi": 27.4
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC08-P2",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "n": 13.4,
+      "lo": 21.1,
+      "hi": 27.5
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC08-P3",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "n": 10.3,
+      "lo": 17.0,
+      "hi": 22.1
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC08-P4",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "n": 80.7182693,
+      "lo": 72.7949254,
+      "hi": 78.8402373
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC08-P5",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "n": 15.0,
+      "lo": 29.0,
+      "hi": 36.8
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    }
+   ],
+   "note": "",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "status_since": "2026-12-09",
+   "previous_status": "STILL_WRONG"
+  },
+  {
+   "id": "GHO-RC09",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 3,
+    "n_fixed": 0,
+    "n_wrong": 3,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "probes": [
+    {
+     "id": "GHO-RC09-P1",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "name": "Hepatitis B surface antigen (HBsAG) carriers (per 100 000 population)"
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC09-P2",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "name": "Hepatitis B surface antigen (HBsAG) carriers (per 100 000 population)",
+      "v": 87447.2
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC09-P3",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "name": "Hepatitis B surface antigen (HBsAG) carriers (per 100 000 population)",
+      "v": 283245.1
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    }
+   ],
+   "note": "",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "status_since": "2026-12-09",
+   "previous_status": "STILL_WRONG"
+  },
+  {
+   "id": "GHO-RC10",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 4,
+    "n_fixed": 0,
+    "n_wrong": 4,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "probes": [
+    {
+     "id": "GHO-RC10-P1",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "name": "Wasted numbers among children under 5 years of age (millions), model-based estimates"
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC10-P2",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "name": "Severe wasted numbers among children under 5 years of age (millions), model-based estimates"
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC10-P3",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "name": "Wasted numbers among children under 5 years of age (millions), model-based estimates",
+      "v": 44157.8
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC10-P4",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "name": "Severe wasted numbers among children under 5 years of age (millions), model-based estimates",
+      "v": 12655.6
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    }
+   ],
+   "note": "",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "status_since": "2026-12-09",
+   "previous_status": "STILL_WRONG"
+  },
+  {
+   "id": "GHO-RC11",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 5,
+    "n_fixed": 0,
+    "n_wrong": 5,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "probes": [
+    {
+     "id": "GHO-RC11-P1",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "sear": 22.0,
+      "mn": 44.0,
+      "mx": 82.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC11-P2",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "sear": 19.0,
+      "mn": 29.0,
+      "mx": 69.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC11-P3",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "sear": 16.0,
+      "mn": 20.0,
+      "mx": 57.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC11-P4",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "sear": 25.0,
+      "mn": 70.0,
+      "mx": 92.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC11-P5",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "sear": 26.0,
+      "mn": 49.0,
+      "mx": 94.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    }
+   ],
+   "note": "",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "status_since": "2026-12-09",
+   "previous_status": "STILL_WRONG"
+  },
+  {
+   "id": "GHO-RC12",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 4,
+    "n_fixed": 0,
+    "n_wrong": 4,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "probes": [
+    {
+     "id": "GHO-RC12-P1",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "nat": 2.81,
+      "urb": 311.03,
+      "rur": 246.1
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC12-P2",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "nat": 0.49,
+      "urb": 33.76,
+      "rur": 66.88
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC12-P3",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "nat": 6.09,
+      "urb": 0.05,
+      "rur": 0.06
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "GHO-RC12-P4",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "u10": 0.05,
+      "r10": 0.06,
+      "u25": 1.02,
+      "r25": 1.46
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    }
+   ],
+   "note": "",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "status_since": "2026-12-09",
+   "previous_status": "STILL_WRONG"
+  },
+  {
+   "id": "DHS-RC01",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 6,
+    "n_fixed": 0,
+    "n_wrong": 6,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "probes": [
+    {
+     "id": "DHS-RC01-P1",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "t": 98.6,
+      "u": 0.0,
+      "rr": 0.0,
+      "nt": 1140.0,
+      "nu": 166.0,
+      "nr": 974.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC01-P2",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "t": 3.8,
+      "u": 3.1,
+      "rr": 4.2,
+      "nt": 5238.0,
+      "nu": 256.0,
+      "nr": 698.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC01-P3",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "t": 13.0,
+      "u": 6.2,
+      "rr": 14.9,
+      "nt": 1819.0,
+      "nu": 486.0,
+      "nr": 959.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC01-P4",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "t": 52.2,
+      "u": 39.5,
+      "rr": 51.9,
+      "nt": 4748.0,
+      "nu": 337.0,
+      "nr": 2942.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC01-P5",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "t": 94.0,
+      "u": 80.3,
+      "rr": 85.8,
+      "nt": 1803.0,
+      "nu": 1386.0,
+      "nr": 417.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC01-P6",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "t": 57.3,
+      "u": 3.8,
+      "rr": 1.5,
+      "nt": 2835.0,
+      "nu": 516.0,
+      "nr": 2319.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    }
+   ],
+   "note": "",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "status_since": "2026-12-09",
+   "previous_status": "STILL_WRONG"
+  },
+  {
+   "id": "DHS-RC02",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 6,
+    "n_fixed": 0,
+    "n_wrong": 6,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "probes": [
+    {
+     "id": "DHS-RC02-P1",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "t": 68.5,
+      "u": 100.0,
+      "rr": 100.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC02-P2",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "t": 80.2,
+      "u": 100.0,
+      "rr": 100.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC02-P3",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "t": 89.3,
+      "u": 95.7,
+      "rr": 98.4
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC02-P4",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "t": 94.0,
+      "u": 100.0,
+      "rr": 100.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC02-P5",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "t": 94.6,
+      "u": 100.0,
+      "rr": 100.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC02-P6",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "t": 97.2,
+      "u": 100.0,
+      "rr": 100.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    }
+   ],
+   "note": "",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "status_since": "2026-12-09",
+   "previous_status": "STILL_WRONG"
+  },
+  {
+   "id": "DHS-RC03",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 5,
+    "n_fixed": 0,
+    "n_wrong": 5,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "probes": [
+    {
+     "id": "DHS-RC03-P1",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "t": 39.7,
+      "u": 29.6,
+      "rr": 50.1,
+      "nu": 82551.0,
+      "nr": 98846.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC03-P2",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "t": 63.8,
+      "u": 52.4,
+      "rr": 69.8,
+      "nu": 22756.0,
+      "nr": 59635.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC03-P3",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "t": 33.7,
+      "u": 6.4,
+      "rr": 52.3,
+      "nu": 10832.0,
+      "nr": 17930.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC03-P4",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "t": 14.3,
+      "u": 9.0,
+      "rr": 19.8,
+      "nu": 31946.0,
+      "nr": 39210.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC03-P5",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "t": 40.7,
+      "u": 57.4,
+      "rr": 34.3,
+      "nu": 20507.0,
+      "nr": 65843.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    }
+   ],
+   "note": "",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "status_since": "2026-12-09",
+   "previous_status": "STILL_WRONG"
+  },
+  {
+   "id": "DHS-RC04",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 5,
+    "n_fixed": 0,
+    "n_wrong": 5,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "probes": [
+    {
+     "id": "DHS-RC04-P1",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "a": 3708.0,
+      "b": 1079.0,
+      "c": 789.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC04-P2",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "a": 1752.0,
+      "b": 470.0,
+      "c": 424.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC04-P3",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "a": 2050.0,
+      "b": 522.0,
+      "c": 398.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC04-P4",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "a": 3921.0,
+      "b": 1131.0,
+      "c": 655.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC04-P5",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "a": 1933.0,
+      "b": 542.0,
+      "c": 371.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    }
+   ],
+   "note": "",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "status_since": "2026-12-09",
+   "previous_status": "STILL_WRONG"
+  },
+  {
+   "id": "DHS-RC05",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 4,
+    "n_fixed": 0,
+    "n_wrong": 4,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "probes": [
+    {
+     "id": "DHS-RC05-P1",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "t": 3.5,
+      "mn": 11.3,
+      "mx": 14.5
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC05-P2",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "t": 21.4,
+      "mn": 46.5,
+      "mx": 58.7
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC05-P3",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "t": 1.5,
+      "mn": 16.5,
+      "mx": 20.2
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC05-P4",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "t": 4.3,
+      "mn": 10.6,
+      "mx": 19.9
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    }
+   ],
+   "note": "",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "status_since": "2026-12-09",
+   "previous_status": "STILL_WRONG"
+  },
+  {
+   "id": "DHS-RC06",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 6,
+    "n_fixed": 0,
+    "n_wrong": 6,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "probes": [
+    {
+     "id": "DHS-RC06-P1",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "s0": 5.8,
+      "s1": 0.9,
+      "s2": 0.2,
+      "s3": 0.3,
+      "s4": 40.5,
+      "s5": 0.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC06-P2",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "s0": 5.2,
+      "s1": 0.9,
+      "s2": 0.1,
+      "s3": 0.3,
+      "s4": 41.1,
+      "s5": 0.1
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC06-P3",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "s0": 6.2,
+      "s1": 0.9,
+      "s2": 0.2,
+      "s3": 0.2,
+      "s4": 40.1,
+      "s5": 0.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC06-P4",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "tot": 81.6
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC06-P5",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "tot": 84.6
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC06-P6",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "tot": 83.5
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    }
+   ],
+   "note": "",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "status_since": "2026-12-09",
+   "previous_status": "STILL_WRONG"
+  },
+  {
+   "id": "DHS-RC07",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 4,
+    "n_fixed": 0,
+    "n_wrong": 4,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "probes": [
+    {
+     "id": "DHS-RC07-P1",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "n": 2.0,
+      "mn": 96.4,
+      "mx": 99.5
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC07-P2",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "n": 2.0,
+      "mn": 27.2,
+      "mx": 33.9
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC07-P3",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "n": 2.0,
+      "mn": 14152.0,
+      "mx": 16243.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC07-P4",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "n": 2.0,
+      "mn": 50.2,
+      "mx": 78.9
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    }
+   ],
+   "note": "",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "status_since": "2026-12-09",
+   "previous_status": "STILL_WRONG"
+  },
+  {
+   "id": "DHS-RC08",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 6,
+    "n_fixed": 0,
+    "n_wrong": 6,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "probes": [
+    {
+     "id": "DHS-RC08-P1",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "mx": 159.1
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC08-P2",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "mx": 110.3
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC08-P3",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "mx": 119.1
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC08-P4",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "mx": 100.9
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC08-P5",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "mx": 129.3
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC08-P6",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "mx": 137.6
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    }
+   ],
+   "note": "",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "status_since": "2026-12-09",
+   "previous_status": "STILL_WRONG"
+  },
+  {
+   "id": "DHS-RC09",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 5,
+    "n_fixed": 0,
+    "n_wrong": 5,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "probes": [
+    {
+     "id": "DHS-RC09-P1",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "any": 57.8,
+      "ncu": 41.9
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC09-P2",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "any": 77.0,
+      "ncu": 22.7
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC09-P3",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "any": 56.8,
+      "ncu": 42.9
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC09-P4",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "any": 51.2,
+      "ncu": 48.4
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC09-P5",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "any": 77.8,
+      "ncu": 21.9
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    }
+   ],
+   "note": "",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "status_since": "2026-12-09",
+   "previous_status": "STILL_WRONG"
+  },
+  {
+   "id": "DHS-RC10",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 6,
+    "n_fixed": 0,
+    "n_wrong": 6,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "probes": [
+    {
+     "id": "DHS-RC10-P1",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "ori": 13.8,
+      "ort": 13.8,
+      "inc": 15.2
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC10-P2",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "ori": 14.3,
+      "ort": 14.3,
+      "inc": 14.7
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC10-P3",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "tot": 148.2
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC10-P4",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "tot": 156.2
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC10-P5",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "nt": 10503.0,
+      "n1": 1280.0,
+      "n2": 508.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC10-P6",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "nt": 10503.0,
+      "n1": 1280.0,
+      "n2": 508.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    }
+   ],
+   "note": "",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "status_since": "2026-12-09",
+   "previous_status": "STILL_WRONG"
+  },
+  {
+   "id": "DHS-RC11",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 5,
+    "n_fixed": 0,
+    "n_wrong": 5,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "probes": [
+    {
+     "id": "DHS-RC11-P1",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "v": -99.519
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC11-P2",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "v": -8.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC11-P3",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "v": -53.56
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC11-P4",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "v": -36.748
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "DHS-RC11-P5",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "v": -63.269
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    }
+   ],
+   "note": "",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "status_since": "2026-12-09",
+   "previous_status": "STILL_WRONG"
+  },
+  {
+   "id": "WDI-RC01",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 6,
+    "n_fixed": 0,
+    "n_wrong": 6,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "probes": [
+    {
+     "id": "WDI-RC01-P1",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "v": -53.7400145243283
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC01-P2",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "v": -3.34928229665072
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC01-P3",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "tot": 213.9462365591398
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC01-P4",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "v": -6677490000.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC01-P5",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "v": -1622090000.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC01-P6",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "v": -0.402234636871508
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    }
+   ],
+   "note": "",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "status_since": "2026-12-09",
+   "previous_status": "STILL_WRONG"
+  },
+  {
+   "id": "WDI-RC02",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 5,
+    "n_fixed": 0,
+    "n_wrong": 5,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "probes": [
+    {
+     "id": "WDI-RC02-P1",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "v": 77.8068965517241
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC02-P2",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "v": 37.5796178343949
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC02-P3",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "v": 3.18640467339352
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC02-P4",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "v": 8.02135231316726
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC02-P5",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "v": 11.3566814008841
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    }
+   ],
+   "note": "",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "status_since": "2026-12-09",
+   "previous_status": "STILL_WRONG"
+  },
+  {
+   "id": "WDI-RC03",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 5,
+    "n_fixed": 0,
+    "n_wrong": 5,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "probes": [
+    {
+     "id": "WDI-RC03-P1",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "t": 623872.0,
+      "gc": 522021.0,
+      "vo": 114532.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC03-P2",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "t": 60799.0,
+      "gc": 60482.0,
+      "vo": 1815.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC03-P3",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "t": 1462.0,
+      "gc": 1710.0,
+      "vo": 513.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC03-P4",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "t": 292184.0,
+      "gc": 292705.0,
+      "vo": 109.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC03-P5",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "t": 94957.0,
+      "gc": 89302.0,
+      "vo": 6364.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    }
+   ],
+   "note": "",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "status_since": "2026-12-09",
+   "previous_status": "STILL_WRONG"
+  },
+  {
+   "id": "WDI-RC04",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 6,
+    "n_fixed": 0,
+    "n_wrong": 6,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "probes": [
+    {
+     "id": "WDI-RC04-P1",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "pc": 22299.6261290665,
+      "gni": 1916734623012.46,
+      "pop": 77858685.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC04-P2",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "pc": 3345.92789111467,
+      "gni": 314867982058.679,
+      "pop": 61184983.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC04-P3",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "pc": 22387.4593989271,
+      "gni": 69043105555.7033,
+      "pop": 2961300.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC04-P4",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "pc": 37527.8707390179,
+      "gni": 210224774412.652,
+      "pop": 5206180.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC04-P5",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "pc": 82159.1098179869,
+      "gni": 95501919968224.1,
+      "pop": 1154676322.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC04-P6",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "pc": 14056.3471882643,
+      "gni": 531722927461.489,
+      "pop": 37191330.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    }
+   ],
+   "note": "",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "status_since": "2026-12-09",
+   "previous_status": "STILL_WRONG"
+  },
+  {
+   "id": "WDI-RC05",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 6,
+    "n_fixed": 0,
+    "n_wrong": 6,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "probes": [
+    {
+     "id": "WDI-RC05-P1",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "agg": 1792580.7,
+      "msum": 1927758.3,
+      "nrep": 22.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC05-P2",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "agg": 527086.0,
+      "msum": 630832.0,
+      "nrep": 25.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC05-P3",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "agg": 23891189.0,
+      "msum": 26973649.0,
+      "nrep": 15.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC05-P4",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "agg": 0.0,
+      "msum": 1206.99999388307,
+      "nrep": 1.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC05-P5",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "agg": 111318.0,
+      "msum": 122144.0,
+      "nrep": 59.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC05-P6",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "agg": 82205.4,
+      "msum": 83037.40000000001,
+      "nrep": 17.0
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    }
+   ],
+   "note": "",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "status_since": "2026-12-09",
+   "previous_status": "STILL_WRONG"
+  },
+  {
+   "id": "WDI-RC06",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 5,
+    "n_fixed": 0,
+    "n_wrong": 5,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "probes": [
+    {
+     "id": "WDI-RC06-P1",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "t": 93.28593,
+      "m": 91.81259,
+      "f": 93.08856
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC06-P2",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "t": 55.041,
+      "m": 40.839,
+      "f": 14.202
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC06-P3",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "v": 0.978219519552164
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC06-P4",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "v": 117.553191489362
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC06-P5",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "v": 54.4721831859139
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    }
+   ],
+   "note": "",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "status_since": "2026-12-09",
+   "previous_status": "STILL_WRONG"
+  },
+  {
+   "id": "WDI-RC07",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 6,
+    "n_fixed": 0,
+    "n_wrong": 6,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "probes": [
+    {
+     "id": "WDI-RC07-P1",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "t": 5.062,
+      "m": 2.995,
+      "f": 2.75
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC07-P2",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "t": 3.4,
+      "m": 4.97,
+      "f": 6.475
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC07-P3",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "t": 23.267,
+      "m": 23.967,
+      "f": 23.457
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC07-P4",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "t": 3.30468010902405,
+      "m": 4.30258989334106,
+      "f": 5.31339979171753
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC07-P5",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "oop": 72.33946991,
+      "pvt": 72.10481262
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC07-P6",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "v": 164.673913
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    }
+   ],
+   "note": "",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "status_since": "2026-12-09",
+   "previous_status": "STILL_WRONG"
+  },
+  {
+   "id": "WDI-RC08",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 4,
+    "n_fixed": 0,
+    "n_wrong": 4,
+    "n_withdrawn": 0,
+    "n_error": 0
+   },
+   "probes": [
+    {
+     "id": "WDI-RC08-P1",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "ag": 521.9285082,
+      "dm": 69.90087686,
+      "ind": 8.69880847
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC08-P2",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "ag": 533.2062658,
+      "dm": 70.23606049,
+      "ind": 8.886771097
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC08-P3",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "y0": 2.2042644,
+      "y1": 0.367866474
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    },
+    {
+     "id": "WDI-RC08-P4",
+     "status": "STILL_WRONG",
+     "note": "",
+     "values": {
+      "y0": 2.2042644,
+      "y1": 0.360085791
+     },
+     "diffs_vs_published": [],
+     "diffs_vs_previous": [],
+     "previous_status": "STILL_WRONG",
+     "first_fixed_on": null,
+     "status_since": "2026-12-09"
+    }
+   ],
+   "note": "",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "status_since": "2026-12-09",
+   "previous_status": "STILL_WRONG"
+  },
+  {
+   "id": "DM-METFORMIN",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 79,
+    "n_fixed": 0,
+    "n_wrong": 79,
+    "n_withdrawn": 0,
+    "n_error": 0,
+    "label_counts": {
+     "STILL_STALE": 79
+    },
+    "label_counts_by_role": {
+     "original": {
+      "STILL_STALE": 10
+     },
+     "repackager": {
+      "STILL_STALE": 69
+     }
+    }
+   },
+   "labels": [
+    {
+     "setid": "a3878e6a-abb9-4994-8d5a-ea4dc2e85226",
+     "labeler": "Actavis Elizabeth LLC",
+     "role": "original",
+     "status": "STILL_STALE",
+     "version_at_finding": "1",
+     "current_version": "1"
+    },
+    {
+     "setid": "2d98aea3-35ba-447a-b88f-a5a20b612b2f",
+     "labeler": "Ascend Laboratories, LLC",
+     "role": "original",
+     "status": "STILL_STALE",
+     "version_at_finding": "1",
+     "current_version": "1"
+    },
+    {
+     "setid": "542c7f49-abdc-4937-bca2-f51c553c5286",
+     "labeler": "CARACO PHARMACEUTICAL LABORATORIES, LTD.",
+     "role": "original",
+     "status": "STILL_STALE",
+     "version_at_finding": "2",
+     "current_version": "2"
+    },
+    {
+     "setid": "08acf5ac-bd95-46db-b183-efb3203bf6a4",
+     "labeler": "Cadila Healthcare Limited",
+     "role": "original",
+     "status": "STILL_STALE",
+     "version_at_finding": "3",
+     "current_version": "3"
+    },
+    {
+     "setid": "468af59b-81e9-4876-9903-eacaecd28b3b",
+     "labeler": "Dr. Reddy's Laboratories Limited",
+     "role": "original",
+     "status": "STILL_STALE",
+     "version_at_finding": "2",
+     "current_version": "2"
+    },
+    {
+     "setid": "158b9adb-744f-41fd-a12d-52d5156961a3",
+     "labeler": "New Horizon Rx Group, LLC",
+     "role": "original",
+     "status": "STILL_STALE",
+     "version_at_finding": "3",
+     "current_version": "3"
+    },
+    {
+     "setid": "99eb1a81-8472-4cfb-bad8-739636ab5bec",
+     "labeler": "Provident Pharmaceutical, Inc",
+     "role": "original",
+     "status": "STILL_STALE",
+     "version_at_finding": "1",
+     "current_version": "1"
+    },
+    {
+     "setid": "5c2581e3-2b30-4da5-8bed-228173ca20d2",
+     "labeler": "PuraCap Laboratories LLC dba Blu Pharmaceuticals",
+     "role": "original",
+     "status": "STILL_STALE",
+     "version_at_finding": "4",
+     "current_version": "4"
+    },
+    {
+     "setid": "a757f9f8-a925-4e47-9b83-131cccf8e470",
+     "labeler": "Watson Laboratories, Inc.",
+     "role": "original",
+     "status": "STILL_STALE",
+     "version_at_finding": "1",
+     "current_version": "1"
+    },
+    {
+     "setid": "ed03e4ec-311e-4a63-b7fa-cb4258b4b5fb",
+     "labeler": "Zydus Pharmaceuticals (USA) Inc.",
+     "role": "original",
+     "status": "STILL_STALE",
+     "version_at_finding": "4",
+     "current_version": "4"
+    },
+    {
+     "setid": "21cbb326-9dee-40ec-ac25-0dad79e3302b",
+     "labeler": "A-S Medication Solutions",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "16",
+     "current_version": "16"
+    },
+    {
+     "setid": "397c2bf4-35be-4e75-b5a6-426e3fa09548",
+     "labeler": "A-S Medication Solutions",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "4",
+     "current_version": "4"
+    },
+    {
+     "setid": "d43ccbc3-eb0b-400e-a6fa-31202dec3a71",
+     "labeler": "A-S Medication Solutions",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "7",
+     "current_version": "7"
+    },
+    {
+     "setid": "74f18a3e-0f5c-4172-b499-14f229b431c4",
+     "labeler": "A-S Medication Solutions",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "5",
+     "current_version": "5"
+    },
+    {
+     "setid": "4e345b8c-57ab-4f09-9cbe-1d255e9354ba",
+     "labeler": "A-S Medication Solutions",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "13",
+     "current_version": "13"
+    },
+    {
+     "setid": "c37b511c-1e33-4941-bd12-df0447a50ca9",
+     "labeler": "A-S Medication Solutions",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "18",
+     "current_version": "18"
+    },
+    {
+     "setid": "4ba2a76f-6665-4012-84e4-f2849a0246ac",
+     "labeler": "A-S Medication Solutions",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "1",
+     "current_version": "1"
+    },
+    {
+     "setid": "21b76183-af30-e06f-e063-6394a90a9653",
+     "labeler": "Advanced Rx of Tennessee, LLC",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "2",
+     "current_version": "2"
+    },
+    {
+     "setid": "5056dc66-b0c1-47a1-acf6-5b0e1a7fb556",
+     "labeler": "Aidarex Pharmaceuticals LLC",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "1",
+     "current_version": "1"
+    },
+    {
+     "setid": "eff199f8-d5b2-430c-8fa6-58be231fa18b",
+     "labeler": "Aidarex Pharmaceuticals LLC",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "1",
+     "current_version": "1"
+    },
+    {
+     "setid": "273d86b0-9d30-48c9-8918-c5e1ececa951",
+     "labeler": "Aphena Pharma Solutions - Tennessee, LLC",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "6",
+     "current_version": "6"
+    },
+    {
+     "setid": "4c91a980-1fef-4cc5-a6a6-fd7f4a6223cf",
+     "labeler": "Aphena Pharma Solutions - Tennessee, LLC",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "2",
+     "current_version": "2"
+    },
+    {
+     "setid": "789e5537-5b4a-40f3-bd4f-5270432dc169",
+     "labeler": "Aphena Pharma Solutions - Tennessee, LLC",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "2",
+     "current_version": "2"
+    },
+    {
+     "setid": "91db19e1-653c-46cd-a078-d22399f60e91",
+     "labeler": "Aphena Pharma Solutions - Tennessee, LLC",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "1",
+     "current_version": "1"
+    },
+    {
+     "setid": "f0eacf51-58ca-41d8-9f43-30b335fe1431",
+     "labeler": "Aphena Pharma Solutions - Tennessee, LLC",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "2",
+     "current_version": "2"
+    },
+    {
+     "setid": "4661d307-78b2-2f5b-e054-00144ff88e88",
+     "labeler": "Apotheca Inc.",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "2",
+     "current_version": "2"
+    },
+    {
+     "setid": "398c563d-2286-4d11-9004-73fc57230b0c",
+     "labeler": "Blenheim Pharmacal Inc.",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "3",
+     "current_version": "3"
+    },
+    {
+     "setid": "0f689cd8-f595-4c7a-ab0d-d8bdaeeed21d",
+     "labeler": "Blenheim Pharmacal, Inc.",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "1",
+     "current_version": "1"
+    },
+    {
+     "setid": "0e3ad0ba-2114-498a-8849-911bbfe9173a",
+     "labeler": "Blenheim Pharmacal, Inc.",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "1",
+     "current_version": "1"
+    },
+    {
+     "setid": "32ebd0fc-1491-451f-9258-61b315c0f499",
+     "labeler": "Blenheim Pharmacal, Inc.",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "1",
+     "current_version": "1"
+    },
+    {
+     "setid": "112e1e53-1cec-0f7e-e054-00144ff8d46c",
+     "labeler": "Blenheim Pharmacal, Inc.",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "1",
+     "current_version": "1"
+    },
+    {
+     "setid": "f619faa6-4128-4bd9-a7f1-dace0d1f2f04",
+     "labeler": "Blenheim Pharmacal, Inc.",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "1",
+     "current_version": "1"
+    },
+    {
+     "setid": "1d11c75b-0119-4e1c-9748-83feb2ebe3f2",
+     "labeler": "Blenheim Pharmacal, Inc.",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "1",
+     "current_version": "1"
+    },
+    {
+     "setid": "4bdd2faa-2125-4139-b958-196393e31b7e",
+     "labeler": "Bryant Ranch Prepack",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "2",
+     "current_version": "2"
+    },
+    {
+     "setid": "1f8833f9-1232-4aa7-a0d4-04a9f87dc2f0",
+     "labeler": "Bryant Ranch Prepack",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "100",
+     "current_version": "100"
+    },
+    {
+     "setid": "affda99e-5aa7-4d78-971f-41d9a151b5c5",
+     "labeler": "Cambridge Therapeutics Technologies, LLC",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "1",
+     "current_version": "1"
+    },
+    {
+     "setid": "9c333ae3-a4df-483b-9103-762134add15e",
+     "labeler": "Cambridge Therapeutics Technologies, LLC",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "1",
+     "current_version": "1"
+    },
+    {
+     "setid": "f173cd28-3330-4361-9de8-55172051c058",
+     "labeler": "Carilion Materials Management",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "5",
+     "current_version": "5"
+    },
+    {
+     "setid": "29d05ca3-0ca0-4019-9b6c-6ecb86f903f6",
+     "labeler": "Contract Pharmacy Services-PA",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "2",
+     "current_version": "2"
+    },
+    {
+     "setid": "2c6eb3db-d27e-4b25-b5f3-2a4473dae97f",
+     "labeler": "DIRECT RX",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "3",
+     "current_version": "3"
+    },
+    {
+     "setid": "281e6da6-21e0-61eb-e054-00144ff8d46c",
+     "labeler": "Direct Rx",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "9",
+     "current_version": "9"
+    },
+    {
+     "setid": "1c565afb-dfea-4eff-8bbe-8561d1d03545",
+     "labeler": "Direct Rx",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "2",
+     "current_version": "2"
+    },
+    {
+     "setid": "2f9c68d0-6fb7-4940-8e4e-f16c413e5b0c",
+     "labeler": "Liberty Pharmaceuticals, Inc.",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "1",
+     "current_version": "1"
+    },
+    {
+     "setid": "3cfc5665-ec57-475b-a942-8bc9197b88f0",
+     "labeler": "Life Line Home Care Services, Inc.",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "1",
+     "current_version": "1"
+    },
+    {
+     "setid": "416a6446-81cc-43af-8d9c-788c91a2a1d3",
+     "labeler": "Med-Health Pharma, LLC",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "5",
+     "current_version": "5"
+    },
+    {
+     "setid": "5fb922d2-e71b-4f67-847e-92d820ebc3d6",
+     "labeler": "MedVantx, Inc.",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "1",
+     "current_version": "1"
+    },
+    {
+     "setid": "13b1e35f-d047-8ddc-e063-6394a90a24dd",
+     "labeler": "Northwind Health Company, LLC",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "3",
+     "current_version": "3"
+    },
+    {
+     "setid": "242256af-c587-060a-e063-6294a90a68cc",
+     "labeler": "NuCare Pharmaceuticals, Inc.",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "1",
+     "current_version": "1"
+    },
+    {
+     "setid": "0b3d7c79-9a5a-a82e-e063-6394a90a3caa",
+     "labeler": "NuCare Pharmaceuticals,Inc.",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "4",
+     "current_version": "4"
+    },
+    {
+     "setid": "235680e6-1c3e-45b8-902e-866583f1aef3",
+     "labeler": "PD-Rx Pharmaceuticals, Inc.",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "15",
+     "current_version": "15"
+    },
+    {
+     "setid": "fb890205-5d43-41eb-97b2-fb0dcdd3a950",
+     "labeler": "PD-Rx Pharmaceuticals, Inc.",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "15",
+     "current_version": "15"
+    },
+    {
+     "setid": "c8e50300-1838-4c51-8d9d-ebbaaf0f3991",
+     "labeler": "PD-Rx Pharmaceuticals, Inc.",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "4",
+     "current_version": "4"
+    },
+    {
+     "setid": "c80870d1-b42f-4478-9844-7eebf99d43a3",
+     "labeler": "Physicians Total Care, Inc.",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "4",
+     "current_version": "4"
+    },
+    {
+     "setid": "1b9b6db9-1bac-4252-a03c-18dc0271f05f",
+     "labeler": "Proficient Rx LP",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "4",
+     "current_version": "4"
+    },
+    {
+     "setid": "53361a39-cb69-483b-a4be-3a4753bf1ba6",
+     "labeler": "Proficient Rx LP",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "2",
+     "current_version": "2"
+    },
+    {
+     "setid": "d2c927eb-12bf-4c7d-9ef5-0036b2dd8c29",
+     "labeler": "Proficient Rx LP",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "4",
+     "current_version": "4"
+    },
+    {
+     "setid": "06ade2e1-5981-4e3d-b7e9-7ff083eb4551",
+     "labeler": "QPharma, Inc.",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "8",
+     "current_version": "8"
+    },
+    {
+     "setid": "ded33248-44ef-45f6-a461-24b35772a1b2",
+     "labeler": "REMEDYREPACK INC.",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "2",
+     "current_version": "2"
+    },
+    {
+     "setid": "b79ea951-a13c-4d0c-a60d-9e94694fae78",
+     "labeler": "RPK Pharmaceuticals, Inc.",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "1",
+     "current_version": "1"
+    },
+    {
+     "setid": "408b6026-a94a-4723-b5e4-4a309e3f735f",
+     "labeler": "RPK Pharmaceuticals, Inc.",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "1",
+     "current_version": "1"
+    },
+    {
+     "setid": "2a511607-04db-42d4-aa3c-8fa10e5ca050",
+     "labeler": "RPK Pharmaceuticals, Inc.",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "4",
+     "current_version": "4"
+    },
+    {
+     "setid": "9411b1e8-6715-4d62-9861-ccc052f65c8e",
+     "labeler": "ReadyMeds",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "8",
+     "current_version": "8"
+    },
+    {
+     "setid": "f19ad89c-8dbe-4806-8068-f63aa895488d",
+     "labeler": "ReadyMeds",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "6",
+     "current_version": "6"
+    },
+    {
+     "setid": "495738b9-2511-446b-833c-164c0119035b",
+     "labeler": "Rebel Distributors Corp.",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "1",
+     "current_version": "1"
+    },
+    {
+     "setid": "415c945b-6c6e-2a55-e054-00144ff8d46c",
+     "labeler": "RedPharm Drug, Inc.",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "4",
+     "current_version": "4"
+    },
+    {
+     "setid": "6a9db5bf-5315-3418-e053-2a91aa0ad15f",
+     "labeler": "RedPharm Drug, Inc.",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "6",
+     "current_version": "6"
+    },
+    {
+     "setid": "41715402-1b25-73d1-e054-00144ff8d46c",
+     "labeler": "RedPharm Drug, Inc.",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "4",
+     "current_version": "4"
+    },
+    {
+     "setid": "40e35fa9-9cfe-04f1-e054-00144ff8d46c",
+     "labeler": "RedPharm Drug, Inc.",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "1",
+     "current_version": "1"
+    },
+    {
+     "setid": "cce3253c-0d18-4c77-8b5c-79bafd5f9ed8",
+     "labeler": "STAT Rx USA LLC",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "2",
+     "current_version": "2"
+    },
+    {
+     "setid": "23c9cd9e-7beb-417c-b96e-53134e2ee9db",
+     "labeler": "State of Florida DOH Central Pharmacy",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "1",
+     "current_version": "1"
+    },
+    {
+     "setid": "57066c55-7841-4b0b-a2a6-15c14e6e5955",
+     "labeler": "State of Florida DOH Central Pharmacy",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "2",
+     "current_version": "2"
+    },
+    {
+     "setid": "e07a01a8-55d2-4120-b74c-43d7a1eb29fa",
+     "labeler": "State of Florida DOH Central Pharmacy",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "1",
+     "current_version": "1"
+    },
+    {
+     "setid": "a488f7cb-10b4-43e2-a468-e032c5ca0de1",
+     "labeler": "State of Florida DOH Central Pharmacy",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "4",
+     "current_version": "4"
+    },
+    {
+     "setid": "f0a43cae-0f19-4a60-8a82-895cc4ea0001",
+     "labeler": "State of Florida DOH Central Pharmacy",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "2",
+     "current_version": "2"
+    },
+    {
+     "setid": "5742fd25-09c5-4264-99c1-249ab823d3cd",
+     "labeler": "State of Florida DOH Central Pharmacy",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "1",
+     "current_version": "1"
+    },
+    {
+     "setid": "64c0def1-d119-4027-ba12-d320a76684c7",
+     "labeler": "TYA Pharmaceuticals",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "2",
+     "current_version": "2"
+    },
+    {
+     "setid": "73d916c3-87c9-46c1-9f40-e6d8f34c5447",
+     "labeler": "TYA Pharmaceuticals",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "2",
+     "current_version": "2"
+    },
+    {
+     "setid": "552df462-6dcb-e6f2-e063-6294a90aacfe",
+     "labeler": "Unit Dose Solutions, Inc.",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "1",
+     "current_version": "1"
+    },
+    {
+     "setid": "5538e9df-0983-9281-e063-6394a90a9249",
+     "labeler": "Unit Dose Solutions, Inc.",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "2",
+     "current_version": "2"
+    }
+   ],
+   "note": "",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "status_since": "2026-12-09",
+   "previous_status": "STILL_WRONG"
+  },
+  {
+   "id": "DM-FAMOTIDINE",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 27,
+    "n_fixed": 0,
+    "n_wrong": 27,
+    "n_withdrawn": 0,
+    "n_error": 0,
+    "label_counts": {
+     "STILL_STALE": 27
+    },
+    "label_counts_by_role": {
+     "original": {
+      "STILL_STALE": 2
+     },
+     "repackager": {
+      "STILL_STALE": 25
+     }
+    }
+   },
+   "labels": [
+    {
+     "setid": "199c7249-4ffa-4889-a53a-ffd58653914f",
+     "labeler": "Wockhardt Limited",
+     "role": "original",
+     "status": "STILL_STALE",
+     "version_at_finding": "2",
+     "current_version": "2"
+    },
+    {
+     "setid": "7c0f3fa5-0a44-4a98-bc43-8bff8e95c462",
+     "labeler": "Alembic Pharmaceuticals Limited",
+     "role": "original",
+     "status": "STILL_STALE",
+     "version_at_finding": "4",
+     "current_version": "4"
+    },
+    {
+     "setid": "277050eb-3e7e-1919-e054-00144ff88e88",
+     "labeler": "Apotheca Inc.",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "8",
+     "current_version": "8"
+    },
+    {
+     "setid": "599f4348-122c-adc9-e053-2a91aa0acd21",
+     "labeler": "Contract Pharmacy Services-PA",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "2",
+     "current_version": "2"
+    },
+    {
+     "setid": "7dc845a4-d0dd-41c5-e053-2a91aa0ae5b3",
+     "labeler": "Medsource Pharmaceuticals",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "3",
+     "current_version": "3"
+    },
+    {
+     "setid": "f1fc14d1-e11d-4fe6-996f-a775ec675bb2",
+     "labeler": "Physicians Total Care, Inc.",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "3",
+     "current_version": "3"
+    },
+    {
+     "setid": "fdd7eaf7-7935-425a-9280-609ec77ffe15",
+     "labeler": "Carilion Materials Management",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "2",
+     "current_version": "2"
+    },
+    {
+     "setid": "9bbb621a-3357-4859-ab91-1331e97ab1e3",
+     "labeler": "STAT Rx USA LLC",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "1",
+     "current_version": "1"
+    },
+    {
+     "setid": "6d9d43c7-6680-4d5a-bc91-b7510f2f8b6a",
+     "labeler": "Aidarex Pharmaceuticals LLC",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "1",
+     "current_version": "1"
+    },
+    {
+     "setid": "ac59de71-1637-42ef-a028-339e43ea3edd",
+     "labeler": "Carilion Materials Management",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "2",
+     "current_version": "2"
+    },
+    {
+     "setid": "197b9e4b-b279-4a6a-acd5-2e92aa3581f7",
+     "labeler": "Dispensing Solutions, Inc.",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "2",
+     "current_version": "2"
+    },
+    {
+     "setid": "e98b465b-62a0-4aef-86e8-54bf5b2e054c",
+     "labeler": "Aidarex Pharmaceuticals LLC",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "1",
+     "current_version": "1"
+    },
+    {
+     "setid": "1221646b-ea71-1ce9-e054-00144ff8d46c",
+     "labeler": "Blenheim Pharmacal, Inc.",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "1",
+     "current_version": "1"
+    },
+    {
+     "setid": "f55c8069-bfc1-4e37-b359-d3d1b10804ae",
+     "labeler": "Unit Dose Services",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "4",
+     "current_version": "4"
+    },
+    {
+     "setid": "d7650e7f-f95b-4cc1-9e96-28c676112c1b",
+     "labeler": "A-S Medication Solutions",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "4",
+     "current_version": "4"
+    },
+    {
+     "setid": "b85f7b42-3012-4cbb-a805-74ea665636e6",
+     "labeler": "Lake Erie Medical DBA Quality Care Products LLC",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "1111777777",
+     "current_version": "1111777777"
+    },
+    {
+     "setid": "18959b62-4c58-40cd-837f-ff263e1ce8e1",
+     "labeler": "Direct Rx",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "4",
+     "current_version": "4"
+    },
+    {
+     "setid": "c84b0ba3-1ba8-4da9-b5b8-186e01cda999",
+     "labeler": "Proficient Rx LP",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "4",
+     "current_version": "4"
+    },
+    {
+     "setid": "60cd0973-f74e-2b70-e053-2a91aa0a4361",
+     "labeler": "NuCare Pharmaceuticals,Inc.",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "5",
+     "current_version": "5"
+    },
+    {
+     "setid": "4e0291a4-1643-4660-e054-00144ff8d46c",
+     "labeler": "RedPharm Drug, Inc.",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "10",
+     "current_version": "10"
+    },
+    {
+     "setid": "6632e0c2-5b32-0e4f-e053-2991aa0a34d3",
+     "labeler": "Apace Packaging, LLC",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "2",
+     "current_version": "2"
+    },
+    {
+     "setid": "1fa09253-1c3e-4378-bb3e-c732f92c3ae9",
+     "labeler": "Unit Dose Services",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "2",
+     "current_version": "2"
+    },
+    {
+     "setid": "92048836-e692-4ce1-93f4-88b00acabcde",
+     "labeler": "Proficient Rx LP",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "3",
+     "current_version": "3"
+    },
+    {
+     "setid": "9baf2596-b771-4bae-a03c-d3af6716821d",
+     "labeler": "Proficient Rx LP",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "6",
+     "current_version": "6"
+    },
+    {
+     "setid": "50597369-cb08-5a5b-e054-00144ff88e88",
+     "labeler": "RedPharm Drug, Inc.",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "5",
+     "current_version": "5"
+    },
+    {
+     "setid": "4b820924-24ad-4a2f-e054-00144ff88e88",
+     "labeler": "NuCare Pharmaceuticals, Inc.",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "5",
+     "current_version": "5"
+    },
+    {
+     "setid": "505d3c4c-5567-72cc-e054-00144ff88e88",
+     "labeler": "NuCare Pharmaceutical, Inc.",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "7",
+     "current_version": "7"
+    }
+   ],
+   "note": "",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "status_since": "2026-12-09",
+   "previous_status": "STILL_WRONG"
+  },
+  {
+   "id": "DM-ALLOPURINOL",
+   "rollup": {
+    "status": "STILL_WRONG",
+    "n_probes": 56,
+    "n_fixed": 0,
+    "n_wrong": 56,
+    "n_withdrawn": 0,
+    "n_error": 0,
+    "label_counts": {
+     "STILL_STALE": 56
+    },
+    "label_counts_by_role": {
+     "original": {
+      "STILL_STALE": 2
+     },
+     "repackager": {
+      "STILL_STALE": 54
+     }
+    }
+   },
+   "labels": [
+    {
+     "setid": "342832b5-1a32-4bea-bc49-ab0fd152154e",
+     "labeler": "Prometheus Laboratories Inc.",
+     "role": "original",
+     "status": "STILL_STALE",
+     "version_at_finding": "2",
+     "current_version": "2"
+    },
+    {
+     "setid": "41b98a30-befb-42af-b7c9-a9d5efe451e1",
+     "labeler": "Arise Pharamaceuticals LLC",
+     "role": "original",
+     "status": "STILL_STALE",
+     "version_at_finding": "1",
+     "current_version": "1"
+    },
+    {
+     "setid": "c87fceaa-0e56-4042-95a2-08e7c0d6bc47",
+     "labeler": "Rebel Distributors Corp.",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "1",
+     "current_version": "1"
+    },
+    {
+     "setid": "da5833e4-1a6a-4978-bc9e-3045f774922a",
+     "labeler": "State of Florida DOH Central Pharmacy",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "1",
+     "current_version": "1"
+    },
+    {
+     "setid": "e1f42971-8169-4053-9857-585cef2ba7b0",
+     "labeler": "Physicians Total Care, Inc.",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "2",
+     "current_version": "2"
+    },
+    {
+     "setid": "8afe0c86-00c5-452f-b7b4-7ae81b7da131",
+     "labeler": "STAT Rx USA LLC",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "1",
+     "current_version": "1"
+    },
+    {
+     "setid": "548f6fbb-155f-45ff-ab44-0a70adad4424",
+     "labeler": "Aphena Pharma Solutions - Tennessee, Inc.",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "2",
+     "current_version": "2"
+    },
+    {
+     "setid": "a0c9fff0-f0ba-4bfe-ac88-afbfe31fcf68",
+     "labeler": "Aidarex Pharmaceuticals LLC",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "1",
+     "current_version": "1"
+    },
+    {
+     "setid": "b9e592ce-942f-4943-a802-bca1c679999f",
+     "labeler": "State of Florida DOH Central Pharmacy",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "2",
+     "current_version": "2"
+    },
+    {
+     "setid": "147e8c8b-4883-1e43-e054-00144ff8d46c",
+     "labeler": "Blenheim Pharmacal, Inc.",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "1",
+     "current_version": "1"
+    },
+    {
+     "setid": "4aaacdca-60d6-4757-a1b1-3bee82b035f8",
+     "labeler": "Blenheim Pharmacal, Inc.",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "3",
+     "current_version": "3"
+    },
+    {
+     "setid": "ae821c68-626a-474c-b81d-ce75d9795b3c",
+     "labeler": "Aphena Pharma Solutions - Tennessee, LLC",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "1",
+     "current_version": "1"
+    },
+    {
+     "setid": "c9a01871-bbf8-4b31-9b9b-9fa8c0997b29",
+     "labeler": "Aidarex Pharmaceuticals LLC",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "1",
+     "current_version": "1"
+    },
+    {
+     "setid": "57fa94ed-b29c-456a-e053-2a91aa0af484",
+     "labeler": "Contract Pharmacy Services-PA",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "1",
+     "current_version": "1"
+    },
+    {
+     "setid": "57fa94ed-b29e-456a-e053-2a91aa0af484",
+     "labeler": "Contract Pharmacy Services-PA",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "1",
+     "current_version": "1"
+    },
+    {
+     "setid": "aea483a7-4ce7-4fe5-936c-fd876b4fa3a8",
+     "labeler": "Aphena Pharma Solutions - Tennessee, LLC",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "3",
+     "current_version": "3"
+    },
+    {
+     "setid": "5e218569-5516-fe64-e053-2991aa0a36c5",
+     "labeler": "H. J. Harkins Company Inc",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "1",
+     "current_version": "1"
+    },
+    {
+     "setid": "3f5905f1-243e-4880-ad1c-d34064f17356",
+     "labeler": "Aphena Pharma Solutions - Tennessee, LLC",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "2",
+     "current_version": "2"
+    },
+    {
+     "setid": "89b347b4-8841-4448-a207-9433833250af",
+     "labeler": "Aphena Pharma Solutions - Tennessee, LLC",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "6",
+     "current_version": "6"
+    },
+    {
+     "setid": "bb8f09b6-c9f5-4deb-81e1-8d743e622126",
+     "labeler": "Aphena Pharma Solutions - Tennessee, LLC",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "1",
+     "current_version": "1"
+    },
+    {
+     "setid": "bfd3bd12-ebe7-486c-8338-824b05fff1b1",
+     "labeler": "A-S Medication Solutions",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "3",
+     "current_version": "3"
+    },
+    {
+     "setid": "eeb51b29-5b46-495d-9c86-8afd710404bc",
+     "labeler": "Aphena Pharma Solutions - Tennessee, LLC",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "3",
+     "current_version": "3"
+    },
+    {
+     "setid": "8ee81306-2994-643f-e053-2a95a90a2e29",
+     "labeler": "Direct_Rx",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "2",
+     "current_version": "2"
+    },
+    {
+     "setid": "632baede-6ade-450e-afa3-50a6cf1f9c91",
+     "labeler": "A-S Medication Solutions",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "10",
+     "current_version": "10"
+    },
+    {
+     "setid": "d94f6643-621f-45ed-b2dc-26f84c5626ae",
+     "labeler": "Proficient Rx LP",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "4",
+     "current_version": "4"
+    },
+    {
+     "setid": "3f14a94b-0c6e-1fec-e054-00144ff8d46c",
+     "labeler": "NuCare Pharmaceuticals, Inc.",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "4",
+     "current_version": "4"
+    },
+    {
+     "setid": "67604124-399e-7baf-e053-2a91aa0a8ee8",
+     "labeler": "DIRECT RX",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "3",
+     "current_version": "3"
+    },
+    {
+     "setid": "0c4431bc-e514-4e89-9495-025a24f399d0",
+     "labeler": "Preferred Pharmaceuticals, Inc.",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "2",
+     "current_version": "2"
+    },
+    {
+     "setid": "d30429f1-48d6-421c-8a7e-1fad97499fa5",
+     "labeler": "A-S Medication Solutions",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "5",
+     "current_version": "5"
+    },
+    {
+     "setid": "bfdf2d34-e988-8543-e053-2a95a90a795d",
+     "labeler": "NuCare Pharmaceuticals,Inc.",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "1",
+     "current_version": "1"
+    },
+    {
+     "setid": "3dc4980c-8062-4239-a860-63888cabee46",
+     "labeler": "Aphena Pharma Solutions - Tennessee, LLC",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "3",
+     "current_version": "3"
+    },
+    {
+     "setid": "d5801a33-4d2c-e78c-e053-2a95a90acb13",
+     "labeler": "NuCare Pharmaceuticals,Inc.",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "1",
+     "current_version": "1"
+    },
+    {
+     "setid": "4fa7df0b-78ee-4bad-e054-00144ff8d46c",
+     "labeler": "RedPharm Drug, Inc.",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "3",
+     "current_version": "3"
+    },
+    {
+     "setid": "4fe4f58d-975d-1f7d-e054-00144ff8d46c",
+     "labeler": "RedPharm Drug, Inc.",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "3",
+     "current_version": "3"
+    },
+    {
+     "setid": "db496bce-6609-90dc-e053-2995a90a1efc",
+     "labeler": "NuCare Pharmaceuticals,Inc.",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "1",
+     "current_version": "1"
+    },
+    {
+     "setid": "1b063352-ecff-4317-8eb6-5c934aad8180",
+     "labeler": "RPK Pharmaceuticals, Inc.",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "1",
+     "current_version": "1"
+    },
+    {
+     "setid": "278df77c-3a9c-4c7d-ba8f-eb33f6335ef4",
+     "labeler": "Aphena Pharma Solutions - Tennessee, LLC",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "4",
+     "current_version": "4"
+    },
+    {
+     "setid": "06cf0f4b-aef0-472e-b5c0-56e0c35354f2",
+     "labeler": "Proficient Rx LP",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "3",
+     "current_version": "3"
+    },
+    {
+     "setid": "b20c6ed4-6b94-4a1b-b448-e910856fa825",
+     "labeler": "Proficient Rx LP",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "3",
+     "current_version": "3"
+    },
+    {
+     "setid": "f99f4637-4d67-4b3c-8741-b775a9d0bde1",
+     "labeler": "Aphena Pharma Solutions - Tennessee, LLC",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "1",
+     "current_version": "1"
+    },
+    {
+     "setid": "0155151c-6e84-4f9b-9233-60ffa7483293",
+     "labeler": "Aphena Pharma Solutions - Tennessee, LLC",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "1",
+     "current_version": "1"
+    },
+    {
+     "setid": "a5c35283-09d2-4bb4-bdd1-055035fa272b",
+     "labeler": "Aphena Pharma Solutions - Tennessee, LLC",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "1",
+     "current_version": "1"
+    },
+    {
+     "setid": "9b0e3f11-c02a-443d-806f-134c907ea371",
+     "labeler": "Aphena Pharma Solutions - Tennessee, LLC",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "1",
+     "current_version": "1"
+    },
+    {
+     "setid": "0ca4baed-c5d8-4de4-ac17-6e5d1df15c03",
+     "labeler": "Proficient Rx LP",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "6",
+     "current_version": "6"
+    },
+    {
+     "setid": "7e6fbb4b-06fb-4405-b170-db905836a0e3",
+     "labeler": "RPK Pharmaceuticals, Inc.",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "5",
+     "current_version": "5"
+    },
+    {
+     "setid": "f396463f-b68b-578c-e053-2a95a90a938e",
+     "labeler": "NuCare Pharmaceuticals,Inc.",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "2",
+     "current_version": "2"
+    },
+    {
+     "setid": "7003e410-b4ff-da07-5571-07e7e13f67e0",
+     "labeler": "Bryant Ranch Prepack",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "13",
+     "current_version": "13"
+    },
+    {
+     "setid": "44bcc8df-a803-010f-e054-00144ff88e88",
+     "labeler": "NuCare Pharmaceuticals, Inc.",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "7",
+     "current_version": "7"
+    },
+    {
+     "setid": "869e09f7-fb72-4e15-8d4b-849e86ebc6fd",
+     "labeler": "A-S Medication Solutions",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "1",
+     "current_version": "1"
+    },
+    {
+     "setid": "d9a20bf5-15b9-4643-b829-40eacd4e849d",
+     "labeler": "A-S Medication Solutions",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "1",
+     "current_version": "1"
+    },
+    {
+     "setid": "ec09fbcf-6e20-8438-e053-2a95a90a6376",
+     "labeler": "Advanced Rx Pharmacy of Tennessee, LLC",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "5",
+     "current_version": "5"
+    },
+    {
+     "setid": "0a22fa72-c363-4e96-e063-6394a90a48aa",
+     "labeler": "Redpharm Drug",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "2",
+     "current_version": "2"
+    },
+    {
+     "setid": "faf55184-6962-d49f-e053-6394a90a152e",
+     "labeler": "NuCare Pharmaceuticals,Inc.",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "3",
+     "current_version": "3"
+    },
+    {
+     "setid": "f3bd5852-8e43-6b5d-e053-2995a90a194f",
+     "labeler": "Direct_Rx",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "3",
+     "current_version": "3"
+    },
+    {
+     "setid": "f6c83ee9-c07b-9fc8-e053-6394a90a2160",
+     "labeler": "Direct_Rx",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "5",
+     "current_version": "5"
+    },
+    {
+     "setid": "65171cf0-8486-1ca6-e053-2991aa0ab91f",
+     "labeler": "Coupler LLC",
+     "role": "repackager",
+     "status": "STILL_STALE",
+     "version_at_finding": "2",
+     "current_version": "2"
+    }
+   ],
+   "note": "",
+   "first_fixed_on": null,
+   "first_progress_on": null,
+   "status_since": "2026-12-09",
+   "previous_status": "STILL_WRONG"
+  }
+ ]
+}

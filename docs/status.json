@@ -3,11 +3,11 @@
  "url": "https://frostbyrne.github.io/agency-fix-tracker/",
  "repo": "https://github.com/Frostbyrne/agency-fix-tracker",
  "run": {
-  "date": "2026-12-09",
-  "started_utc": "2026-12-09T12:11:26Z",
-  "finished_utc": "2026-12-09T12:13:21Z",
+  "date": "2026-12-10",
+  "started_utc": "2026-12-10T05:26:43Z",
+  "finished_utc": "2026-12-10T05:28:37Z",
   "n_requests": 167,
-  "elapsed_s": 115.3,
+  "elapsed_s": 113.8,
   "issues_file_version": "1.0.0"
  },
  "counts": {
@@ -42,7 +42,7 @@
    "status_since": "2026-12-09",
    "first_fixed_on": null,
    "first_progress_on": null,
-   "days_since_report": 2,
+   "days_since_report": 3,
    "probes": [
     {
      "id": "GHO-RC01-P1",
@@ -209,7 +209,7 @@
    "status_since": "2026-12-09",
    "first_fixed_on": null,
    "first_progress_on": null,
-   "days_since_report": 2,
+   "days_since_report": 3,
    "probes": [
     {
      "id": "GHO-RC02-P1",
@@ -356,7 +356,7 @@
    "status_since": "2026-12-09",
    "first_fixed_on": null,
    "first_progress_on": null,
-   "days_since_report": 2,
+   "days_since_report": 3,
    "probes": [
     {
      "id": "GHO-RC03-P1",
@@ -503,7 +503,7 @@
    "status_since": "2026-12-09",
    "first_fixed_on": null,
    "first_progress_on": null,
-   "days_since_report": 2,
+   "days_since_report": 3,
    "probes": [
     {
      "id": "GHO-RC04-P1",
@@ -670,7 +670,7 @@
    "status_since": "2026-12-09",
    "first_fixed_on": null,
    "first_progress_on": null,
-   "days_since_report": 2,
+   "days_since_report": 3,
    "probes": [
     {
      "id": "GHO-RC05-P1",
@@ -793,7 +793,7 @@
    "status_since": "2026-12-09",
    "first_fixed_on": null,
    "first_progress_on": null,
-   "days_since_report": 2,
+   "days_since_report": 3,
    "probes": [
     {
      "id": "GHO-RC06-P1",
@@ -940,7 +940,7 @@
    "status_since": "2026-12-09",
    "first_fixed_on": null,
    "first_progress_on": null,
-   "days_since_report": 2,
+   "days_since_report": 3,
    "probes": [
     {
      "id": "GHO-RC07-P1",
@@ -1071,7 +1071,7 @@
    "status_since": "2026-12-09",
    "first_fixed_on": null,
    "first_progress_on": null,
-   "days_since_report": 2,
+   "days_since_report": 3,
    "probes": [
     {
      "id": "GHO-RC08-P1",
@@ -1228,7 +1228,7 @@
    "status_since": "2026-12-09",
    "first_fixed_on": null,
    "first_progress_on": null,
-   "days_since_report": 2,
+   "days_since_report": 3,
    "probes": [
     {
      "id": "GHO-RC09-P1",
@@ -1327,7 +1327,7 @@
    "status_since": "2026-12-09",
    "first_fixed_on": null,
    "first_progress_on": null,
-   "days_since_report": 2,
+   "days_since_report": 3,
    "probes": [
     {
      "id": "GHO-RC10-P1",
@@ -1448,7 +1448,7 @@
    "status_since": "2026-12-09",
    "first_fixed_on": null,
    "first_progress_on": null,
-   "days_since_report": 2,
+   "days_since_report": 3,
    "probes": [
     {
      "id": "GHO-RC11-P1",
@@ -1605,7 +1605,7 @@
    "status_since": "2026-12-09",
    "first_fixed_on": null,
    "first_progress_on": null,
-   "days_since_report": 2,
+   "days_since_report": 3,
    "probes": [
     {
      "id": "GHO-RC12-P1",
@@ -1739,7 +1739,7 @@
    "status_since": "2026-12-09",
    "first_fixed_on": null,
    "first_progress_on": null,
-   "days_since_report": 2,
+   "days_since_report": 3,
    "probes": [
     {
      "id": "DHS-RC01-P1",
@@ -1958,7 +1958,7 @@
    "status_since": "2026-12-09",
    "first_fixed_on": null,
    "first_progress_on": null,
-   "days_since_report": 2,
+   "days_since_report": 3,
    "probes": [
     {
      "id": "DHS-RC02-P1",
@@ -2141,7 +2141,7 @@
    "status_since": "2026-12-09",
    "first_fixed_on": null,
    "first_progress_on": null,
-   "days_since_report": 2,
+   "days_since_report": 3,
    "probes": [
     {
      "id": "DHS-RC03-P1",
@@ -2318,7 +2318,7 @@
    "status_since": "2026-12-09",
    "first_fixed_on": null,
    "first_progress_on": null,
-   "days_since_report": 2,
+   "days_since_report": 3,
    "probes": [
     {
      "id": "DHS-RC04-P1",
@@ -2475,7 +2475,7 @@
    "status_since": "2026-12-09",
    "first_fixed_on": null,
    "first_progress_on": null,
-   "days_since_report": 2,
+   "days_since_report": 3,
    "probes": [
     {
      "id": "DHS-RC05-P1",
@@ -2606,7 +2606,7 @@
    "status_since": "2026-12-09",
    "first_fixed_on": null,
    "first_progress_on": null,
-   "days_since_report": 2,
+   "days_since_report": 3,
    "probes": [
     {
      "id": "DHS-RC06-P1",
@@ -2795,7 +2795,7 @@
    "status_since": "2026-12-09",
    "first_fixed_on": null,
    "first_progress_on": null,
-   "days_since_report": 2,
+   "days_since_report": 3,
    "probes": [
     {
      "id": "DHS-RC07-P1",
@@ -2926,7 +2926,7 @@
    "status_since": "2026-12-09",
    "first_fixed_on": null,
    "first_progress_on": null,
-   "days_since_report": 2,
+   "days_since_report": 3,
    "probes": [
     {
      "id": "DHS-RC08-P1",
@@ -3085,7 +3085,7 @@
    "status_since": "2026-12-09",
    "first_fixed_on": null,
    "first_progress_on": null,
-   "days_since_report": 2,
+   "days_since_report": 3,
    "probes": [
     {
      "id": "DHS-RC09-P1",
@@ -3232,7 +3232,7 @@
    "status_since": "2026-12-09",
    "first_fixed_on": null,
    "first_progress_on": null,
-   "days_since_report": 2,
+   "days_since_report": 3,
    "probes": [
     {
      "id": "DHS-RC10-P1",
@@ -3407,7 +3407,7 @@
    "status_since": "2026-12-09",
    "first_fixed_on": null,
    "first_progress_on": null,
-   "days_since_report": 2,
+   "days_since_report": 3,
    "probes": [
     {
      "id": "DHS-RC11-P1",
@@ -3544,7 +3544,7 @@
    "status_since": "2026-12-09",
    "first_fixed_on": null,
    "first_progress_on": null,
-   "days_since_report": 2,
+   "days_since_report": 3,
    "probes": [
     {
      "id": "WDI-RC01-P1",
@@ -3708,7 +3708,7 @@
    "status_since": "2026-12-09",
    "first_fixed_on": null,
    "first_progress_on": null,
-   "days_since_report": 2,
+   "days_since_report": 3,
    "probes": [
     {
      "id": "WDI-RC02-P1",
@@ -3850,7 +3850,7 @@
    "status_since": "2026-12-09",
    "first_fixed_on": null,
    "first_progress_on": null,
-   "days_since_report": 2,
+   "days_since_report": 3,
    "probes": [
     {
      "id": "WDI-RC03-P1",
@@ -4012,7 +4012,7 @@
    "status_since": "2026-12-09",
    "first_fixed_on": null,
    "first_progress_on": null,
-   "days_since_report": 2,
+   "days_since_report": 3,
    "probes": [
     {
      "id": "WDI-RC04-P1",
@@ -4201,7 +4201,7 @@
    "status_since": "2026-12-09",
    "first_fixed_on": null,
    "first_progress_on": null,
-   "days_since_report": 2,
+   "days_since_report": 3,
    "probes": [
     {
      "id": "WDI-RC05-P1",
@@ -4390,7 +4390,7 @@
    "status_since": "2026-12-09",
    "first_fixed_on": null,
    "first_progress_on": null,
-   "days_since_report": 2,
+   "days_since_report": 3,
    "probes": [
     {
      "id": "WDI-RC06-P1",
@@ -4723,7 +4723,7 @@
    "status_since": "2026-12-09",
    "first_fixed_on": null,
    "first_progress_on": null,
-   "days_since_report": 2,
+   "days_since_report": 3,
    "probes": [
     {
      "id": "WDI-RC08-P1",
@@ -4865,7 +4865,7 @@
    "status_since": "2026-12-09",
    "first_fixed_on": null,
    "first_progress_on": null,
-   "days_since_report": 2,
+   "days_since_report": 3,
    "source": {
     "url": "https://raw.githubusercontent.com/Frostbyrne/drug-label-dosing-audit/main/tracker/status.csv",
     "drug": "metformin",
@@ -4907,7 +4907,7 @@
    "status_since": "2026-12-09",
    "first_fixed_on": null,
    "first_progress_on": null,
-   "days_since_report": 2,
+   "days_since_report": 3,
    "source": {
     "url": "https://raw.githubusercontent.com/Frostbyrne/drug-label-dosing-audit/main/tracker/status.csv",
     "drug": "famotidine",
@@ -4949,7 +4949,7 @@
    "status_since": "2026-12-09",
    "first_fixed_on": null,
    "first_progress_on": null,
-   "days_since_report": 2,
+   "days_since_report": 3,
    "source": {
     "url": "https://raw.githubusercontent.com/Frostbyrne/drug-label-dosing-audit/main/tracker/status.csv",
     "drug": "allopurinol",
